@@ -113,6 +113,32 @@ The wider research pipeline addresses:
 - Journey recovery analysis
 - Model validation and runtime parity
 
+### Experimental Results — Model C
+
+Model C was evaluated on a sealed chronological holdout
+(16–22 August 2026), comprising 705,649 eligible
+future-target predictions across 16,033 journeys.
+
+| Metric | B0 Timetable | B1 Persistence | Model C |
+|---|---:|---:|---:|
+| MAE (min) | 2.333 | 1.882 | **1.327** |
+| RMSE (min) | 3.373 | 2.847 | **2.100** |
+| P90 AE (min) | 5.429 | 4.373 | **3.008** |
+| Within 3 min | 72.97% | 80.58% | **89.95%** |
+| Within 5 min | 88.07% | 92.45% | **96.91%** |
+
+#### Key Findings
+
+- 29.458% reduction in MAE relative to live-delay persistence.
+- 43.113% reduction in MAE relative to timetable prediction.
+- 34-feature predictive model.
+- Journey-cluster bootstrap 95% MAE confidence interval:
+  1.313–1.342 minutes.
+- Point-in-time feature construction and chronological
+  holdout evaluation to prevent future-data leakage.
+
+Source: MSc dissertation, University of Surrey, 2026.
+
 ## Application Features
 
 | Feature | Description |
