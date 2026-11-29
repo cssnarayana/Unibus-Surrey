@@ -1,0 +1,2540 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 63 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.3326709,
+            51.0628936
+          ],
+          [
+            -0.3277158,
+            51.06258
+          ],
+          [
+            -0.3303081,
+            51.0643077
+          ],
+          [
+            -0.3339289,
+            51.0640266
+          ],
+          [
+            -0.3366442,
+            51.0647218
+          ],
+          [
+            -0.343992,
+            51.0655815
+          ],
+          [
+            -0.3503292,
+            51.0679823
+          ],
+          [
+            -0.357585,
+            51.0658183
+          ],
+          [
+            -0.363858,
+            51.066971
+          ],
+          [
+            -0.379935,
+            51.083611
+          ],
+          [
+            -0.3889202,
+            51.0890243
+          ],
+          [
+            -0.4572219,
+            51.0854672
+          ],
+          [
+            -0.4617692,
+            51.0861206
+          ],
+          [
+            -0.4577297,
+            51.0856537
+          ],
+          [
+            -0.4525471,
+            51.0868117
+          ],
+          [
+            -0.4490659,
+            51.0902603
+          ],
+          [
+            -0.4478479,
+            51.091665
+          ],
+          [
+            -0.44633,
+            51.093217
+          ],
+          [
+            -0.4442372,
+            51.0979839
+          ],
+          [
+            -0.438615,
+            51.1029269
+          ],
+          [
+            -0.4314483,
+            51.107885
+          ],
+          [
+            -0.4322329,
+            51.1108721
+          ],
+          [
+            -0.4319178,
+            51.1180711
+          ],
+          [
+            -0.453954,
+            51.1260893
+          ],
+          [
+            -0.475994,
+            51.132019
+          ],
+          [
+            -0.4806197,
+            51.13482
+          ],
+          [
+            -0.481416,
+            51.1379957
+          ],
+          [
+            -0.480303,
+            51.1431611
+          ],
+          [
+            -0.4776936,
+            51.1446918
+          ],
+          [
+            -0.475008,
+            51.145692
+          ],
+          [
+            -0.4766993,
+            51.1449307
+          ],
+          [
+            -0.4813788,
+            51.1421768
+          ],
+          [
+            -0.4869026,
+            51.1406927
+          ],
+          [
+            -0.492053,
+            51.141878
+          ],
+          [
+            -0.4956581,
+            51.1431168
+          ],
+          [
+            -0.4992968,
+            51.1442066
+          ],
+          [
+            -0.503325,
+            51.14541
+          ],
+          [
+            -0.5049685,
+            51.1478674
+          ],
+          [
+            -0.503073,
+            51.15397
+          ],
+          [
+            -0.5048871,
+            51.1583517
+          ],
+          [
+            -0.510832,
+            51.1642548
+          ],
+          [
+            -0.514792,
+            51.173667
+          ],
+          [
+            -0.5250787,
+            51.1843809
+          ],
+          [
+            -0.5280514,
+            51.1867384
+          ],
+          [
+            -0.5296448,
+            51.1888267
+          ],
+          [
+            -0.5307463,
+            51.1906391
+          ],
+          [
+            -0.546184,
+            51.197127
+          ],
+          [
+            -0.5546793,
+            51.1963956
+          ],
+          [
+            -0.558989,
+            51.194983
+          ],
+          [
+            -0.565062,
+            51.1998776
+          ],
+          [
+            -0.569798,
+            51.209629
+          ],
+          [
+            -0.5681972,
+            51.2137106
+          ],
+          [
+            -0.5677982,
+            51.21688
+          ],
+          [
+            -0.5702014,
+            51.2201917
+          ],
+          [
+            -0.5712219,
+            51.2256176
+          ],
+          [
+            -0.5724056,
+            51.2304071
+          ],
+          [
+            -0.5744808,
+            51.2337056
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400HO1130",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3326709,
+          51.0628936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Carfax",
+        "atcoCode": "4400HO0189",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3277158,
+          51.06258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Albion Way",
+        "atcoCode": "4400HO0183",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3303081,
+          51.0643077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bishopric",
+        "atcoCode": "4400HO0059",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3339289,
+          51.0640266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Rushams Road",
+        "atcoCode": "4400HO0058",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3366442,
+          51.0647218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hillside",
+        "atcoCode": "4400HO0055",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.343992,
+          51.0655815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Farthings Walk",
+        "atcoCode": "4400HO0042",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3503292,
+          51.0679823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Tesco",
+        "atcoCode": "4400HO0044",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.357585,
+          51.0658183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wickhurst Square",
+        "atcoCode": "4400HO1584",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.363858,
+          51.066971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Farlington School",
+        "atcoCode": "4400HR0023",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.379935,
+          51.083611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Corner",
+        "atcoCode": "4400HR0021",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3889202,
+          51.0890243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Haven Road",
+        "atcoCode": "4400HR0011",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4572219,
+          51.0854672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Fox",
+        "atcoCode": "4400HR0554",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4617692,
+          51.0861206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Haven Road",
+        "atcoCode": "4400HR0012",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4577297,
+          51.0856537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queen Elizabeth Road",
+        "atcoCode": "4400HR1296",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4525471,
+          51.0868117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Station Road",
+        "atcoCode": "4400HR0013",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4490659,
+          51.0902603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Furze Road",
+        "atcoCode": "4400HR0015",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4478479,
+          51.091665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church Street",
+        "atcoCode": "4400HR1099",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.44633,
+          51.093217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Kings Head",
+        "atcoCode": "4400HR0018",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4442372,
+          51.0979839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hermonger Lane",
+        "atcoCode": "40004411025B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.438615,
+          51.1029269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Ellen's Green",
+        "atcoCode": "40004411027A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4314483,
+          51.107885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Horsham Road",
+        "atcoCode": "40004411832A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4322329,
+          51.1108721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hardacre Kennels",
+        "atcoCode": "40004411030B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4319178,
+          51.1180711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Horsham Road",
+        "atcoCode": "40004411832B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.453954,
+          51.1260893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Grove Road",
+        "atcoCode": "40004411034B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.475994,
+          51.132019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Avenue Road",
+        "atcoCode": "40004411035B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4806197,
+          51.13482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hitherwood",
+        "atcoCode": "40004411036B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.481416,
+          51.1379957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "New Park Road",
+        "atcoCode": "40004411020B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.480303,
+          51.1431611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Parkhouse Cottages",
+        "atcoCode": "40004411015A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4776936,
+          51.1446918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sherrydon",
+        "atcoCode": "40004411014B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.475008,
+          51.145692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Parkhouse Cottages",
+        "atcoCode": "40004411015B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4766993,
+          51.1449307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "New Park Road",
+        "atcoCode": "40004411020A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4813788,
+          51.1421768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cranleigh Hospital",
+        "atcoCode": "40004411065A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4869026,
+          51.1406927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stocklund Square",
+        "atcoCode": "40004411048A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.492053,
+          51.141878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Baptist Church",
+        "atcoCode": "40004411505D",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4956581,
+          51.1431168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Crossroads",
+        "atcoCode": "40004411050B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4992968,
+          51.1442066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cranleigh Common",
+        "atcoCode": "40004411070B",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.503325,
+          51.14541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Garden Centre",
+        "atcoCode": "40004411071B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5049685,
+          51.1478674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Thorns Flush",
+        "atcoCode": "40004411072B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.503073,
+          51.15397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Rowly Drive",
+        "atcoCode": "40004411073B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5048871,
+          51.1583517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Gaston Gate",
+        "atcoCode": "40004411075B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.510832,
+          51.1642548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stroud Common",
+        "atcoCode": "40004411077B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.514792,
+          51.173667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Red Lion",
+        "atcoCode": "40004411080B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5250787,
+          51.1843809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Nursery Hill",
+        "atcoCode": "40004411081B",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5280514,
+          51.1867384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wonersh and Shamley Green School",
+        "atcoCode": "40004411510A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5296448,
+          51.1888267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lords Hill Turning",
+        "atcoCode": "40004411508A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5307463,
+          51.1906391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Grantley Arms",
+        "atcoCode": "40004411090A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.546184,
+          51.197127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Barton Road",
+        "atcoCode": "40004411092B",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5546793,
+          51.1963956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bramley Grange",
+        "atcoCode": "40004411093A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.558989,
+          51.194983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Gosden House School",
+        "atcoCode": "40004407363A",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.565062,
+          51.1998776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Poplar Road",
+        "atcoCode": "40004407365A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.569798,
+          51.209629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Shalford Railway Station",
+        "atcoCode": "40004407386B",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5681972,
+          51.2137106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Orchard Road",
+        "atcoCode": "40004407387B",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5677982,
+          51.21688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "St Marys Church",
+        "atcoCode": "40004407388B",
+        "sequence": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5702014,
+          51.2201917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Pilgrims Way",
+        "atcoCode": "40004407389B",
+        "sequence": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5712219,
+          51.2256176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Great Quarry",
+        "atcoCode": "40004407390B",
+        "sequence": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724056,
+          51.2304071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Millbrook",
+        "atcoCode": "40004407391B",
+        "sequence": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5744808,
+          51.2337056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.576023,
+            51.2375732
+          ],
+          [
+            -0.5740427,
+            51.2335114
+          ],
+          [
+            -0.5723201,
+            51.2308556
+          ],
+          [
+            -0.570819,
+            51.225217
+          ],
+          [
+            -0.5695439,
+            51.2196891
+          ],
+          [
+            -0.5673707,
+            51.2163532
+          ],
+          [
+            -0.5680492,
+            51.213403
+          ],
+          [
+            -0.5695656,
+            51.209285
+          ],
+          [
+            -0.5654481,
+            51.20035
+          ],
+          [
+            -0.5580512,
+            51.1952053
+          ],
+          [
+            -0.5553694,
+            51.1962962
+          ],
+          [
+            -0.546338,
+            51.197227
+          ],
+          [
+            -0.5305171,
+            51.1906452
+          ],
+          [
+            -0.5293739,
+            51.1887963
+          ],
+          [
+            -0.5275419,
+            51.1865611
+          ],
+          [
+            -0.5249463,
+            51.1844961
+          ],
+          [
+            -0.5147297,
+            51.1738185
+          ],
+          [
+            -0.5103709,
+            51.1639162
+          ],
+          [
+            -0.5044676,
+            51.1580586
+          ],
+          [
+            -0.5028811,
+            51.1540546
+          ],
+          [
+            -0.5044444,
+            51.1481574
+          ],
+          [
+            -0.5029168,
+            51.1454401
+          ],
+          [
+            -0.4991499,
+            51.1443307
+          ],
+          [
+            -0.4970116,
+            51.1437007
+          ],
+          [
+            -0.4902091,
+            51.1414369
+          ],
+          [
+            -0.4858262,
+            51.1408226
+          ],
+          [
+            -0.480303,
+            51.1431611
+          ],
+          [
+            -0.4776936,
+            51.1446918
+          ],
+          [
+            -0.475008,
+            51.145692
+          ],
+          [
+            -0.4766993,
+            51.1449307
+          ],
+          [
+            -0.4813788,
+            51.1421768
+          ],
+          [
+            -0.4812526,
+            51.1381824
+          ],
+          [
+            -0.480437,
+            51.1351593
+          ],
+          [
+            -0.476125,
+            51.132248
+          ],
+          [
+            -0.4537225,
+            51.1261761
+          ],
+          [
+            -0.4317006,
+            51.1181581
+          ],
+          [
+            -0.4320175,
+            51.1109052
+          ],
+          [
+            -0.4313231,
+            51.1077844
+          ],
+          [
+            -0.4388185,
+            51.1028218
+          ],
+          [
+            -0.4436,
+            51.099174
+          ],
+          [
+            -0.4461558,
+            51.0931533
+          ],
+          [
+            -0.447643,
+            51.091608
+          ],
+          [
+            -0.4490321,
+            51.0899901
+          ],
+          [
+            -0.4516992,
+            51.087403
+          ],
+          [
+            -0.4572219,
+            51.0854672
+          ],
+          [
+            -0.4617692,
+            51.0861206
+          ],
+          [
+            -0.4577297,
+            51.0856537
+          ],
+          [
+            -0.380192,
+            51.084167
+          ],
+          [
+            -0.363702,
+            51.067049
+          ],
+          [
+            -0.357585,
+            51.0658183
+          ],
+          [
+            -0.3510539,
+            51.0688738
+          ],
+          [
+            -0.3452413,
+            51.0657701
+          ],
+          [
+            -0.339636,
+            51.065523
+          ],
+          [
+            -0.336949,
+            51.0649779
+          ],
+          [
+            -0.3341773,
+            51.064264
+          ],
+          [
+            -0.3326709,
+            51.0628936
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985H",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.576023,
+          51.2375732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Millbrook",
+        "atcoCode": "40004407391A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5740427,
+          51.2335114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Great Quarry",
+        "atcoCode": "40004407390A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5723201,
+          51.2308556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Pilgrims Way",
+        "atcoCode": "40004407389A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.570819,
+          51.225217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "St Marys Church",
+        "atcoCode": "40004407388A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5695439,
+          51.2196891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Orchard Road",
+        "atcoCode": "40004407387A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5673707,
+          51.2163532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Shalford Railway Station",
+        "atcoCode": "40004407386C",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5680492,
+          51.213403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Poplar Road",
+        "atcoCode": "40004407365B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5695656,
+          51.209285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Gosden House School",
+        "atcoCode": "40004407363B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5654481,
+          51.20035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Bramley Grange",
+        "atcoCode": "40004411093C",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5580512,
+          51.1952053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Barton Road",
+        "atcoCode": "40004411092A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5553694,
+          51.1962962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "The Grantley Arms",
+        "atcoCode": "40004411090B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.546338,
+          51.197227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Lords Hill Turning",
+        "atcoCode": "40004411507A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5305171,
+          51.1906452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Wonersh and Shamley Green School",
+        "atcoCode": "40004411509A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5293739,
+          51.1887963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Nursery Hill",
+        "atcoCode": "40004411081A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5275419,
+          51.1865611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Red Lion",
+        "atcoCode": "40004411080A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5249463,
+          51.1844961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Stroud Common",
+        "atcoCode": "40004411077C",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5147297,
+          51.1738185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Gaston Gate",
+        "atcoCode": "40004411075C",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5103709,
+          51.1639162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Rowly Drive",
+        "atcoCode": "40004411073A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5044676,
+          51.1580586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Thorns Flush",
+        "atcoCode": "40004411072A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5028811,
+          51.1540546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Garden Centre",
+        "atcoCode": "40004411071A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5044444,
+          51.1481574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Cranleigh Common",
+        "atcoCode": "40004411070A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5029168,
+          51.1454401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Crossroads",
+        "atcoCode": "40004411050C",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4991499,
+          51.1443307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Baptist Church",
+        "atcoCode": "40004411050A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4970116,
+          51.1437007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "High Street",
+        "atcoCode": "40004411048C",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4902091,
+          51.1414369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Cranleigh Hospital",
+        "atcoCode": "40004411037A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4858262,
+          51.1408226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "New Park Road",
+        "atcoCode": "40004411020B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.480303,
+          51.1431611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Parkhouse Cottages",
+        "atcoCode": "40004411015A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4776936,
+          51.1446918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Sherrydon",
+        "atcoCode": "40004411014B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.475008,
+          51.145692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Parkhouse Cottages",
+        "atcoCode": "40004411015B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4766993,
+          51.1449307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "New Park Road",
+        "atcoCode": "40004411020A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4813788,
+          51.1421768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Hitherwood",
+        "atcoCode": "40004411036A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4812526,
+          51.1381824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Avenue Road",
+        "atcoCode": "40004411035A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.480437,
+          51.1351593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Grove Road",
+        "atcoCode": "40004411034A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.476125,
+          51.132248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Horsham Road",
+        "atcoCode": "40004411832C",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4537225,
+          51.1261761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Hardacre Kennels",
+        "atcoCode": "40004411030A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4317006,
+          51.1181581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Horsham Road",
+        "atcoCode": "40004411832D",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4320175,
+          51.1109052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Ellen's Green",
+        "atcoCode": "40004411027B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4313231,
+          51.1077844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Hermonger Lane",
+        "atcoCode": "40004411025A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4388185,
+          51.1028218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Hawkridge",
+        "atcoCode": "4400HR0017",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4436,
+          51.099174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Church Street",
+        "atcoCode": "4400HR1181",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4461558,
+          51.0931533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Furze Road",
+        "atcoCode": "4400HR0016",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.447643,
+          51.091608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Station Road",
+        "atcoCode": "4400HR0014",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4490321,
+          51.0899901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Queen Elizabeth Road",
+        "atcoCode": "4400HR1295",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4516992,
+          51.087403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Haven Road",
+        "atcoCode": "4400HR0011",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4572219,
+          51.0854672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "The Fox",
+        "atcoCode": "4400HR0554",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4617692,
+          51.0861206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Haven Road",
+        "atcoCode": "4400HR0012",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4577297,
+          51.0856537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Farlington School",
+        "atcoCode": "4400HR0022",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.380192,
+          51.084167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Wickhurst Square",
+        "atcoCode": "4400HO1585",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.363702,
+          51.067049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Tesco",
+        "atcoCode": "4400HO0044",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.357585,
+          51.0658183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Farthings Walk",
+        "atcoCode": "4400HO0043",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3510539,
+          51.0688738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Hillside",
+        "atcoCode": "4400HO0054",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3452413,
+          51.0657701
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Merryfield Drive",
+        "atcoCode": "4400HO0056",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.339636,
+          51.065523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Rushams Road",
+        "atcoCode": "4400HO0057",
+        "sequence": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.336949,
+          51.0649779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Bishopric",
+        "atcoCode": "4400HO1149",
+        "sequence": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3341773,
+          51.064264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "63",
+        "direction": "Horsham Bus Station",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400HO1130",
+        "sequence": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3326709,
+          51.0628936
+        ]
+      }
+    }
+  ]
+}

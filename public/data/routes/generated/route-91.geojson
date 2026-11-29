@@ -1,0 +1,3446 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 91 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.575984,
+            51.2379054
+          ],
+          [
+            -0.57624,
+            51.240768
+          ],
+          [
+            -0.5772454,
+            51.2453126
+          ],
+          [
+            -0.5792245,
+            51.2471081
+          ],
+          [
+            -0.5833717,
+            51.2478328
+          ],
+          [
+            -0.5886084,
+            51.2499463
+          ],
+          [
+            -0.590088,
+            51.2516997
+          ],
+          [
+            -0.592274,
+            51.2533177
+          ],
+          [
+            -0.5943887,
+            51.2563376
+          ],
+          [
+            -0.5951864,
+            51.258847
+          ],
+          [
+            -0.595689,
+            51.260706
+          ],
+          [
+            -0.597657,
+            51.2643171
+          ],
+          [
+            -0.601371,
+            51.2680394
+          ],
+          [
+            -0.6059512,
+            51.2696857
+          ],
+          [
+            -0.6096904,
+            51.2730843
+          ],
+          [
+            -0.6093155,
+            51.2764789
+          ],
+          [
+            -0.6147298,
+            51.2799872
+          ],
+          [
+            -0.6203731,
+            51.2835339
+          ],
+          [
+            -0.6277019,
+            51.2825229
+          ],
+          [
+            -0.6356407,
+            51.2807543
+          ],
+          [
+            -0.6414176,
+            51.2803179
+          ],
+          [
+            -0.6443887,
+            51.2904417
+          ],
+          [
+            -0.6454686,
+            51.294195
+          ],
+          [
+            -0.6448527,
+            51.297578
+          ],
+          [
+            -0.645487,
+            51.299402
+          ],
+          [
+            -0.6469308,
+            51.3020263
+          ],
+          [
+            -0.6448074,
+            51.303989
+          ],
+          [
+            -0.6411295,
+            51.3046568
+          ],
+          [
+            -0.6356835,
+            51.3044766
+          ],
+          [
+            -0.6313681,
+            51.3048668
+          ],
+          [
+            -0.6265471,
+            51.3068157
+          ],
+          [
+            -0.626346,
+            51.308765
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6221229,
+            51.3132292
+          ],
+          [
+            -0.6227747,
+            51.3144598
+          ],
+          [
+            -0.6197708,
+            51.3160611
+          ],
+          [
+            -0.6166395,
+            51.318551
+          ],
+          [
+            -0.6111465,
+            51.320824
+          ],
+          [
+            -0.6073854,
+            51.319916
+          ],
+          [
+            -0.6061679,
+            51.3198386
+          ],
+          [
+            -0.6062467,
+            51.3215031
+          ],
+          [
+            -0.6017249,
+            51.3234275
+          ],
+          [
+            -0.5969848,
+            51.3216803
+          ],
+          [
+            -0.5965128,
+            51.3202179
+          ],
+          [
+            -0.5941186,
+            51.3187324
+          ],
+          [
+            -0.5893279,
+            51.3181892
+          ],
+          [
+            -0.5865159,
+            51.3209699
+          ],
+          [
+            -0.5843746,
+            51.323399
+          ],
+          [
+            -0.5808136,
+            51.322061
+          ],
+          [
+            -0.5819392,
+            51.320465
+          ],
+          [
+            -0.5829228,
+            51.3192809
+          ],
+          [
+            -0.5805299,
+            51.3182358
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5562091,
+            51.3190626
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575984,
+          51.2379054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Cricket Ground",
+        "atcoCode": "40004407192B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.57624,
+          51.240768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Recreation Road",
+        "atcoCode": "40004407191B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5772454,
+          51.2453126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Woodbridge Retail Park",
+        "atcoCode": "40004407190B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5792245,
+          51.2471081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Woodbridge Meadows",
+        "atcoCode": "40004407189B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5833717,
+          51.2478328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Woodbridge Hill",
+        "atcoCode": "40004407188D",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5886084,
+          51.2499463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Percy Road",
+        "atcoCode": "40004407176B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.590088,
+          51.2516997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Barrack Road",
+        "atcoCode": "40004407175B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592274,
+          51.2533177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Sheepfold Road",
+        "atcoCode": "40004407174A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5943887,
+          51.2563376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Bryanstone Avenue",
+        "atcoCode": "40004407173A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5951864,
+          51.258847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Rosemary Crescent",
+        "atcoCode": "40004407995B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.595689,
+          51.260706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Pitch Place",
+        "atcoCode": "40004407172A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.597657,
+          51.2643171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Salt Box Road",
+        "atcoCode": "40004407955A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.601371,
+          51.2680394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Old School House",
+        "atcoCode": "40004407170A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6059512,
+          51.2696857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Coombe Lane",
+        "atcoCode": "40004407169A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6096904,
+          51.2730843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407168A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6093155,
+          51.2764789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Rickford Common",
+        "atcoCode": "40004407167A",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6147298,
+          51.2799872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Fox Corner",
+        "atcoCode": "40004407166A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6203731,
+          51.2835339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Hockford Close",
+        "atcoCode": "40004407165A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6277019,
+          51.2825229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Bullswater Common Road",
+        "atcoCode": "40004407164A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6356407,
+          51.2807543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Stanford Common",
+        "atcoCode": "40004407163A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6414176,
+          51.2803179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Swallow Corner",
+        "atcoCode": "40004407956A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6443887,
+          51.2904417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "White Hart",
+        "atcoCode": "40004407161A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6454686,
+          51.294195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "School Lane",
+        "atcoCode": "40004407160A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6448527,
+          51.297578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Brookwood Memorial",
+        "atcoCode": "40004407159A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.645487,
+          51.299402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Caterham Close",
+        "atcoCode": "40004407979A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6469308,
+          51.3020263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Railway Arch",
+        "atcoCode": "40004404082A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6448074,
+          51.303989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Church Close",
+        "atcoCode": "40004404083A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6411295,
+          51.3046568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Brookwood Railway Station",
+        "atcoCode": "40004404084B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6356835,
+          51.3044766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Brookwood School",
+        "atcoCode": "40004404085A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6313681,
+          51.3048668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Crossroads",
+        "atcoCode": "40004404086A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6265471,
+          51.3068157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Nag's Head Inn",
+        "atcoCode": "40004404087A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626346,
+          51.308765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6221229,
+          51.3132292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254B",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6227747,
+          51.3144598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6197708,
+          51.3160611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6166395,
+          51.318551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Barnby Road",
+        "atcoCode": "40004404101A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6111465,
+          51.320824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Robin Hood Road",
+        "atcoCode": "40004404102A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6073854,
+          51.319916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Randolph Close",
+        "atcoCode": "40004404142A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6061679,
+          51.3198386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Chipstead Court",
+        "atcoCode": "40004404198A",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6062467,
+          51.3215031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Jasmine Close",
+        "atcoCode": "40004404143A",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6017249,
+          51.3234275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Hawkswell Close",
+        "atcoCode": "40004404144A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5969848,
+          51.3216803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Tregarth Place",
+        "atcoCode": "40004404243B",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5965128,
+          51.3202179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Brockhill",
+        "atcoCode": "40004404145B",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5941186,
+          51.3187324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Waitrose",
+        "atcoCode": "40004404146A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5893279,
+          51.3181892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Watercress Way",
+        "atcoCode": "40004404106B",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5865159,
+          51.3209699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Sythwood School",
+        "atcoCode": "40004404107B",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5843746,
+          51.323399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Tracious Close",
+        "atcoCode": "40004404115B",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5808136,
+          51.322061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Colliers Close",
+        "atcoCode": "40004404116B",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5819392,
+          51.320465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Roffords",
+        "atcoCode": "40004404117A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5829228,
+          51.3192809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Eastmead",
+        "atcoCode": "40004404204A",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5805299,
+          51.3182358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140A",
+        "sequence": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5562091,
+          51.3190626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5562091,
+            51.3190626
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5814603,
+            51.31831
+          ],
+          [
+            -0.5832103,
+            51.3192664
+          ],
+          [
+            -0.5820222,
+            51.3205649
+          ],
+          [
+            -0.5809621,
+            51.3219009
+          ],
+          [
+            -0.5840171,
+            51.3233587
+          ],
+          [
+            -0.586352,
+            51.3211658
+          ],
+          [
+            -0.590073,
+            51.3177576
+          ],
+          [
+            -0.5942554,
+            51.3184823
+          ],
+          [
+            -0.5967247,
+            51.3203283
+          ],
+          [
+            -0.5975022,
+            51.3221271
+          ],
+          [
+            -0.6039414,
+            51.322276
+          ],
+          [
+            -0.6060582,
+            51.3215638
+          ],
+          [
+            -0.6059227,
+            51.3198807
+          ],
+          [
+            -0.60682,
+            51.3196306
+          ],
+          [
+            -0.6103113,
+            51.3204454
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6261333,
+            51.3086633
+          ],
+          [
+            -0.6276233,
+            51.304886
+          ],
+          [
+            -0.6328541,
+            51.3045874
+          ],
+          [
+            -0.6379669,
+            51.3043952
+          ],
+          [
+            -0.6415651,
+            51.304482
+          ],
+          [
+            -0.646735,
+            51.3033189
+          ],
+          [
+            -0.646674,
+            51.3019783
+          ],
+          [
+            -0.6452703,
+            51.2994712
+          ],
+          [
+            -0.6447008,
+            51.297864
+          ],
+          [
+            -0.6453369,
+            51.2937978
+          ],
+          [
+            -0.6440452,
+            51.2904198
+          ],
+          [
+            -0.6411832,
+            51.280486
+          ],
+          [
+            -0.6344131,
+            51.2810547
+          ],
+          [
+            -0.6277417,
+            51.2826313
+          ],
+          [
+            -0.6202977,
+            51.2836589
+          ],
+          [
+            -0.6128354,
+            51.2795691
+          ],
+          [
+            -0.6088683,
+            51.276096
+          ],
+          [
+            -0.6100917,
+            51.2721358
+          ],
+          [
+            -0.6058901,
+            51.2698108
+          ],
+          [
+            -0.600857,
+            51.2679703
+          ],
+          [
+            -0.5970297,
+            51.263734
+          ],
+          [
+            -0.595056,
+            51.259817
+          ],
+          [
+            -0.593944,
+            51.255865
+          ],
+          [
+            -0.5921139,
+            51.2533967
+          ],
+          [
+            -0.5895643,
+            51.2514866
+          ],
+          [
+            -0.5883503,
+            51.2499522
+          ],
+          [
+            -0.5832629,
+            51.2481103
+          ],
+          [
+            -0.5779739,
+            51.2463106
+          ],
+          [
+            -0.576103,
+            51.241926
+          ],
+          [
+            -0.5758037,
+            51.2400344
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5562091,
+          51.3190626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eastmead",
+        "atcoCode": "40004404204B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5814603,
+          51.31831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Roffords",
+        "atcoCode": "40004404117B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5832103,
+          51.3192664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Colliers Close",
+        "atcoCode": "40004404116A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5820222,
+          51.3205649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Tracious Close",
+        "atcoCode": "40004404115A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5809621,
+          51.3219009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sythwood School",
+        "atcoCode": "40004404107A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5840171,
+          51.3233587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Watercress Way",
+        "atcoCode": "40004404106A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.586352,
+          51.3211658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Waitrose",
+        "atcoCode": "40004404146B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.590073,
+          51.3177576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Brockhill",
+        "atcoCode": "40004404145A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5942554,
+          51.3184823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Tregarth Place",
+        "atcoCode": "40004404243A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5967247,
+          51.3203283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hawkswell Close",
+        "atcoCode": "40004404144B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5975022,
+          51.3221271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Langmans Way",
+        "atcoCode": "40004404143B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6039414,
+          51.322276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chipstead Court",
+        "atcoCode": "40004404198B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6060582,
+          51.3215638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Randolph Close",
+        "atcoCode": "40004404142B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6059227,
+          51.3198807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Robin Hood Road",
+        "atcoCode": "40004404102B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.60682,
+          51.3196306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Barnby Road",
+        "atcoCode": "40004404101B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6103113,
+          51.3204454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Nag's Head Inn",
+        "atcoCode": "40004404087B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6261333,
+          51.3086633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Crossroads",
+        "atcoCode": "40004404086B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6276233,
+          51.304886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Brookwood School",
+        "atcoCode": "40004404085B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6328541,
+          51.3045874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Brookwood Railway Station",
+        "atcoCode": "40004404084A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6379669,
+          51.3043952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church Close",
+        "atcoCode": "40004404083B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6415651,
+          51.304482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Railway Arch",
+        "atcoCode": "40004404082B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.646735,
+          51.3033189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Caterham Close",
+        "atcoCode": "40004407158B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.646674,
+          51.3019783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Brookwood Memorial",
+        "atcoCode": "40004407159B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6452703,
+          51.2994712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "School Lane",
+        "atcoCode": "40004407160B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6447008,
+          51.297864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "White Hart",
+        "atcoCode": "40004407161B",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6453369,
+          51.2937978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Swallow Corner",
+        "atcoCode": "40004407959A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6440452,
+          51.2904198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stanford Common",
+        "atcoCode": "40004407163B",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6411832,
+          51.280486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bullswater Common Road",
+        "atcoCode": "40004407164B",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6344131,
+          51.2810547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hockford Close",
+        "atcoCode": "40004407165B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6277417,
+          51.2826313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Fox Corner",
+        "atcoCode": "40004407166B",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6202977,
+          51.2836589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Rickford Common",
+        "atcoCode": "40004407167B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6128354,
+          51.2795691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407168B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088683,
+          51.276096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Coombe Lane",
+        "atcoCode": "40004407169B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6100917,
+          51.2721358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Old School House",
+        "atcoCode": "40004407170B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6058901,
+          51.2698108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Salt Box Road",
+        "atcoCode": "40004407171B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.600857,
+          51.2679703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Pitch Place",
+        "atcoCode": "40004407172B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5970297,
+          51.263734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Johnston Walk",
+        "atcoCode": "40004407173B",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.595056,
+          51.259817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sheepfold Road",
+        "atcoCode": "40004407174B",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.593944,
+          51.255865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Barrack Road",
+        "atcoCode": "40004407175A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5921139,
+          51.2533967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Percy Road",
+        "atcoCode": "40004407176A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5895643,
+          51.2514866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woodbridge Hill",
+        "atcoCode": "40004407188C",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5883503,
+          51.2499522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woodbridge Meadows",
+        "atcoCode": "40004407189A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5832629,
+          51.2481103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woodbridge Retail Park",
+        "atcoCode": "40004407190A",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5779739,
+          51.2463106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cricket Ground",
+        "atcoCode": "40004407192A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.576103,
+          51.241926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Police Station",
+        "atcoCode": "40004407193A",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758037,
+          51.2400344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5562091,
+            51.3190626
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5814603,
+            51.31831
+          ],
+          [
+            -0.5832103,
+            51.3192664
+          ],
+          [
+            -0.5820222,
+            51.3205649
+          ],
+          [
+            -0.5809621,
+            51.3219009
+          ],
+          [
+            -0.5840171,
+            51.3233587
+          ],
+          [
+            -0.586352,
+            51.3211658
+          ],
+          [
+            -0.590073,
+            51.3177576
+          ],
+          [
+            -0.5942554,
+            51.3184823
+          ],
+          [
+            -0.5967247,
+            51.3203283
+          ],
+          [
+            -0.5975022,
+            51.3221271
+          ],
+          [
+            -0.6039414,
+            51.322276
+          ],
+          [
+            -0.6060582,
+            51.3215638
+          ],
+          [
+            -0.6059227,
+            51.3198807
+          ],
+          [
+            -0.60682,
+            51.3196306
+          ],
+          [
+            -0.6103113,
+            51.3204454
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6261333,
+            51.3086633
+          ],
+          [
+            -0.6454686,
+            51.294195
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5562091,
+          51.3190626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Eastmead",
+        "atcoCode": "40004404204B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5814603,
+          51.31831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Roffords",
+        "atcoCode": "40004404117B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5832103,
+          51.3192664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Colliers Close",
+        "atcoCode": "40004404116A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5820222,
+          51.3205649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Tracious Close",
+        "atcoCode": "40004404115A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5809621,
+          51.3219009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Sythwood School",
+        "atcoCode": "40004404107A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5840171,
+          51.3233587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Watercress Way",
+        "atcoCode": "40004404106A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.586352,
+          51.3211658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Waitrose",
+        "atcoCode": "40004404146B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.590073,
+          51.3177576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Brockhill",
+        "atcoCode": "40004404145A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5942554,
+          51.3184823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Tregarth Place",
+        "atcoCode": "40004404243A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5967247,
+          51.3203283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Hawkswell Close",
+        "atcoCode": "40004404144B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5975022,
+          51.3221271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Langmans Way",
+        "atcoCode": "40004404143B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6039414,
+          51.322276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Chipstead Court",
+        "atcoCode": "40004404198B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6060582,
+          51.3215638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Randolph Close",
+        "atcoCode": "40004404142B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6059227,
+          51.3198807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Robin Hood Road",
+        "atcoCode": "40004404102B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.60682,
+          51.3196306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Barnby Road",
+        "atcoCode": "40004404101B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6103113,
+          51.3204454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "The Nag's Head Inn",
+        "atcoCode": "40004404087B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6261333,
+          51.3086633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Pirbright White Hart",
+        "kind": "stop",
+        "name": "White Hart",
+        "atcoCode": "40004407161A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6454686,
+          51.294195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5562091,
+            51.3190626
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5814603,
+            51.31831
+          ],
+          [
+            -0.5832103,
+            51.3192664
+          ],
+          [
+            -0.5820222,
+            51.3205649
+          ],
+          [
+            -0.5809621,
+            51.3219009
+          ],
+          [
+            -0.5840171,
+            51.3233587
+          ],
+          [
+            -0.586352,
+            51.3211658
+          ],
+          [
+            -0.590073,
+            51.3177576
+          ],
+          [
+            -0.5942554,
+            51.3184823
+          ],
+          [
+            -0.5967247,
+            51.3203283
+          ],
+          [
+            -0.5975022,
+            51.3221271
+          ],
+          [
+            -0.6039414,
+            51.322276
+          ],
+          [
+            -0.6060582,
+            51.3215638
+          ],
+          [
+            -0.6059227,
+            51.3198807
+          ],
+          [
+            -0.60682,
+            51.3196306
+          ],
+          [
+            -0.6103113,
+            51.3204454
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5562091,
+          51.3190626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Eastmead",
+        "atcoCode": "40004404204B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5814603,
+          51.31831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Roffords",
+        "atcoCode": "40004404117B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5832103,
+          51.3192664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Colliers Close",
+        "atcoCode": "40004404116A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5820222,
+          51.3205649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Tracious Close",
+        "atcoCode": "40004404115A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5809621,
+          51.3219009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Sythwood School",
+        "atcoCode": "40004404107A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5840171,
+          51.3233587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Watercress Way",
+        "atcoCode": "40004404106A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.586352,
+          51.3211658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Waitrose",
+        "atcoCode": "40004404146B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.590073,
+          51.3177576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Brockhill",
+        "atcoCode": "40004404145A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5942554,
+          51.3184823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Tregarth Place",
+        "atcoCode": "40004404243A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5967247,
+          51.3203283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Hawkswell Close",
+        "atcoCode": "40004404144B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5975022,
+          51.3221271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Langmans Way",
+        "atcoCode": "40004404143B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6039414,
+          51.322276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Chipstead Court",
+        "atcoCode": "40004404198B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6060582,
+          51.3215638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Randolph Close",
+        "atcoCode": "40004404142B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6059227,
+          51.3198807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Robin Hood Road",
+        "atcoCode": "40004404102B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.60682,
+          51.3196306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Barnby Road",
+        "atcoCode": "40004404101B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6103113,
+          51.3204454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "91",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    }
+  ]
+}

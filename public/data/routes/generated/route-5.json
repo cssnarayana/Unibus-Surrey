@@ -1,0 +1,1056 @@
+{
+  "schemaVersion": 1,
+  "route": "5",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford local",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 3,
+  "notes": "Discovered in the live Stagecoach feed. Useful local Guildford expansion candidate.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-5.geojson"
+  },
+  "gtfs": {
+    "routeId": "6347",
+    "candidateRouteCount": 18,
+    "selectedTripCount": 224,
+    "extractedDirectionCount": 2
+  },
+  "directions": [
+    {
+      "id": "5-1-gatwick-south-atlantic-house",
+      "directionId": "1",
+      "name": "Gatwick South, Atlantic House",
+      "representativeTripId": "VJ04376d74d03bc0970f2756f29759c19d54f5fa03",
+      "stopCount": 40,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0180",
+          "naptanCode": "wsxajwgd",
+          "name": "Pound Hill Parade",
+          "lat": 51.1174341,
+          "lon": -0.154191,
+          "arrivalTime": "19:02:00",
+          "departureTime": "19:02:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0179",
+          "naptanCode": "wsxajwga",
+          "name": "Burleys Road",
+          "lat": 51.1161896,
+          "lon": -0.1511258,
+          "arrivalTime": "19:02:00",
+          "departureTime": "19:02:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0177",
+          "naptanCode": "wsxajwdt",
+          "name": "Hillcrest Close",
+          "lat": 51.1155679,
+          "lon": -0.1487788,
+          "arrivalTime": "19:03:00",
+          "departureTime": "19:03:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0169",
+          "naptanCode": "wsxajwap",
+          "name": "Ashurst Drive",
+          "lat": 51.1162469,
+          "lon": -0.1450939,
+          "arrivalTime": "19:04:00",
+          "departureTime": "19:04:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0172",
+          "naptanCode": "wsxajwda",
+          "name": "Kelso Close",
+          "lat": 51.1177845,
+          "lon": -0.1422461,
+          "arrivalTime": "19:05:00",
+          "departureTime": "19:05:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0174",
+          "naptanCode": "wsxajwdj",
+          "name": "Sedgefield Close",
+          "lat": 51.1198713,
+          "lon": -0.145106,
+          "arrivalTime": "19:06:00",
+          "departureTime": "19:06:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0176",
+          "naptanCode": "wsxajwdp",
+          "name": "Wentworth Drive",
+          "lat": 51.1208721,
+          "lon": -0.147538,
+          "arrivalTime": "19:06:00",
+          "departureTime": "19:06:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0556",
+          "naptanCode": "wsxgmdtg",
+          "name": "Greyhound Slip",
+          "lat": 51.1215227,
+          "lon": -0.1482979,
+          "arrivalTime": "19:06:00",
+          "departureTime": "19:06:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0444",
+          "naptanCode": "wsxdtdjt",
+          "name": "Heathfield",
+          "lat": 51.1259577,
+          "lon": -0.1478204,
+          "arrivalTime": "19:07:00",
+          "departureTime": "19:07:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0537",
+          "naptanCode": "wsxgdtap",
+          "name": "Orde Close",
+          "lat": 51.1297081,
+          "lon": -0.1478419,
+          "arrivalTime": "19:08:00",
+          "departureTime": "19:08:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0188",
+          "naptanCode": "wsxajwjg",
+          "name": "Haywards",
+          "lat": 51.1304997,
+          "lon": -0.1461523,
+          "arrivalTime": "19:08:00",
+          "departureTime": "19:08:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0187",
+          "naptanCode": "wsxajwjd",
+          "name": "Halifax Close",
+          "lat": 51.1295678,
+          "lon": -0.1435312,
+          "arrivalTime": "19:09:00",
+          "departureTime": "19:09:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0186",
+          "naptanCode": "wsxajwja",
+          "name": "Binney Court",
+          "lat": 51.126936,
+          "lon": -0.1431651,
+          "arrivalTime": "19:09:00",
+          "departureTime": "19:09:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0185",
+          "naptanCode": "wsxajwgw",
+          "name": "Walton Heath",
+          "lat": 51.125342,
+          "lon": -0.145287,
+          "arrivalTime": "19:10:00",
+          "departureTime": "19:10:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0184",
+          "naptanCode": "wsxajwgt",
+          "name": "Blindley Road",
+          "lat": 51.126714,
+          "lon": -0.146775,
+          "arrivalTime": "19:11:00",
+          "departureTime": "19:11:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0190",
+          "naptanCode": "wsxajwjp",
+          "name": "Worth Park",
+          "lat": 51.1283447,
+          "lon": -0.1480679,
+          "arrivalTime": "19:11:00",
+          "departureTime": "19:11:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0192",
+          "naptanCode": "wsxajwjw",
+          "name": "Balliol Close",
+          "lat": 51.128662,
+          "lon": -0.151743,
+          "arrivalTime": "19:12:00",
+          "departureTime": "19:12:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0195",
+          "naptanCode": "wsxajwmg",
+          "name": "Peterhouse Parade",
+          "lat": 51.1270544,
+          "lon": -0.1546221,
+          "arrivalTime": "19:14:00",
+          "departureTime": "19:14:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0197",
+          "naptanCode": "wsxajwmp",
+          "name": "Burns Road",
+          "lat": 51.123799,
+          "lon": -0.155767,
+          "arrivalTime": "19:15:00",
+          "departureTime": "19:15:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0199",
+          "naptanCode": "wsxajwmw",
+          "name": "Tennyson Close",
+          "lat": 51.1234587,
+          "lon": -0.1592811,
+          "arrivalTime": "19:16:00",
+          "departureTime": "19:16:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "4400CY0201",
+          "naptanCode": "wsxajwpd",
+          "name": "Park Way",
+          "lat": 51.1195106,
+          "lon": -0.1592666,
+          "arrivalTime": "19:17:00",
+          "departureTime": "19:17:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "4400CY0203",
+          "naptanCode": "wsxajwpj",
+          "name": "Three Bridges Station",
+          "lat": 51.1180487,
+          "lon": -0.1623824,
+          "arrivalTime": "19:19:00",
+          "departureTime": "19:19:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "4400CY0242",
+          "naptanCode": "wsxamapa",
+          "name": "Squareabout",
+          "lat": 51.1138532,
+          "lon": -0.1701069,
+          "arrivalTime": "19:21:00",
+          "departureTime": "19:21:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "4400CY0240",
+          "naptanCode": "wsxamamt",
+          "name": "Haslett Avenue East",
+          "lat": 51.1142284,
+          "lon": -0.1751212,
+          "arrivalTime": "19:22:00",
+          "departureTime": "19:22:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "4400CY0297",
+          "naptanCode": "wsxamdpw",
+          "name": "Bus Station",
+          "lat": 51.1132908,
+          "lon": -0.1871165,
+          "arrivalTime": "19:25:00",
+          "departureTime": "19:28:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "4400CY0302",
+          "naptanCode": "wsxamdtm",
+          "name": "Broadway",
+          "lat": 51.116042,
+          "lon": -0.188266,
+          "arrivalTime": "19:29:00",
+          "departureTime": "19:29:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "4400CY0327",
+          "naptanCode": "wsxamgjd",
+          "name": "Multiplex",
+          "lat": 51.118564,
+          "lon": -0.1890677,
+          "arrivalTime": "19:30:00",
+          "departureTime": "19:30:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "4400CY0289",
+          "naptanCode": "wsxamdmt",
+          "name": "London Road South",
+          "lat": 51.1217826,
+          "lon": -0.1884274,
+          "arrivalTime": "19:31:00",
+          "departureTime": "19:31:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "4400CY0286",
+          "naptanCode": "wsxamdmg",
+          "name": "Crowne Plaza Hotel",
+          "lat": 51.1260238,
+          "lon": -0.1893619,
+          "arrivalTime": "19:33:00",
+          "departureTime": "19:33:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "4400CY0283",
+          "naptanCode": "wsxamdjw",
+          "name": "Swallow Road",
+          "lat": 51.1266554,
+          "lon": -0.1958968,
+          "arrivalTime": "19:34:00",
+          "departureTime": "19:34:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "4400CY0565",
+          "naptanCode": "wsxgdwmd",
+          "name": "Langley Parade",
+          "lat": 51.1279072,
+          "lon": -0.1977631,
+          "arrivalTime": "19:35:00",
+          "departureTime": "19:35:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "4400CY0317",
+          "naptanCode": "wsxamgat",
+          "name": "Medlar Close",
+          "lat": 51.1297001,
+          "lon": -0.1950636,
+          "arrivalTime": "19:35:00",
+          "departureTime": "19:35:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "4400CY0320",
+          "naptanCode": "wsxamgdg",
+          "name": "Beckett Lane",
+          "lat": 51.1311746,
+          "lon": -0.1915473,
+          "arrivalTime": "19:36:00",
+          "departureTime": "19:36:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "4400CY0321",
+          "naptanCode": "wsxamgdj",
+          "name": "Langley Green Hospital",
+          "lat": 51.131003,
+          "lon": -0.1874377,
+          "arrivalTime": "19:37:00",
+          "departureTime": "19:37:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "4400CY0612",
+          "naptanCode": "wsxadjm",
+          "name": "London Road County Oak",
+          "lat": 51.13294,
+          "lon": -0.186196,
+          "arrivalTime": "19:38:00",
+          "departureTime": "19:38:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "4400CY0312",
+          "naptanCode": "wsxamgad",
+          "name": "Betts Way",
+          "lat": 51.1362529,
+          "lon": -0.1861458,
+          "arrivalTime": "19:38:00",
+          "departureTime": "19:38:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "4400CY0313",
+          "naptanCode": "wsxamgag",
+          "name": "Gatwick Manor Hotel",
+          "lat": 51.1393616,
+          "lon": -0.1853807,
+          "arrivalTime": "19:38:00",
+          "departureTime": "19:38:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "4400CY0314",
+          "naptanCode": "wsxamgaj",
+          "name": "Lowfield Heath Roundabout",
+          "lat": 51.1444849,
+          "lon": -0.1817342,
+          "arrivalTime": "19:39:00",
+          "departureTime": "19:39:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "4400CY0342",
+          "naptanCode": "wsxamgpg",
+          "name": "Gatwick South Terminal",
+          "lat": 51.1578721,
+          "lon": -0.162531,
+          "arrivalTime": "19:43:00",
+          "departureTime": "19:43:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "4400CY0602",
+          "naptanCode": "wsxwadgt",
+          "name": "Atlantic House",
+          "lat": 51.158841,
+          "lon": -0.164366,
+          "arrivalTime": "19:44:00",
+          "departureTime": "19:44:00"
+        }
+      ]
+    },
+    {
+      "id": "5-0-pound-hill-worth-rd-parade",
+      "directionId": "0",
+      "name": "Pound Hill, Worth Rd Parade",
+      "representativeTripId": "VJ00ea96338b92c1bfd720b6fa1a0d7c6eafc61786",
+      "stopCount": 20,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0602",
+          "naptanCode": "wsxwadgt",
+          "name": "Atlantic House",
+          "lat": 51.158841,
+          "lon": -0.164366,
+          "arrivalTime": "10:10:00",
+          "departureTime": "10:10:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0343",
+          "naptanCode": "wsxamgpj",
+          "name": "Gatwick South Terminal",
+          "lat": 51.1575488,
+          "lon": -0.1619861,
+          "arrivalTime": "10:12:00",
+          "departureTime": "10:12:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0309",
+          "naptanCode": "wsxamdwm",
+          "name": "Lowfield Heath Roundabout",
+          "lat": 51.1434814,
+          "lon": -0.1831318,
+          "arrivalTime": "10:15:00",
+          "departureTime": "10:15:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0310",
+          "naptanCode": "wsxamdwp",
+          "name": "Gatwick Manor Hotel",
+          "lat": 51.1392572,
+          "lon": -0.1850274,
+          "arrivalTime": "10:16:00",
+          "departureTime": "10:16:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0311",
+          "naptanCode": "wsxamdwt",
+          "name": "Betts Way",
+          "lat": 51.1355821,
+          "lon": -0.1858004,
+          "arrivalTime": "10:17:00",
+          "departureTime": "10:17:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0524",
+          "naptanCode": "wsxgdpwm",
+          "name": "Retail Park",
+          "lat": 51.1328923,
+          "lon": -0.1869064,
+          "arrivalTime": "10:19:00",
+          "departureTime": "10:19:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0322",
+          "naptanCode": "wsxamgdm",
+          "name": "Langley Green Hospital",
+          "lat": 51.1307355,
+          "lon": -0.1870051,
+          "arrivalTime": "10:20:00",
+          "departureTime": "10:20:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0319",
+          "naptanCode": "wsxamgda",
+          "name": "Beckett Lane",
+          "lat": 51.1307021,
+          "lon": -0.1923947,
+          "arrivalTime": "10:21:00",
+          "departureTime": "10:21:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0318",
+          "naptanCode": "wsxamgaw",
+          "name": "Medlar Close",
+          "lat": 51.129371,
+          "lon": -0.195276,
+          "arrivalTime": "10:22:00",
+          "departureTime": "10:22:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0281",
+          "naptanCode": "wsxamdjp",
+          "name": "Langley Parade",
+          "lat": 51.1277871,
+          "lon": -0.1981394,
+          "arrivalTime": "10:24:00",
+          "departureTime": "10:24:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0284",
+          "naptanCode": "wsxamdma",
+          "name": "Swallow Road",
+          "lat": 51.1266042,
+          "lon": -0.1949127,
+          "arrivalTime": "10:25:00",
+          "departureTime": "10:25:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0285",
+          "naptanCode": "wsxamdmd",
+          "name": "Crowne Plaza Hotel",
+          "lat": 51.1260656,
+          "lon": -0.1891601,
+          "arrivalTime": "10:26:00",
+          "departureTime": "10:26:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0288",
+          "naptanCode": "wsxamdmp",
+          "name": "London Road South",
+          "lat": 51.122425,
+          "lon": -0.1881022,
+          "arrivalTime": "10:28:00",
+          "departureTime": "10:28:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0290",
+          "naptanCode": "wsxamdmw",
+          "name": "Multiplex",
+          "lat": 51.119505,
+          "lon": -0.1882736,
+          "arrivalTime": "10:29:00",
+          "departureTime": "10:29:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0305",
+          "naptanCode": "wsxamdwa",
+          "name": "Broadway",
+          "lat": 51.1159673,
+          "lon": -0.1880547,
+          "arrivalTime": "10:31:00",
+          "departureTime": "10:31:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0293",
+          "naptanCode": "wsxamdpg",
+          "name": "Bus Station",
+          "lat": 51.1132222,
+          "lon": -0.1867477,
+          "arrivalTime": "10:33:00",
+          "departureTime": "10:36:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0239",
+          "naptanCode": "wsxamamp",
+          "name": "Haslett Avenue East",
+          "lat": 51.1142708,
+          "lon": -0.1766912,
+          "arrivalTime": "10:38:00",
+          "departureTime": "10:38:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0241",
+          "naptanCode": "wsxamamw",
+          "name": "Squareabout",
+          "lat": 51.114434,
+          "lon": -0.1710126,
+          "arrivalTime": "10:39:00",
+          "departureTime": "10:39:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0205",
+          "naptanCode": "wsxajwpt",
+          "name": "Three Bridges Station",
+          "lat": 51.1183712,
+          "lon": -0.1622982,
+          "arrivalTime": "10:42:00",
+          "departureTime": "10:42:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0180",
+          "naptanCode": "wsxajwgd",
+          "name": "Pound Hill Parade",
+          "lat": 51.1174341,
+          "lon": -0.154191,
+          "arrivalTime": "10:44:00",
+          "departureTime": "10:44:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "4400CY0180",
+      "naptanCode": "wsxajwgd",
+      "name": "Pound Hill Parade",
+      "lat": 51.1174341,
+      "lon": -0.154191
+    },
+    {
+      "atcoCode": "4400CY0179",
+      "naptanCode": "wsxajwga",
+      "name": "Burleys Road",
+      "lat": 51.1161896,
+      "lon": -0.1511258
+    },
+    {
+      "atcoCode": "4400CY0177",
+      "naptanCode": "wsxajwdt",
+      "name": "Hillcrest Close",
+      "lat": 51.1155679,
+      "lon": -0.1487788
+    },
+    {
+      "atcoCode": "4400CY0169",
+      "naptanCode": "wsxajwap",
+      "name": "Ashurst Drive",
+      "lat": 51.1162469,
+      "lon": -0.1450939
+    },
+    {
+      "atcoCode": "4400CY0172",
+      "naptanCode": "wsxajwda",
+      "name": "Kelso Close",
+      "lat": 51.1177845,
+      "lon": -0.1422461
+    },
+    {
+      "atcoCode": "4400CY0174",
+      "naptanCode": "wsxajwdj",
+      "name": "Sedgefield Close",
+      "lat": 51.1198713,
+      "lon": -0.145106
+    },
+    {
+      "atcoCode": "4400CY0176",
+      "naptanCode": "wsxajwdp",
+      "name": "Wentworth Drive",
+      "lat": 51.1208721,
+      "lon": -0.147538
+    },
+    {
+      "atcoCode": "4400CY0556",
+      "naptanCode": "wsxgmdtg",
+      "name": "Greyhound Slip",
+      "lat": 51.1215227,
+      "lon": -0.1482979
+    },
+    {
+      "atcoCode": "4400CY0444",
+      "naptanCode": "wsxdtdjt",
+      "name": "Heathfield",
+      "lat": 51.1259577,
+      "lon": -0.1478204
+    },
+    {
+      "atcoCode": "4400CY0537",
+      "naptanCode": "wsxgdtap",
+      "name": "Orde Close",
+      "lat": 51.1297081,
+      "lon": -0.1478419
+    },
+    {
+      "atcoCode": "4400CY0188",
+      "naptanCode": "wsxajwjg",
+      "name": "Haywards",
+      "lat": 51.1304997,
+      "lon": -0.1461523
+    },
+    {
+      "atcoCode": "4400CY0187",
+      "naptanCode": "wsxajwjd",
+      "name": "Halifax Close",
+      "lat": 51.1295678,
+      "lon": -0.1435312
+    },
+    {
+      "atcoCode": "4400CY0186",
+      "naptanCode": "wsxajwja",
+      "name": "Binney Court",
+      "lat": 51.126936,
+      "lon": -0.1431651
+    },
+    {
+      "atcoCode": "4400CY0185",
+      "naptanCode": "wsxajwgw",
+      "name": "Walton Heath",
+      "lat": 51.125342,
+      "lon": -0.145287
+    },
+    {
+      "atcoCode": "4400CY0184",
+      "naptanCode": "wsxajwgt",
+      "name": "Blindley Road",
+      "lat": 51.126714,
+      "lon": -0.146775
+    },
+    {
+      "atcoCode": "4400CY0190",
+      "naptanCode": "wsxajwjp",
+      "name": "Worth Park",
+      "lat": 51.1283447,
+      "lon": -0.1480679
+    },
+    {
+      "atcoCode": "4400CY0192",
+      "naptanCode": "wsxajwjw",
+      "name": "Balliol Close",
+      "lat": 51.128662,
+      "lon": -0.151743
+    },
+    {
+      "atcoCode": "4400CY0195",
+      "naptanCode": "wsxajwmg",
+      "name": "Peterhouse Parade",
+      "lat": 51.1270544,
+      "lon": -0.1546221
+    },
+    {
+      "atcoCode": "4400CY0197",
+      "naptanCode": "wsxajwmp",
+      "name": "Burns Road",
+      "lat": 51.123799,
+      "lon": -0.155767
+    },
+    {
+      "atcoCode": "4400CY0199",
+      "naptanCode": "wsxajwmw",
+      "name": "Tennyson Close",
+      "lat": 51.1234587,
+      "lon": -0.1592811
+    },
+    {
+      "atcoCode": "4400CY0201",
+      "naptanCode": "wsxajwpd",
+      "name": "Park Way",
+      "lat": 51.1195106,
+      "lon": -0.1592666
+    },
+    {
+      "atcoCode": "4400CY0203",
+      "naptanCode": "wsxajwpj",
+      "name": "Three Bridges Station",
+      "lat": 51.1180487,
+      "lon": -0.1623824
+    },
+    {
+      "atcoCode": "4400CY0242",
+      "naptanCode": "wsxamapa",
+      "name": "Squareabout",
+      "lat": 51.1138532,
+      "lon": -0.1701069
+    },
+    {
+      "atcoCode": "4400CY0240",
+      "naptanCode": "wsxamamt",
+      "name": "Haslett Avenue East",
+      "lat": 51.1142284,
+      "lon": -0.1751212
+    },
+    {
+      "atcoCode": "4400CY0297",
+      "naptanCode": "wsxamdpw",
+      "name": "Bus Station",
+      "lat": 51.1132908,
+      "lon": -0.1871165
+    },
+    {
+      "atcoCode": "4400CY0302",
+      "naptanCode": "wsxamdtm",
+      "name": "Broadway",
+      "lat": 51.116042,
+      "lon": -0.188266
+    },
+    {
+      "atcoCode": "4400CY0327",
+      "naptanCode": "wsxamgjd",
+      "name": "Multiplex",
+      "lat": 51.118564,
+      "lon": -0.1890677
+    },
+    {
+      "atcoCode": "4400CY0289",
+      "naptanCode": "wsxamdmt",
+      "name": "London Road South",
+      "lat": 51.1217826,
+      "lon": -0.1884274
+    },
+    {
+      "atcoCode": "4400CY0286",
+      "naptanCode": "wsxamdmg",
+      "name": "Crowne Plaza Hotel",
+      "lat": 51.1260238,
+      "lon": -0.1893619
+    },
+    {
+      "atcoCode": "4400CY0283",
+      "naptanCode": "wsxamdjw",
+      "name": "Swallow Road",
+      "lat": 51.1266554,
+      "lon": -0.1958968
+    },
+    {
+      "atcoCode": "4400CY0565",
+      "naptanCode": "wsxgdwmd",
+      "name": "Langley Parade",
+      "lat": 51.1279072,
+      "lon": -0.1977631
+    },
+    {
+      "atcoCode": "4400CY0317",
+      "naptanCode": "wsxamgat",
+      "name": "Medlar Close",
+      "lat": 51.1297001,
+      "lon": -0.1950636
+    },
+    {
+      "atcoCode": "4400CY0320",
+      "naptanCode": "wsxamgdg",
+      "name": "Beckett Lane",
+      "lat": 51.1311746,
+      "lon": -0.1915473
+    },
+    {
+      "atcoCode": "4400CY0321",
+      "naptanCode": "wsxamgdj",
+      "name": "Langley Green Hospital",
+      "lat": 51.131003,
+      "lon": -0.1874377
+    },
+    {
+      "atcoCode": "4400CY0612",
+      "naptanCode": "wsxadjm",
+      "name": "London Road County Oak",
+      "lat": 51.13294,
+      "lon": -0.186196
+    },
+    {
+      "atcoCode": "4400CY0312",
+      "naptanCode": "wsxamgad",
+      "name": "Betts Way",
+      "lat": 51.1362529,
+      "lon": -0.1861458
+    },
+    {
+      "atcoCode": "4400CY0313",
+      "naptanCode": "wsxamgag",
+      "name": "Gatwick Manor Hotel",
+      "lat": 51.1393616,
+      "lon": -0.1853807
+    },
+    {
+      "atcoCode": "4400CY0314",
+      "naptanCode": "wsxamgaj",
+      "name": "Lowfield Heath Roundabout",
+      "lat": 51.1444849,
+      "lon": -0.1817342
+    },
+    {
+      "atcoCode": "4400CY0342",
+      "naptanCode": "wsxamgpg",
+      "name": "Gatwick South Terminal",
+      "lat": 51.1578721,
+      "lon": -0.162531
+    },
+    {
+      "atcoCode": "4400CY0602",
+      "naptanCode": "wsxwadgt",
+      "name": "Atlantic House",
+      "lat": 51.158841,
+      "lon": -0.164366
+    },
+    {
+      "atcoCode": "4400CY0343",
+      "naptanCode": "wsxamgpj",
+      "name": "Gatwick South Terminal",
+      "lat": 51.1575488,
+      "lon": -0.1619861
+    },
+    {
+      "atcoCode": "4400CY0309",
+      "naptanCode": "wsxamdwm",
+      "name": "Lowfield Heath Roundabout",
+      "lat": 51.1434814,
+      "lon": -0.1831318
+    },
+    {
+      "atcoCode": "4400CY0310",
+      "naptanCode": "wsxamdwp",
+      "name": "Gatwick Manor Hotel",
+      "lat": 51.1392572,
+      "lon": -0.1850274
+    },
+    {
+      "atcoCode": "4400CY0311",
+      "naptanCode": "wsxamdwt",
+      "name": "Betts Way",
+      "lat": 51.1355821,
+      "lon": -0.1858004
+    },
+    {
+      "atcoCode": "4400CY0524",
+      "naptanCode": "wsxgdpwm",
+      "name": "Retail Park",
+      "lat": 51.1328923,
+      "lon": -0.1869064
+    },
+    {
+      "atcoCode": "4400CY0322",
+      "naptanCode": "wsxamgdm",
+      "name": "Langley Green Hospital",
+      "lat": 51.1307355,
+      "lon": -0.1870051
+    },
+    {
+      "atcoCode": "4400CY0319",
+      "naptanCode": "wsxamgda",
+      "name": "Beckett Lane",
+      "lat": 51.1307021,
+      "lon": -0.1923947
+    },
+    {
+      "atcoCode": "4400CY0318",
+      "naptanCode": "wsxamgaw",
+      "name": "Medlar Close",
+      "lat": 51.129371,
+      "lon": -0.195276
+    },
+    {
+      "atcoCode": "4400CY0281",
+      "naptanCode": "wsxamdjp",
+      "name": "Langley Parade",
+      "lat": 51.1277871,
+      "lon": -0.1981394
+    },
+    {
+      "atcoCode": "4400CY0284",
+      "naptanCode": "wsxamdma",
+      "name": "Swallow Road",
+      "lat": 51.1266042,
+      "lon": -0.1949127
+    },
+    {
+      "atcoCode": "4400CY0285",
+      "naptanCode": "wsxamdmd",
+      "name": "Crowne Plaza Hotel",
+      "lat": 51.1260656,
+      "lon": -0.1891601
+    },
+    {
+      "atcoCode": "4400CY0288",
+      "naptanCode": "wsxamdmp",
+      "name": "London Road South",
+      "lat": 51.122425,
+      "lon": -0.1881022
+    },
+    {
+      "atcoCode": "4400CY0290",
+      "naptanCode": "wsxamdmw",
+      "name": "Multiplex",
+      "lat": 51.119505,
+      "lon": -0.1882736
+    },
+    {
+      "atcoCode": "4400CY0305",
+      "naptanCode": "wsxamdwa",
+      "name": "Broadway",
+      "lat": 51.1159673,
+      "lon": -0.1880547
+    },
+    {
+      "atcoCode": "4400CY0293",
+      "naptanCode": "wsxamdpg",
+      "name": "Bus Station",
+      "lat": 51.1132222,
+      "lon": -0.1867477
+    },
+    {
+      "atcoCode": "4400CY0239",
+      "naptanCode": "wsxamamp",
+      "name": "Haslett Avenue East",
+      "lat": 51.1142708,
+      "lon": -0.1766912
+    },
+    {
+      "atcoCode": "4400CY0241",
+      "naptanCode": "wsxamamw",
+      "name": "Squareabout",
+      "lat": 51.114434,
+      "lon": -0.1710126
+    },
+    {
+      "atcoCode": "4400CY0205",
+      "naptanCode": "wsxajwpt",
+      "name": "Three Bridges Station",
+      "lat": 51.1183712,
+      "lon": -0.1622982
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-5.geojson"
+  },
+  "updatedAt": "2026-07-01T19:21:33.165Z"
+}

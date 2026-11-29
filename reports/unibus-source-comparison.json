@@ -1,0 +1,1386 @@
+{
+  "baseline": "backups/codex-hardening-20260902T190000Z",
+  "note": "Not-in-snapshot is not proof of creation by this run: the backup covers selected source/config roots, not all historical files.",
+  "files": [
+    {
+      "path": ".env.example",
+      "baselineSha256": "512928f5d4a3d696096bd049d95adac624cfa808ed28bfadcf415bf6dab1b1b4",
+      "finalSha256": "d68d4101211fd2f11ed56f5f7cf99d5406669a0061033300c1371558ac6b647e",
+      "status": "changed"
+    },
+    {
+      "path": ".gitignore",
+      "baselineSha256": null,
+      "finalSha256": "46b6f114047a2871b3be6e25d4a3877bc4c8f93fef61feeabffeef4305dd8fa5",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "AGENTS.md",
+      "baselineSha256": null,
+      "finalSha256": "e3447d84251880fb34cfae09131cb4c57471529bbfe60976a3245793cf621627",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "README.md",
+      "baselineSha256": null,
+      "finalSha256": "ec20a29bbe53d46accee43f6580173efb94b23398f6b1a1a2f23f9098ac1e613",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "app/api/buses/route.ts",
+      "baselineSha256": "3ec5a9e500ab31f7807521405dd267d9ded3cbc321f05c43aab7623a84373267",
+      "finalSha256": "3ec5a9e500ab31f7807521405dd267d9ded3cbc321f05c43aab7623a84373267",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/catchability/route.ts",
+      "baselineSha256": "9bd835e2e1c81cc7d469b3f8b021a8ffcdb7165594f0f7403fdd7586115f7a0a",
+      "finalSha256": "d6e795789c51fc32426bbefaea0834a7cef09752d6ce068cfe4d07485b596bd1",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/chat/route.ts",
+      "baselineSha256": "42cc689cafaa3ff0c6492cdc36e283ffbe695d2e7d08802c41c9510bd593e085",
+      "finalSha256": "ae4358bfd1e32ada113f33cdd72018c337f8ede8e2442a94695ee1a506009e02",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/departures/route.ts",
+      "baselineSha256": "53bf3c20b13e8d73f0bb3dfe7c30dcd94c5420894998dd7419b5b479f1237fb6",
+      "finalSha256": "53bf3c20b13e8d73f0bb3dfe7c30dcd94c5420894998dd7419b5b479f1237fb6",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/dev/live-stagecoach-lines/route.ts",
+      "baselineSha256": "1c112f3cc4c353298d5a761a695d667e899dd86682c996d18d15f85b613f0d31",
+      "finalSha256": "1c112f3cc4c353298d5a761a695d667e899dd86682c996d18d15f85b613f0d31",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/eta/route.ts",
+      "baselineSha256": "242595fedb1e64085ba7b02f76b6f8982b20c1411596e5e7e09c4fb3cd7aa4ee",
+      "finalSha256": "a9c64901a6528dd799c1674fe82bc2d66c519c7993f7095ebdebcc070c3035bc",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/fare-stops/route.ts",
+      "baselineSha256": "f29b102477590b81b9ef6dc253b6e5356206dcba5a9b9dd2277091773bc12cc3",
+      "finalSha256": "f29b102477590b81b9ef6dc253b6e5356206dcba5a9b9dd2277091773bc12cc3",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/fares/calculate/route.ts",
+      "baselineSha256": "6499c2fd26599e6215cc90e2b2112b26b50a752194a65161be45739b359715fe",
+      "finalSha256": "976a7b992e009eaccec15b4cd8203a207f06f93453224b713910bc57c04189d5",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/fares/inspect/route.ts",
+      "baselineSha256": "5a8049b3c60eb0bfc659c6cbc02f2915214a90fcccef429983369d7726021167",
+      "finalSha256": "5a8049b3c60eb0bfc659c6cbc02f2915214a90fcccef429983369d7726021167",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/fares/route1/route.ts",
+      "baselineSha256": "9d51c4d1219f575faf39d010af3e87fd1a80be59a0fac4c97437e87451889199",
+      "finalSha256": "9d51c4d1219f575faf39d010af3e87fd1a80be59a0fac4c97437e87451889199",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/get-off-alert/route.ts",
+      "baselineSha256": "963fee575df4670d27ef58f8956490f43d6708c615e0c0c80a68816d41333146",
+      "finalSha256": "aac67ee6d187a1e3dae8cb4fe3a318722eead8ed1591492dd73f2257078ba020",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/health/route.ts",
+      "baselineSha256": "e6bfa633ad97dce00bcc40a40726bb2690364310968528d0e11f6d92cc8ed07d",
+      "finalSha256": "e6bfa633ad97dce00bcc40a40726bb2690364310968528d0e11f6d92cc8ed07d",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/journey-options/route.ts",
+      "baselineSha256": "ecd3473a8f4f25c4cce6bda7a5a2f10958de0c616ad394e0cf4ceaa9bec70b78",
+      "finalSha256": "ecd3473a8f4f25c4cce6bda7a5a2f10958de0c616ad394e0cf4ceaa9bec70b78",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/journey-planner/route.ts",
+      "baselineSha256": "a62724feefe9122394c098ad86da9bfae001dc1ebc3550d6e6519a30c9012e65",
+      "finalSha256": "e1316ca08aab064e4f4b0c07584e5a011e7005782a3debd61993c88f85014370",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/journey/route.ts",
+      "baselineSha256": "15a3fa3a5181b4e3c019ba7b3282a3a73eca06dfdaf6451e00152e75f9901e22",
+      "finalSha256": "15a3fa3a5181b4e3c019ba7b3282a3a73eca06dfdaf6451e00152e75f9901e22",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/route-geometry/route.ts",
+      "baselineSha256": "9bc3e4bbad9e98ce7bce4c7e0ec2cc8cf0c2b2dcfd61635dbfdb85fa3739a0a6",
+      "finalSha256": "0769499852b910d03f1906699b7cabc7b1592e1b9f1c32edfebfd6ad2f3ee297",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/route-line/route.ts",
+      "baselineSha256": "f1d601be7f6de621c2461cf902f095aa08892abf5d496761652ed2961553fb9f",
+      "finalSha256": "fb8ca3a1b253f7e95427f284ca84eb22465e43c96e667aa4046e31849bf2415f",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/route1/timetable-inspect/route.ts",
+      "baselineSha256": "45a9f6a0ad33c929942822eceb0e16623ce0e95eb44efe3a64f9a851b69dce8d",
+      "finalSha256": "45a9f6a0ad33c929942822eceb0e16623ce0e95eb44efe3a64f9a851b69dce8d",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/api/stops/route.ts",
+      "baselineSha256": "2a6dcf71f2d139601ec4616a7f3a3bc2fca033eecdda11783b4d265f5f3cda2e",
+      "finalSha256": "62c923f658ee7c14b8091c33adb7d1fde60efc3454484466dc062bce2d02dcfa",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/timetable/route.ts",
+      "baselineSha256": "8c13ea72acbb1c628f9d696f0e8fdddfddbf16da7d8dd66ebe28eb7f28ec8614",
+      "finalSha256": "767a8d1f4c57a9d1c5370861a9b87ffbb5c6eff69f256ff74a7044e90d7cd337",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/vehicles/route.ts",
+      "baselineSha256": "0861bc88822fc55923be7bce58342fbc6c6792c892620e177b2efcbe12cbd4f8",
+      "finalSha256": "ada6a03173b8e2174616145abea5da9b18c0abc0f000d84ed828a1c508e8ba75",
+      "status": "changed"
+    },
+    {
+      "path": "app/api/weather/route.ts",
+      "baselineSha256": "286eb3b7c671d35137b4a803e4a24c1d3e3d6a1317faed4131445a993f43f76b",
+      "finalSha256": "18317bde02877957ded4f6773b25f8cb7610bb07195d88c0118a1b9829443b05",
+      "status": "changed"
+    },
+    {
+      "path": "app/components/DepartureBoard.tsx",
+      "baselineSha256": "61a95a7b43484ea05de3042c16e5a36e7523bae2bc422b8d647f11586a615db0",
+      "finalSha256": "61a95a7b43484ea05de3042c16e5a36e7523bae2bc422b8d647f11586a615db0",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/components/JourneyPlanner.tsx",
+      "baselineSha256": "f579f02fead911d5b6d16ce39d8406c0f2e5fcd7bbe6aaa1c42afcaacaaa5be1",
+      "finalSha256": "f579f02fead911d5b6d16ce39d8406c0f2e5fcd7bbe6aaa1c42afcaacaaa5be1",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/components/PWARegister.tsx",
+      "baselineSha256": "6edbbc7b1d6397004474c0bf88ead88310cfcb39b6a8d47ed0f3694ea1cd5283",
+      "finalSha256": "6edbbc7b1d6397004474c0bf88ead88310cfcb39b6a8d47ed0f3694ea1cd5283",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/components/TimetableView.tsx",
+      "baselineSha256": "c0ac303b2cf706793aa3c525056479312f4344b6da86fef9ed72a65ef30b2d97",
+      "finalSha256": "c0ac303b2cf706793aa3c525056479312f4344b6da86fef9ed72a65ef30b2d97",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/favicon.ico",
+      "baselineSha256": null,
+      "finalSha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "app/globals.css",
+      "baselineSha256": null,
+      "finalSha256": "85ef4bf21fb28ca707d6db92f4c1aeaaf363d21cbca977e0fb8dd6645f771013",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "app/layout.tsx",
+      "baselineSha256": "ef1f2a0d46cff25b2892653ae76c0ee8216664bb0199a15ff9857e6a248db0ae",
+      "finalSha256": "ef1f2a0d46cff25b2892653ae76c0ee8216664bb0199a15ff9857e6a248db0ae",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/page.tsx",
+      "baselineSha256": "e60dff6b1ba1d3c61fc091d8bc35ea743d3372e0d6dde33c5f274b9b2ac72136",
+      "finalSha256": "37f6ba637311fa4031f663987d3489d38ff6cfe7234251d8fd276ccab6ebeaa8",
+      "status": "changed"
+    },
+    {
+      "path": "app/routes/[route]/page.tsx",
+      "baselineSha256": "f1c2eb20e1ac108e71c37d4d72aec41d0948a3c2c37e6b26bfbe64e35b989120",
+      "finalSha256": "f1c2eb20e1ac108e71c37d4d72aec41d0948a3c2c37e6b26bfbe64e35b989120",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/routes/page.tsx",
+      "baselineSha256": "7cc7ce626e9e1e6eef14e7a31b3694a2fe8466e1d62ab1d09216969a4df99cce",
+      "finalSha256": "7cc7ce626e9e1e6eef14e7a31b3694a2fe8466e1d62ab1d09216969a4df99cce",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/surrey-live/page.tsx",
+      "baselineSha256": "8f831ebe1c9845211e002f60882dd8f0de95cfbbe3ddfd876d67897fecb3af65",
+      "finalSha256": "8f831ebe1c9845211e002f60882dd8f0de95cfbbe3ddfd876d67897fecb3af65",
+      "status": "unchanged"
+    },
+    {
+      "path": "app/surrey-map/page.tsx",
+      "baselineSha256": "d36a931e9b5a8a94bf5075bd2bfe0267a10326648eef9c89e3a18b80223a72a8",
+      "finalSha256": "d36a931e9b5a8a94bf5075bd2bfe0267a10326648eef9c89e3a18b80223a72a8",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/BusMap.tsx",
+      "baselineSha256": "874c76daba36147a0b6377295717b7e31080736e0ecaa575aac9d0d2b1366bc7",
+      "finalSha256": "5412c1830d916991e441f651d360b1b1a3dfadffbf0d52f704d0defdfb58b24c",
+      "status": "changed"
+    },
+    {
+      "path": "components/CatchabilityCard.tsx",
+      "baselineSha256": "2ec5a67da614645b74dc5edcae0c0c0145fbc8e389210206130147007102168b",
+      "finalSha256": "5775f9b488c183630bc78fa1a31dc4b46a2c228e7378fdc427966f96520f0e73",
+      "status": "changed"
+    },
+    {
+      "path": "components/FareEstimator.tsx",
+      "baselineSha256": "4e4afce0da2188b843ceae2e953504dd0d0dcfe096e2f93b1565e498cb554cbe",
+      "finalSha256": "4e4afce0da2188b843ceae2e953504dd0d0dcfe096e2f93b1565e498cb554cbe",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/GetOffAlert.tsx",
+      "baselineSha256": "20d93b3ea928194c8d3f2d6261ed762c7cffb42c835c98c45ead1c9b7b1dd933",
+      "finalSha256": "683197785c00a5d75e31b8deba6475f6e4be28fd4f68155d12f041eca90c4111",
+      "status": "changed"
+    },
+    {
+      "path": "components/JourneyFinder.tsx",
+      "baselineSha256": "35b33c324f73dfa02a8d850e97d76ee23a1ad5216b4b6564c397a07f70a5cbca",
+      "finalSha256": "35b33c324f73dfa02a8d850e97d76ee23a1ad5216b4b6564c397a07f70a5cbca",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/JourneyTicketsPlanner.tsx",
+      "baselineSha256": "ff419038f5077b91845751b055a76690191a39553f4483b3e247b30ff09c1484",
+      "finalSha256": "07ffaf95c65648795d0f07e088c844d831767ddcfec724131c737e5c03085661",
+      "status": "changed"
+    },
+    {
+      "path": "components/LiveETA.tsx",
+      "baselineSha256": "34410777269c66bc9c8cfd2eeab9f65b9e9517092a5e4b711a044838fd1523d0",
+      "finalSha256": "34410777269c66bc9c8cfd2eeab9f65b9e9517092a5e4b711a044838fd1523d0",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/RouteSelector.tsx",
+      "baselineSha256": "522549ac43128e101d0f456b3bced691b77100f8cf3627697672bfd0ce0dd32e",
+      "finalSha256": "522549ac43128e101d0f456b3bced691b77100f8cf3627697672bfd0ce0dd32e",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/SurreyStopPicker.tsx",
+      "baselineSha256": "957af95a658b6158e8251fe2387487b549de0ef45daf95af08723aba18624c96",
+      "finalSha256": "e181f69fc1d6ec2fe8ea5df37edf85a2348488a136f084b3e34a948dbaea1faf",
+      "status": "changed"
+    },
+    {
+      "path": "components/TrustedDepartures.tsx",
+      "baselineSha256": "f2a80eebd9164a1db626cf5dfb3a4401f6e2bee266a3c2b34858fec7eb0706a6",
+      "finalSha256": "2149bdfc4206a28cac0fa61ee53c77235432be2a1d9b8bbbf03ff30dc8b221de",
+      "status": "changed"
+    },
+    {
+      "path": "components/UniBusLogo.tsx",
+      "baselineSha256": "cdaf1ca3b44f21acd647e40f1e8a4f03c95c793eb7108321b8eb1f6a03ed9ab2",
+      "finalSha256": "cdaf1ca3b44f21acd647e40f1e8a4f03c95c793eb7108321b8eb1f6a03ed9ab2",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/WelcomeSplash.tsx",
+      "baselineSha256": "967efe69c38337fd23fe9c8040c47dec64806f22ff5ea3fd4c9d9e3654f1dfc4",
+      "finalSha256": "e547f1045d3c24c5d72b44836c5ae9dc5854196d359dc748d86cb584ed647cb2",
+      "status": "changed"
+    },
+    {
+      "path": "components/surrey/SurreyLiveMap.tsx",
+      "baselineSha256": "2fd98e80ec23fc9904c8300fa3e5cd6b934b2b8b559275fcff2e237c52b07ceb",
+      "finalSha256": "2fd98e80ec23fc9904c8300fa3e5cd6b934b2b8b559275fcff2e237c52b07ceb",
+      "status": "unchanged"
+    },
+    {
+      "path": "components/surrey/SurreyLivePanel.tsx",
+      "baselineSha256": "9c242a4b78d6ef3212af3957006d3d620ded830824e5fa3487d3691f3b3d4bc5",
+      "finalSha256": "9c242a4b78d6ef3212af3957006d3d620ded830824e5fa3487d3691f3b3d4bc5",
+      "status": "unchanged"
+    },
+    {
+      "path": "docs/COLLECTION-ADDITIONS.md",
+      "baselineSha256": null,
+      "finalSha256": "3670c2c69635d62ce611acf2f363b33c4b0105f59a06c436e1a536f2c0b9213b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/HISTORICAL-COLLECTOR.md",
+      "baselineSha256": null,
+      "finalSha256": "6c3c326fbb4d6b7ac73e05e53c0a30769f7d23c65161b87452bb2737fc2a68ca",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/PROBLEM_STATEMENT_AND_BUSINESS_IMPACT.md",
+      "baselineSha256": null,
+      "finalSha256": "d6ec1ee1bc61012409ce6d6ccb26d24c8c5ed57c5146acb9c482ee9671e033eb",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/SERVICE-STOP-INDEX.md",
+      "baselineSha256": null,
+      "finalSha256": "2e02b88f33b2f34a865f38c4febd943608019f42b6e575156d204f7f143638ad",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/SURREY_ROUTE_DATA_STRUCTURE.md",
+      "baselineSha256": null,
+      "finalSha256": "03ecd0f44b37f140ed1cd88fe766166fe62904ccb4a56eb59b9fc770a8965232",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-ARCHITECTURE-AND-API.md",
+      "baselineSha256": null,
+      "finalSha256": "73d35aa92d34f49cf87eaa3d2815f61e7f2a3a7314a6e4e5b248be6f6e01f941",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-CERTIFICATION-GATES-2026-09-02.md",
+      "baselineSha256": null,
+      "finalSha256": "4f6de109ec0e4ee4480a57c2a6d1f03b1f864ddac1b26ea812ab49934e141883",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-HARDENING-CERTIFICATION-2026-09-02.md",
+      "baselineSha256": null,
+      "finalSha256": "51906e430b01caa55e90ef11a4c75352d5db0669ac3058a11596cc11a9a52f1a",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-HARDENING-CHECKPOINT.md",
+      "baselineSha256": null,
+      "finalSha256": "c6e490cffa06bd9e6c23ae23dbcffbafad7a94c516dbcc76ef4c9defb3492438",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-ISSUE-REGISTER-2026-09-02.md",
+      "baselineSha256": null,
+      "finalSha256": "25d415dae53ad325b47783e272c7678dd07462057f47a0501d92f66ae5b1c3b7",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "docs/UNIBUS-MOBILE-ROADMAP-2026-09-02.md",
+      "baselineSha256": null,
+      "finalSha256": "16036a454b5330fc0f214fb8e28a10b00a778d70a9946db009f57df1a33204bb",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "baselineSha256": null,
+      "finalSha256": "08cd1f4553844f9825b9202cf6f1802ce8d5ac52e4533a2c440b372f87500cbb",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "hooks/useLiveVehicles.ts",
+      "baselineSha256": "92514af6d9c08f990caa025f2ea872c428e08cdf35b709c08484080d0d44e012",
+      "finalSha256": "92514af6d9c08f990caa025f2ea872c428e08cdf35b709c08484080d0d44e012",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/bods/apiResponse.ts",
+      "baselineSha256": "6d850802e77a7d90d8d01acb6c8f6ffd3b521d0d0a8990bb1a0067524db6f115",
+      "finalSha256": "6d850802e77a7d90d8d01acb6c8f6ffd3b521d0d0a8990bb1a0067524db6f115",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/bods/freshness.ts",
+      "baselineSha256": "f4cd05287b7b9a405b4a5faf03fe1c7b491f3d5f832f87fb8ab3c418c11afeb5",
+      "finalSha256": "f4cd05287b7b9a405b4a5faf03fe1c7b491f3d5f832f87fb8ab3c418c11afeb5",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/bods/parseSiriVm.ts",
+      "baselineSha256": "07907105690e7f3aef113fdf44fee2048482fa2d54bdc7e89827df09ae0975a1",
+      "finalSha256": "07907105690e7f3aef113fdf44fee2048482fa2d54bdc7e89827df09ae0975a1",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/bods/types.ts",
+      "baselineSha256": "fb500318bb0882e84c0498dfa6681ce392c6f78b759fda2ddf24f7beb2e379b9",
+      "finalSha256": "fb500318bb0882e84c0498dfa6681ce392c6f78b759fda2ddf24f7beb2e379b9",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/clientFetch.ts",
+      "baselineSha256": "67d214ac4721181ba772128e42a83cd3e5f08c5e8ce5fb1cee7274bf2861eddc",
+      "finalSha256": "643099ee2f92cd1711fd0e1e73dcaeb05a1ea337961341c3f34cc36a8cdedb11",
+      "status": "changed"
+    },
+    {
+      "path": "lib/geo/geometry.ts",
+      "baselineSha256": "310c2a24562d5a86bb31041d33fee9100b9c9744b12c1c676f31e9464f55fc08",
+      "finalSha256": "338aa6f8b6238943d4b7b79866696cce975189d01926e1f738bf60972167b810",
+      "status": "changed"
+    },
+    {
+      "path": "lib/geo/passengerLocation.ts",
+      "baselineSha256": null,
+      "finalSha256": "1061818c0e41e5f4a9e4307bf5c902d2578c30c80ba5e28da11638ee26e22d24",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/route1/config.ts",
+      "baselineSha256": "5b16be5f76e630e0484b2db16b199b2fbd19415f6238c557510f993ff2878707",
+      "finalSha256": "5b16be5f76e630e0484b2db16b199b2fbd19415f6238c557510f993ff2878707",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/route1/routePath.ts",
+      "baselineSha256": "39dfca42fd4524eff52a88e9686b461d7734552e5d794dcdadd56fa86767e5aa",
+      "finalSha256": "39dfca42fd4524eff52a88e9686b461d7734552e5d794dcdadd56fa86767e5aa",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/route1/stops.ts",
+      "baselineSha256": "92a089df075f1bb85e717ec9dc5fdc14ace0ae69bddb1b1ecc46b72173907b7a",
+      "finalSha256": "92a089df075f1bb85e717ec9dc5fdc14ace0ae69bddb1b1ecc46b72173907b7a",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/route1/timetable.ts",
+      "baselineSha256": "b048675fa2ae35be5493b50abc5272c0b86d0512afffa31a11255b20b334c82f",
+      "finalSha256": "b048675fa2ae35be5493b50abc5272c0b86d0512afffa31a11255b20b334c82f",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/route1/types.ts",
+      "baselineSha256": "c07d3a8863f7e610dcfb58cf359ec8d4814127f8b9a5a94cb6f5e1c86b543962",
+      "finalSha256": "c07d3a8863f7e610dcfb58cf359ec8d4814127f8b9a5a94cb6f5e1c86b543962",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/server/bodsLiveCache.ts",
+      "baselineSha256": "9144e119bcaa1a39bd950b4472afa5fa92b728196332b0d722a3863d4b654176",
+      "finalSha256": "bf8858b7345d90158175a8999d1578214034a35bbee37d7ced7801d67eba011b",
+      "status": "changed"
+    },
+    {
+      "path": "lib/server/developmentOnlyRoute.ts",
+      "baselineSha256": "3cbda69c35e1819490b9a5ac1d31dbe59fbb74a243b3fa7ccb62ee24c093d0b0",
+      "finalSha256": "3cbda69c35e1819490b9a5ac1d31dbe59fbb74a243b3fa7ccb62ee24c093d0b0",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/server/env.ts",
+      "baselineSha256": "d38aab90aede9bfb773cca3e986423fdc2561fbbb25af754a4cf3651315093e2",
+      "finalSha256": "d38aab90aede9bfb773cca3e986423fdc2561fbbb25af754a4cf3651315093e2",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/server/fetchWithTimeout.ts",
+      "baselineSha256": "41569aa0295422206a0309a7431839d0f29b7eec6db616767177aa8cfa18b6b9",
+      "finalSha256": "41569aa0295422206a0309a7431839d0f29b7eec6db616767177aa8cfa18b6b9",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/server/fetchWithTtlCache.ts",
+      "baselineSha256": "4127e482e05a15d38a2ad9795b806417dd8b76043e97aec2aee5f2cdc242bbfc",
+      "finalSha256": "e2a92b71f61f5d46f10b5dbcc273098ecfc4d070412fb9fdbac412492b55bdca",
+      "status": "changed"
+    },
+    {
+      "path": "lib/server/publicRateLimit.ts",
+      "baselineSha256": null,
+      "finalSha256": "55614ffc496efceefe96ef1765685b261b6014546f770f8e3adacb2442813f3c",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/server/rateLimit.ts",
+      "baselineSha256": "3c13092f4841e966e95a2d214d3ce36140d50f2e3c54998fb7d22b9bb167f541",
+      "finalSha256": "8923f7edbc3d0b8686012e99ab73d990446164601d2fa8a94466ade3d6ed423d",
+      "status": "changed"
+    },
+    {
+      "path": "lib/server/readBoundedText.ts",
+      "baselineSha256": null,
+      "finalSha256": "dde94ea303c902fc7d130af023e76ecbab1d813e2cbe4c5e2cb754fc8441b1d2",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/server/requestValidation.ts",
+      "baselineSha256": null,
+      "finalSha256": "dc03578d29ab969d483c47db1ceb0091cd4920ecf145d87d64d28faefb0b36e5",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/server/runtimeData.ts",
+      "baselineSha256": "eb532a910571722d653e2329b64b9d51368d204e91c1379e0564a2dc643719fc",
+      "finalSha256": "eb532a910571722d653e2329b64b9d51368d204e91c1379e0564a2dc643719fc",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/siri.ts",
+      "baselineSha256": "d4ce49818fc8cb439b7156feaba1aa07c26400b3caf17884d70099c79574d5d2",
+      "finalSha256": "d4ce49818fc8cb439b7156feaba1aa07c26400b3caf17884d70099c79574d5d2",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/surrey/boundary.ts",
+      "baselineSha256": "9f662e8119dfc921ea0a20341d14b2c62f2231f07a3fa0aaf70c77532d29603f",
+      "finalSha256": "9f662e8119dfc921ea0a20341d14b2c62f2231f07a3fa0aaf70c77532d29603f",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/time/london.ts",
+      "baselineSha256": "d9720abe0715004387b246ee16540a6975deda1d413d06051a60be7d79a458e0",
+      "finalSha256": "8200c6ef5adea7c88cc84362c389a03ecf0cc5402080bc3b8702be332277b3ce",
+      "status": "changed"
+    },
+    {
+      "path": "lib/timetable.ts",
+      "baselineSha256": "01c1afa24c9da582c60ee78750a291efb5cabc051e71470afca752dd20045468",
+      "finalSha256": "01c1afa24c9da582c60ee78750a291efb5cabc051e71470afca752dd20045468",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/transit/gtfsDestinationMatcher.ts",
+      "baselineSha256": "b7e73ec4ed2f1b1338ed78e2418527ce556535d3ec98e0ba56556b6d976a19d1",
+      "finalSha256": "b7e73ec4ed2f1b1338ed78e2418527ce556535d3ec98e0ba56556b6d976a19d1",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/transit/gtfsShapeGeometry.ts",
+      "baselineSha256": "a10fb6053aea1da6875dc82d5a594dfc7a5482155bd3166803f7b8653dd3caf2",
+      "finalSha256": "a10fb6053aea1da6875dc82d5a594dfc7a5482155bd3166803f7b8653dd3caf2",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/transit/operatorNames.ts",
+      "baselineSha256": "2c7dd2431c331d5a2beb0115eb1458ea030974b9642f0d38522c38bd9e03826c",
+      "finalSha256": "2c7dd2431c331d5a2beb0115eb1458ea030974b9642f0d38522c38bd9e03826c",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/transit/operatorRegistry.ts",
+      "baselineSha256": "556c8829a9bbf267ea78c845f7a1b92929039b8bb69c1449eb4ee2d79c75cfda",
+      "finalSha256": "556c8829a9bbf267ea78c845f7a1b92929039b8bb69c1449eb4ee2d79c75cfda",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/transit/servicePattern.ts",
+      "baselineSha256": "e007298936136a75d0c7f52fb94e5883b15fc2287dfb29fa6f284b3782f94e0b",
+      "finalSha256": "e007298936136a75d0c7f52fb94e5883b15fc2287dfb29fa6f284b3782f94e0b",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/unibus/catchability.ts",
+      "baselineSha256": "b7833b9ba218190331053f2944c62ea5f924f653cd09090ae29bb7e76ee3bd7c",
+      "finalSha256": "ba1f73ede5210e9926dfe5053fec6d289f22c961d274d405d4822cb11ce6690e",
+      "status": "changed"
+    },
+    {
+      "path": "lib/unibus/deployment.ts",
+      "baselineSha256": null,
+      "finalSha256": "5300a3bdb168760118bd34f370e91fa848fb6344c01888907aed63431b5a8f55",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/unibus/exactTripLeg.ts",
+      "baselineSha256": null,
+      "finalSha256": "dce27f5a8f528054befd2b3404a14621644ae5df276d510dc6f09bfb725d399f",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/unibus/fareEngine.ts",
+      "baselineSha256": "1d412dc3ea90cd505fc680bad93873957942852cf8d8b79fb5079712f53c7eb8",
+      "finalSha256": "1d412dc3ea90cd505fc680bad93873957942852cf8d8b79fb5079712f53c7eb8",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/unibus/journeyEngine.ts",
+      "baselineSha256": "a6893fa458bfecc51b36cf833d9574f8d81fad8cea16cb2bd4f000694b81452e",
+      "finalSha256": "1ac59db058ef84144697966363cfe139d68f292bc26d4c433951180569aa1403",
+      "status": "changed"
+    },
+    {
+      "path": "lib/unibus/liveEta.ts",
+      "baselineSha256": "8cac357890931ca49d73429081e577f6352cca6315fe2b24c149eefa2776696c",
+      "finalSha256": "5f7703993460472b772d6562df6e3fd6eff0997aa19bb44c0e8505505bf79e80",
+      "status": "changed"
+    },
+    {
+      "path": "lib/unibus/mobilityPolicy.ts",
+      "baselineSha256": "be1cc0d246df4c893c8600e66a470a56a7fb0d2c882a84e3ac1b0931936e02ab",
+      "finalSha256": "be1cc0d246df4c893c8600e66a470a56a7fb0d2c882a84e3ac1b0931936e02ab",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/unibus/modelC.ts",
+      "baselineSha256": "98b4706aa6b049ef5cc08da8d03d12230b03794ffd4f48daa4a8073c2b5e8dbf",
+      "finalSha256": "98b4706aa6b049ef5cc08da8d03d12230b03794ffd4f48daa4a8073c2b5e8dbf",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/unibus/rideReminder.ts",
+      "baselineSha256": null,
+      "finalSha256": "b4c6e2e96054a50fe24ce792403305057ba11e288c9fb04f8b0dae44bcffd639",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/unibus/runtime.ts",
+      "baselineSha256": "dd5cab64717d61537f4213bd6a05886f615cf21cca80b078f00f471e0dd1282c",
+      "finalSha256": "dd5cab64717d61537f4213bd6a05886f615cf21cca80b078f00f471e0dd1282c",
+      "status": "unchanged"
+    },
+    {
+      "path": "lib/unibus/serviceCalendar.ts",
+      "baselineSha256": "0ed6f0a0f9544f85a5e3307a668b9ac243fbbd2cd1b062ebde7230dd71151ec6",
+      "finalSha256": "271702123cb79630f0c0defe717f724dd6216505d8500800848040d8330cac76",
+      "status": "changed"
+    },
+    {
+      "path": "lib/unibus/stopPlaceLabels.ts",
+      "baselineSha256": null,
+      "finalSha256": "c94ed1c7c895b78ed26dd949b23d7edcb954a6e5a7cfde19030ec48854f1409b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "lib/unibus/stopPlaces.ts",
+      "baselineSha256": "ca2089bd262e20a34f131e075964b1c3e25bb331f3fc420d5f9a212c6d74787d",
+      "finalSha256": "9edc3480e76fa5edca09b993e188ce1500a3a52e5c59405da46f8cb4f63c0791",
+      "status": "changed"
+    },
+    {
+      "path": "lib/unibus/types.ts",
+      "baselineSha256": "064fda573b8025b35819e11d2b88a32bdfa410b8f6b63692bd2c0cb6e027dcea",
+      "finalSha256": "064fda573b8025b35819e11d2b88a32bdfa410b8f6b63692bd2c0cb6e027dcea",
+      "status": "unchanged"
+    },
+    {
+      "path": "next-env.d.ts",
+      "baselineSha256": null,
+      "finalSha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "next.config.ts",
+      "baselineSha256": "88ff3f3022a090167323cc93fcda88964e5318870040457860331fad28274b12",
+      "finalSha256": "88ff3f3022a090167323cc93fcda88964e5318870040457860331fad28274b12",
+      "status": "unchanged"
+    },
+    {
+      "path": "package-lock.json",
+      "baselineSha256": "4740bc18362db9b5940e8d3d6d29996c77c4df19c8abdde1bff7acd65149c7dc",
+      "finalSha256": "4740bc18362db9b5940e8d3d6d29996c77c4df19c8abdde1bff7acd65149c7dc",
+      "status": "unchanged"
+    },
+    {
+      "path": "package.json",
+      "baselineSha256": "d1135bda03a1aaac8e23fdb39ada70a68d7bea6547b78efb93d9b2bc15665d04",
+      "finalSha256": "d1135bda03a1aaac8e23fdb39ada70a68d7bea6547b78efb93d9b2bc15665d04",
+      "status": "unchanged"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "baselineSha256": null,
+      "finalSha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/route1.geojson",
+      "baselineSha256": null,
+      "finalSha256": "dafbf6fc63c17ed518f2646275cbb9081bbcc49cfcdd97d5c27b8b9bfc84da9f",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/README.md",
+      "baselineSha256": null,
+      "finalSha256": "2365cfbe421c7b48ca780d6619fe823a0380cbfbb8aef799ef69d238c43fea48",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/extracted-routes.json",
+      "baselineSha256": null,
+      "finalSha256": "2d94c401fa0380281d2fdcb12ebe6f068779ced2a4c32f6457624585e3838bc0",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/live-stagecoach-lines.json",
+      "baselineSha256": null,
+      "finalSha256": "a3ed49de581b19eaea0c5a27718bb873a84aca3836c12f567709f637bf3eea3e",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-1.json",
+      "baselineSha256": null,
+      "finalSha256": "c2468a2a722d95f8f30b61a3d9f3546a76183b433096b6523734accb08c438f1",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-2-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "1dc333af8c193ec2bb0e67c29c2ab00a62d756a0939add0e502fab12c5d0e4ab",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-2.geojson",
+      "baselineSha256": null,
+      "finalSha256": "0612b73726cf07c98b5783c4df6fd00b10c28307afa884701871f95f844ab98c",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-2.json",
+      "baselineSha256": null,
+      "finalSha256": "e50407aa2b949683533fdda0a6fccf2a1f2b9bc6880d5b29aae0a16bc91332e3",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-20-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "3e653c36b20ada0004b5c0e3c240e26465209ed24afdc9c8d52d2db8cb8770ba",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-20.geojson",
+      "baselineSha256": null,
+      "finalSha256": "83bea510b8c6e8fa8a5380a52398ab2c4c8ccf4c6bba232b141fce15e67d165c",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-20.json",
+      "baselineSha256": null,
+      "finalSha256": "7a27724a147a7ef1e54581c32cc3a10618b27d85add53694d83ff4eef126cc77",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-300-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "2c72c1ff10d0c4bf9618526632acf2e886fe89d20ef7eccb4bb6c9e2c04510d3",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-300.geojson",
+      "baselineSha256": null,
+      "finalSha256": "a9f76deb544949d8a65cb148896a47b692b615337c72009e2eb4ea1e6940e11a",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-300.json",
+      "baselineSha256": null,
+      "finalSha256": "a7bafe70e33c442fadec7593799d45a7839405fe66d2b7e0405007c05f6dd99e",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-34-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "db2529ec44c9ba0a3738d0b57e5136ea9ead4e41e34d502d61206cef70b33d87",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-34.geojson",
+      "baselineSha256": null,
+      "finalSha256": "551c6197ea086c8f61a30d37ae4a6238ae48f16018ea9e4d8e2c3ce4a0def9ec",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-34.json",
+      "baselineSha256": null,
+      "finalSha256": "594bf152c6d5e50bbcc2ff4af8318df6efbf5501b58c5cc6585b9c45cf7ffedd",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-35-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "193b3f827473ccbd4b0bbf331cf8338aa5d78de7dc44e67ed37ed616ca08f9bb",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-35.geojson",
+      "baselineSha256": null,
+      "finalSha256": "4524ab4c3e69bd141bc568d3b8ec695648ae61ea2a7819d4d911e2b33747e78c",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-35.json",
+      "baselineSha256": null,
+      "finalSha256": "915b26f8e79b9e69f229cbbf0315b20b6f4a19e04ce800dd62d9b6b9eda416f6",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-46-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "be3d1ac99fa00cbb7db42ec4cadd2aa94d678cc7e8ccdaaa5dc6493981077ed5",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-46.geojson",
+      "baselineSha256": null,
+      "finalSha256": "0e9bc78df7d3cb11791376061b60b944b825734f4da80bc4bff231165f54a617",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-46.json",
+      "baselineSha256": null,
+      "finalSha256": "205e73b6a4924e3e1c9d76f8d336e2dcfa0d0037bb053cfdd86ce51b4dfa72d9",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-5-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "afbd58a0f801b0b15e3e7420625a665d7551a8a9a68262f54033d902d6cb725b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-5.geojson",
+      "baselineSha256": null,
+      "finalSha256": "b9a6a83b5539f5322c8c95f6f04eab852851a238fd6fc17a427338ff04f2352a",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-5.json",
+      "baselineSha256": null,
+      "finalSha256": "da33dadee2d0d4331affdf36ae6f1e299fd56ad5faac87ba84d0719b96766b37",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-53-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "24e65b38202f56d9030d0dfe5015e24c8803b4a59626e301d36ed3dc86a9c073",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-53.geojson",
+      "baselineSha256": null,
+      "finalSha256": "6026dcce0fd455d3d3c13bb575b4cc94160adbe8971e8b9e82d93efcc08a735e",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-53.json",
+      "baselineSha256": null,
+      "finalSha256": "61dd2b7c415d1489e162ed5ed6a8d702cecdeaee48965128b8e2efffa6a68971",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-6-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "8105f4202db64a6dd41d438f21560975bc41f996de6f56bdd7138be5ecf5fd96",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-6.geojson",
+      "baselineSha256": null,
+      "finalSha256": "ee7a33660e45e64b786998b603d8d9908652c3c13be7c6582c78208470ca852d",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-6.json",
+      "baselineSha256": null,
+      "finalSha256": "21a043b8702bb9a0a3b3909db62572115ba5e151f7b0e1e9cde625e9579f1d0b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-63-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "30650e06cd579a85f5a4e1e27f814c3cd6cbe586da4a409c87fa5dd401efc18e",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-63.geojson",
+      "baselineSha256": null,
+      "finalSha256": "1282a03e0d0c1448e398ca9cea3f7f6d7a2e05b3ac3b83b6bc82fbf2387649ff",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-63.json",
+      "baselineSha256": null,
+      "finalSha256": "dcc1aa344a199c9871beeba9e3ff9521217f99b97d793a307c5773702dd5d51b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-7-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "aa9c6b2130c9d2a4a755957f39cd5f81a9253ecc3ad98ed10fe8897826eefd56",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-7.geojson",
+      "baselineSha256": null,
+      "finalSha256": "ec10f2a8e1578febe11768054afc539f5105bd4166af7af0e48a87bf084e2de1",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-7.json",
+      "baselineSha256": null,
+      "finalSha256": "86501830fdde9d7a30d358d7f04dff57dd5314290ba23edd6f4da3327d7ebcae",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-70-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "306efb0a0f277d2e7551cff421193998f146cbfbdf8ea394fa452c3c979975a5",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-70.geojson",
+      "baselineSha256": null,
+      "finalSha256": "cab8ab2cac9be8fd46d00e79a51496f52fa60661fa245d12889538f26574f1c7",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-70.json",
+      "baselineSha256": null,
+      "finalSha256": "1daa8c33b03f7e56d7a50c60bec13c76f33b6deac2f23538371501ead88f1df0",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-71-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "488d600f4c9ae462ec604ef7a1e4af268bf6c7b97bfe5058cfd8d8d362270b4a",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-71.geojson",
+      "baselineSha256": null,
+      "finalSha256": "0c595e0bb9b680151985b820616b7505367f1695e234a4d53298fe86b6caf672",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-71.json",
+      "baselineSha256": null,
+      "finalSha256": "8a9176c3f8bee252ed924329813871142c8c570ccc94b0b507bb55c1f0af833f",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-72-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "cbbde6889cfadca9435f5d06fb33ab7ed6a69fda2f608e3b4e436aa16da8e93a",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-72.geojson",
+      "baselineSha256": null,
+      "finalSha256": "1213e99c08acab66c71dcbf05ecf4b2e8153fd7e3f4e076d125a98d49359ad27",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-72.json",
+      "baselineSha256": null,
+      "finalSha256": "e08a3ec06eb709e9b1d909bfedf151325bdfbd83490786b3c5e52ef6ae3d44b2",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-91-stop-summary.json",
+      "baselineSha256": null,
+      "finalSha256": "172346f98eacad82a11ab6295aa4a5008a806acf34f76a9ee641486dcff1aa16",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-91.geojson",
+      "baselineSha256": null,
+      "finalSha256": "9846d1a42efd7db66fe95eb62c69cebe39bea2512abb29c4d9bb677ac1d2857e",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-91.json",
+      "baselineSha256": null,
+      "finalSha256": "573c2995dcdf157e1acfc542561ea60ff03e17702625086b1d27d519c15b32ed",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/generated/route-data-manifest.json",
+      "baselineSha256": null,
+      "finalSha256": "e06e8d1ffeb40e918a8bbb835cb721d7178426335932fde5737ee13301e82d94",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/routes/surrey-routes-index.json",
+      "baselineSha256": null,
+      "finalSha256": "33fa8ccbc038d49bda77093841724a4f8781f875acbe791ad8aeb155178df3b0",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/surrey-route-index.json",
+      "baselineSha256": null,
+      "finalSha256": "844f4f7bb2c422eac36d03b2fbfa517aaeb02096eb6ca4789e3b084bfbd6552f",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/data/surrey-stops.json",
+      "baselineSha256": null,
+      "finalSha256": "e22b9ca56639d9544981175ef974edf9ccb3b47b03db27f5b7cf05324cab78cf",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/file.svg",
+      "baselineSha256": null,
+      "finalSha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/globe.svg",
+      "baselineSha256": null,
+      "finalSha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/next.svg",
+      "baselineSha256": null,
+      "finalSha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/timetable_compact.json",
+      "baselineSha256": null,
+      "finalSha256": "7ecabb957b3d565a2811ce5311272574ddb71e373c5bbf6e1e375fd887e84b73",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/vercel.svg",
+      "baselineSha256": null,
+      "finalSha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "public/window.svg",
+      "baselineSha256": null,
+      "finalSha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/add-stop-sequence-geometry.mjs",
+      "baselineSha256": "d3dab79393f8c012e12da7e9fe3bffd8e7ec84fa596696358db86e98ae687d98",
+      "finalSha256": "d3dab79393f8c012e12da7e9fe3bffd8e7ec84fa596696358db86e98ae687d98",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-destination-route-index.mjs",
+      "baselineSha256": "263aedb829f602449fddc206a07bd5ac1fb57995cd3a2cfafc53c272fd0db7ba",
+      "finalSha256": "263aedb829f602449fddc206a07bd5ac1fb57995cd3a2cfafc53c272fd0db7ba",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-route-catalogue.mjs",
+      "baselineSha256": "77d042c40e5fa3cf6a3a101a0373059ac6b641cb24800382bd7977822b4a94e2",
+      "finalSha256": "77d042c40e5fa3cf6a3a101a0373059ac6b641cb24800382bd7977822b4a94e2",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-service-shape-index.mjs",
+      "baselineSha256": "7170f2d41b1857233a5ed4bf9ac8a99ba01e95ebb6e52af142adc192a4adeb0e",
+      "finalSha256": "7170f2d41b1857233a5ed4bf9ac8a99ba01e95ebb6e52af142adc192a4adeb0e",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-fare-dataset-index.py",
+      "baselineSha256": "5c35990990de510f8ce299c362413f268f64ba5e5669fd3dbb61238557bec237",
+      "finalSha256": "5c35990990de510f8ce299c362413f268f64ba5e5669fd3dbb61238557bec237",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-geometry-catalogue.mjs",
+      "baselineSha256": "dd458198601314074a5ca05ae3c85531e41163b65f3313a294a26d00f7a99539",
+      "finalSha256": "dd458198601314074a5ca05ae3c85531e41163b65f3313a294a26d00f7a99539",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-gtfs-sqlite.mjs",
+      "baselineSha256": "725033b70c367e5734c7531adce841ba4d41eb15f7ce910905b6f24934401bbf",
+      "finalSha256": "725033b70c367e5734c7531adce841ba4d41eb15f7ce910905b6f24934401bbf",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-route-index.py",
+      "baselineSha256": "7d0d1f211a678b4423cfae8106e017ffc56770240a5963e14a1e79f0709f5613",
+      "finalSha256": "7d0d1f211a678b4423cfae8106e017ffc56770240a5963e14a1e79f0709f5613",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-service-stop-index.mjs",
+      "baselineSha256": "9428dafeb4f0aa0a4ddd020e10ee6edd64dc3da80e4fe876c32713c2cf9e23cf",
+      "finalSha256": "9428dafeb4f0aa0a4ddd020e10ee6edd64dc3da80e4fe876c32713c2cf9e23cf",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-transfer-links.py",
+      "baselineSha256": "4f88bd2d200cf157045085a23950ed95ed6fa85e2255fd6789a0c95a194960c1",
+      "finalSha256": "4f88bd2d200cf157045085a23950ed95ed6fa85e2255fd6789a0c95a194960c1",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-universal-fare-data-v2.py",
+      "baselineSha256": "40c8ff03a1750d4bd164ba8491f638ce170124fad270f65e5411b6b03c0d9200",
+      "finalSha256": "40c8ff03a1750d4bd164ba8491f638ce170124fad270f65e5411b6b03c0d9200",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-surrey-universal-fare-data.py",
+      "baselineSha256": "b4e490d42bbaad1afe2587e02d1486bea9e3e19b078016c03c40fe43ac3770a4",
+      "finalSha256": "b4e490d42bbaad1afe2587e02d1486bea9e3e19b078016c03c40fe43ac3770a4",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-unibus-fare-v3.py",
+      "baselineSha256": "a3bbd47725ac96a6947bfb5801c21cc0d425651739a124ed8381b6feaecf656e",
+      "finalSha256": "a3bbd47725ac96a6947bfb5801c21cc0d425651739a124ed8381b6feaecf656e",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-unibus-stop-places-v1.py",
+      "baselineSha256": "c109a38cf8f7c2fbf28b46906a323b2a54b7ee47ad1e7c92275d8a2d520cd8bf",
+      "finalSha256": "c109a38cf8f7c2fbf28b46906a323b2a54b7ee47ad1e7c92275d8a2d520cd8bf",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/build-unibus-timetable-v1.py",
+      "baselineSha256": "2a19cdb79a959275fb31db82d933a49cfdefb6a3e83b48511446083ad2ed1f01",
+      "finalSha256": "2a19cdb79a959275fb31db82d933a49cfdefb6a3e83b48511446083ad2ed1f01",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/collect-vehicle-observations.mjs",
+      "baselineSha256": "acaca0595d1b31fdbd5063fc814a79f1feb2096dfc4ee4d28d66304fdea1ffe5",
+      "finalSha256": "acaca0595d1b31fdbd5063fc814a79f1feb2096dfc4ee4d28d66304fdea1ffe5",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/collect-weather-observations.mjs",
+      "baselineSha256": "e333ae2ee9b74070101fbdbf63b99a3f3e11df4a998c90adbeaf8bd7e3b75294",
+      "finalSha256": "e333ae2ee9b74070101fbdbf63b99a3f3e11df4a998c90adbeaf8bd7e3b75294",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/create-schedule-snapshot.mjs",
+      "baselineSha256": "94b3d73bf20bba5a19d62c658ba9e0105e589b22dc0cc533e00f49c0424325cf",
+      "finalSha256": "94b3d73bf20bba5a19d62c658ba9e0105e589b22dc0cc533e00f49c0424325cf",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/diagnose-surrey-fare-references.py",
+      "baselineSha256": "6b9e4844016bb741d46fda835c7b57ddd81c2bed976d680a7e292163310367f2",
+      "finalSha256": "6b9e4844016bb741d46fda835c7b57ddd81c2bed976d680a7e292163310367f2",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/diagnose-surrey-fare-schema.py",
+      "baselineSha256": "83c40ca6cd38ef46836e8b3811a99bfdd12e62d319347a9caa223d0fe63f5e2e",
+      "finalSha256": "83c40ca6cd38ef46836e8b3811a99bfdd12e62d319347a9caa223d0fe63f5e2e",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/discover-live-stagecoach-lines.mjs",
+      "baselineSha256": "3089825659231e8346651d59e88cd0d7c4b400fc7e61010ce9451a58d03ba770",
+      "finalSha256": "3089825659231e8346651d59e88cd0d7c4b400fc7e61010ce9451a58d03ba770",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/discover-stagecoach-routes.mjs",
+      "baselineSha256": "5358b06b482e503c5e7a1bb56ea9ab0207a08cd91cbd23b08681f792fce8e73b",
+      "finalSha256": "5358b06b482e503c5e7a1bb56ea9ab0207a08cd91cbd23b08681f792fce8e73b",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/export-surrey-stops.py",
+      "baselineSha256": "198f8dbd2b58d2ec77e8ef79e5997480568a87801e317bc3d741ebe1c46df59c",
+      "finalSha256": "198f8dbd2b58d2ec77e8ef79e5997480568a87801e317bc3d741ebe1c46df59c",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/extract-gtfs-route.mjs",
+      "baselineSha256": "6148d16a2bbdb7451eeace00aec527e5d8c5b916fedbe0508c78ec6d0ec0b14d",
+      "finalSha256": "6148d16a2bbdb7451eeace00aec527e5d8c5b916fedbe0508c78ec6d0ec0b14d",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/find-surrey-operators.mjs",
+      "baselineSha256": "42b9780167eb5e1579bf7f9f951cbb6ca3f4e08a0d058d2eb2d44829316f332b",
+      "finalSha256": "42b9780167eb5e1579bf7f9f951cbb6ca3f4e08a0d058d2eb2d44829316f332b",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/generate-unibus-final-manifest.mjs",
+      "baselineSha256": null,
+      "finalSha256": "bf648398b647c874acca2bb2307825cb06db4450b7edf80023191a92e3f75c27",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/inspect-service-patterns.mjs",
+      "baselineSha256": "581149a1fd391fcf8d10aa035fa0cd65a65cefc49a89aa95edc578e10d634b65",
+      "finalSha256": "581149a1fd391fcf8d10aa035fa0cd65a65cefc49a89aa95edc578e10d634b65",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/inspect-service-stop-index.mjs",
+      "baselineSha256": "81a848f3c38f8eb54e29be13f5dd0ae47f954ac3e441895ba17c64df3171bd2e",
+      "finalSha256": "81a848f3c38f8eb54e29be13f5dd0ae47f954ac3e441895ba17c64df3171bd2e",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/inspect-unibus-browser.mjs",
+      "baselineSha256": null,
+      "finalSha256": "3c4d90d917b3ce8816104bb0cc531eb6d7523ba9872923c05b175043ffc49fe9",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/run-unibus-certification.mjs",
+      "baselineSha256": null,
+      "finalSha256": "d2deb95837637b1598efc6a62aaa5453e689f4ac26eeac2123e4f49aa4719f49",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-live-journey-contract.mjs",
+      "baselineSha256": "527288a9a76e2cee0c8e24d05a2e3776dde146faa7284790780204dee521f99a",
+      "finalSha256": "34e4c535f633a85925239ae8e8d23fb547c1d343b26ec4ef11694c7c960697a7",
+      "status": "changed"
+    },
+    {
+      "path": "scripts/test-unibus-browser.mjs",
+      "baselineSha256": null,
+      "finalSha256": "878b963705685847d22b3adbe01962719ef216f21e165c065691c6de893f1974",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-chronology.mjs",
+      "baselineSha256": null,
+      "finalSha256": "d04738a471ef327e85bf31521ad6caf22e83631a8721adc1fc82498c350434d8",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-deadline.mjs",
+      "baselineSha256": null,
+      "finalSha256": "137d2899e6ad0bd339699e1ced37b89a80bc7f8f4ba2f9b62f36d7ddeb9c7fde",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-fare-v3-parser.py",
+      "baselineSha256": "c5d1b07a1f5f34fb05e634e1b959932d1ddc0eabc5910948108495a84a75a6fa",
+      "finalSha256": "c5d1b07a1f5f34fb05e634e1b959932d1ddc0eabc5910948108495a84a75a6fa",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/test-unibus-http-contracts.mjs",
+      "baselineSha256": null,
+      "finalSha256": "3b74461c007e2ce673b79fadab67855b9e0f8b568064c74a60fe21d32c337d43",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-live-invariants.mjs",
+      "baselineSha256": null,
+      "finalSha256": "06314e25b8c430d08ebdabdb553f010093f6ff3585981c16c39dce635b7e337d",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-live-observation.mjs",
+      "baselineSha256": null,
+      "finalSha256": "a6513332c60d0ba3c094a3aa6c0412dd1c1b90e93441bf1b4b7de77e2993a240",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-model-c-parity.ts",
+      "baselineSha256": "f6320fd2daef9cd0fe503be3bb3a89cac0d3d055f461ce2d7fede2fb25ab51ad",
+      "finalSha256": "f6320fd2daef9cd0fe503be3bb3a89cac0d3d055f461ce2d7fede2fb25ab51ad",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/test-unibus-network.mjs",
+      "baselineSha256": null,
+      "finalSha256": "fa5b77ec39901a4c40a5aee122a985cf93436b79de19b87898ef04c700b10b64",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-passenger-contracts.mjs",
+      "baselineSha256": null,
+      "finalSha256": "939f23992aeddffe163cca1c029ffc07f1c50ce5b5ae05b94c5c22395148d8fe",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-rate-limit.mjs",
+      "baselineSha256": null,
+      "finalSha256": "6ca60d3cdc6443a8664bcaa34052c3a70cadb8777d75798aea2c265f5cb8430c",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/test-unibus-timezone.mjs",
+      "baselineSha256": "4f496709b9043e5fff2cb5d89dc4cd48f9304446a54faa7383a543a387d9d7ce",
+      "finalSha256": "4f496709b9043e5fff2cb5d89dc4cd48f9304446a54faa7383a543a387d9d7ce",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/test-unibus-upstream-bounds.mjs",
+      "baselineSha256": null,
+      "finalSha256": "920143eb14903dc3ee578a7dfb49a5cc569f4a26e3ef37a5563e95457c12e62b",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/unibus-interaction-smoke.py",
+      "baselineSha256": "8eb8571145e5a199f036c730fe94ff8f3aadc867a7dce8983c20a6bb81a564c9",
+      "finalSha256": "8eb8571145e5a199f036c730fe94ff8f3aadc867a7dce8983c20a6bb81a564c9",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-live-eta-smoke.py",
+      "baselineSha256": "5b837de59908d9da2a5b56abf57679c9718cd07a29751321e7631637875bd21c",
+      "finalSha256": "5b837de59908d9da2a5b56abf57679c9718cd07a29751321e7631637875bd21c",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-model-c-integration-smoke.py",
+      "baselineSha256": "70d64e51cbc60a5815734161b220b0a31b9096f898dac24e58141af4ee7d3cfa",
+      "finalSha256": "70d64e51cbc60a5815734161b220b0a31b9096f898dac24e58141af4ee7d3cfa",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-model-c-runtime-smoke.py",
+      "baselineSha256": "2ce1bec62d112d80f26554f39ba80725feba74ad980808e4da1004a2ec02453e",
+      "finalSha256": "2ce1bec62d112d80f26554f39ba80725feba74ad980808e4da1004a2ec02453e",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-passenger-quality-smoke.py",
+      "baselineSha256": "a12994cd281213bab8f5746d6e5f637836cdad6b7a17810c2564ddbd80290e75",
+      "finalSha256": "a12994cd281213bab8f5746d6e5f637836cdad6b7a17810c2564ddbd80290e75",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-production-smoke.py",
+      "baselineSha256": "ede2169570b9c7fde8adc355142dc57e24dc1432259c412b9f208f959945383b",
+      "finalSha256": "ede2169570b9c7fde8adc355142dc57e24dc1432259c412b9f208f959945383b",
+      "status": "unchanged"
+    },
+    {
+      "path": "scripts/unibus-test-loader.mjs",
+      "baselineSha256": null,
+      "finalSha256": "54983b53d426b4082c1aa8ccf95d06ff81fe803cdc40b2dfa3a11218c3db2fd4",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "scripts/unibus-trust-gate.py",
+      "baselineSha256": "a64e960eef2ee7c2aff1effae0055953548aa832dc233d9cfa66a08df620c27b",
+      "finalSha256": "71a8b9b5d2bb1517637cdee43f6e8f5a69436161253b9c5e79fc9862600bbf3c",
+      "status": "changed"
+    },
+    {
+      "path": "scripts/validate-operator-registry.mjs",
+      "baselineSha256": "7a044c1c5a92fac45bc4d27c6acb7f685efa135986aad2c69c857efc0090368d",
+      "finalSha256": "7a044c1c5a92fac45bc4d27c6acb7f685efa135986aad2c69c857efc0090368d",
+      "status": "unchanged"
+    },
+    {
+      "path": "tsconfig.json",
+      "baselineSha256": null,
+      "finalSha256": "ca3d5f11793ea63c9907ead28a0fe37cf0d191ebe67ed2c7c171dd46b8fa64e4",
+      "status": "not-in-snapshot"
+    },
+    {
+      "path": "types/unibusRoutes.ts",
+      "baselineSha256": "5ec122510ae647cc139e1b353fd6c2227d5db1edbc6c1589901dddbf9d6b2257",
+      "finalSha256": "5ec122510ae647cc139e1b353fd6c2227d5db1edbc6c1589901dddbf9d6b2257",
+      "status": "unchanged"
+    }
+  ]
+}

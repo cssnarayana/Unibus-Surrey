@@ -1,0 +1,1374 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 35 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760384,
+            51.2375374
+          ],
+          [
+            -0.5713778,
+            51.2418599
+          ],
+          [
+            -0.5717538,
+            51.2449849
+          ],
+          [
+            -0.571633,
+            51.252088
+          ],
+          [
+            -0.574148,
+            51.251902
+          ],
+          [
+            -0.5792228,
+            51.2522787
+          ],
+          [
+            -0.578496,
+            51.256316
+          ],
+          [
+            -0.577316,
+            51.2574172
+          ],
+          [
+            -0.5752432,
+            51.2604944
+          ],
+          [
+            -0.5729637,
+            51.2637579
+          ],
+          [
+            -0.5694397,
+            51.2655404
+          ],
+          [
+            -0.5683915,
+            51.2669843
+          ],
+          [
+            -0.5664117,
+            51.2693431
+          ],
+          [
+            -0.5648126,
+            51.2764994
+          ],
+          [
+            -0.5593893,
+            51.2802906
+          ],
+          [
+            -0.5598184,
+            51.2826159
+          ],
+          [
+            -0.5602406,
+            51.285166
+          ],
+          [
+            -0.559944,
+            51.2882287
+          ],
+          [
+            -0.5621839,
+            51.2941103
+          ],
+          [
+            -0.5709221,
+            51.2944601
+          ],
+          [
+            -0.5729711,
+            51.2963734
+          ],
+          [
+            -0.57136,
+            51.3025316
+          ],
+          [
+            -0.5696923,
+            51.306342
+          ],
+          [
+            -0.5672676,
+            51.309109
+          ],
+          [
+            -0.5701269,
+            51.3098993
+          ],
+          [
+            -0.5672085,
+            51.3128491
+          ],
+          [
+            -0.5638032,
+            51.314381
+          ],
+          [
+            -0.5604162,
+            51.314861
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5555549,
+            51.3193333
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985G",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760384,
+          51.2375374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5713778,
+          51.2418599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5717538,
+          51.2449849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571633,
+          51.252088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Stoughton Road Shops",
+        "atcoCode": "40004407209B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.574148,
+          51.251902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Cypress Road",
+        "atcoCode": "40004407220A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5792228,
+          51.2522787
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Christ's College",
+        "atcoCode": "40004407407A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578496,
+          51.256316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Pond Meadow School",
+        "atcoCode": "40004406976A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.577316,
+          51.2574172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Oak Tree Drive",
+        "atcoCode": "40004407203B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5752432,
+          51.2604944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Jacobs Well Road",
+        "atcoCode": "40004407201C",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5729637,
+          51.2637579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Queenhythe Road Turn",
+        "atcoCode": "40004407952A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5694397,
+          51.2655404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407199C",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5683915,
+          51.2669843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Clay Lane Turn",
+        "atcoCode": "40004407199B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5664117,
+          51.2693431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Lodge Gates",
+        "atcoCode": "40004404165A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5648126,
+          51.2764994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Olive Tree",
+        "atcoCode": "40004404061A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5593893,
+          51.2802906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004404596A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5598184,
+          51.2826159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Pyle Hill",
+        "atcoCode": "40004404197B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5602406,
+          51.285166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Robin Hood Lane",
+        "atcoCode": "40004404062B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.559944,
+          51.2882287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Warners Corner",
+        "atcoCode": "40004404063B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5621839,
+          51.2941103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Mayford Arms",
+        "atcoCode": "40004404072A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5709221,
+          51.2944601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "The Bird in Hand",
+        "atcoCode": "40004404073A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5729711,
+          51.2963734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Almond Avenue",
+        "atcoCode": "40004404074A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.57136,
+          51.3025316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Acacia Avenue",
+        "atcoCode": "40004404075A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5696923,
+          51.306342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "West Hill",
+        "atcoCode": "40004404076A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5672676,
+          51.309109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Wych Hill",
+        "atcoCode": "40004404077B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5701269,
+          51.3098993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Twin Bridges",
+        "atcoCode": "40004404078B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5672085,
+          51.3128491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "United Reform Church",
+        "atcoCode": "40004404079B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5638032,
+          51.314381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Consort Court",
+        "atcoCode": "40004404081D",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5604162,
+          51.314861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Woking Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140D",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5555549,
+          51.3193333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5555549,
+            51.3193333
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5606639,
+            51.3147381
+          ],
+          [
+            -0.564228,
+            51.31409
+          ],
+          [
+            -0.5670688,
+            51.3127304
+          ],
+          [
+            -0.5698069,
+            51.3100392
+          ],
+          [
+            -0.5679468,
+            51.309414
+          ],
+          [
+            -0.5686758,
+            51.3067342
+          ],
+          [
+            -0.5711474,
+            51.302448
+          ],
+          [
+            -0.57231,
+            51.296896
+          ],
+          [
+            -0.5709884,
+            51.2946317
+          ],
+          [
+            -0.5620645,
+            51.2942617
+          ],
+          [
+            -0.559824,
+            51.28794
+          ],
+          [
+            -0.5600371,
+            51.2852534
+          ],
+          [
+            -0.559713,
+            51.2827765
+          ],
+          [
+            -0.5593516,
+            51.2801193
+          ],
+          [
+            -0.5644509,
+            51.2761443
+          ],
+          [
+            -0.566213,
+            51.269296
+          ],
+          [
+            -0.567713,
+            51.267615
+          ],
+          [
+            -0.5692857,
+            51.2654216
+          ],
+          [
+            -0.5725187,
+            51.2637794
+          ],
+          [
+            -0.575215,
+            51.260027
+          ],
+          [
+            -0.5781794,
+            51.2563756
+          ],
+          [
+            -0.578776,
+            51.2523632
+          ],
+          [
+            -0.5735777,
+            51.2522551
+          ],
+          [
+            -0.5714459,
+            51.2521481
+          ],
+          [
+            -0.5715919,
+            51.2455854
+          ],
+          [
+            -0.571326,
+            51.242624
+          ],
+          [
+            -0.5719748,
+            51.2369214
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5555549,
+          51.3193333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Consort Court",
+        "atcoCode": "40004404081C",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5606639,
+          51.3147381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "United Reform Church",
+        "atcoCode": "40004404079A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.564228,
+          51.31409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Twin Bridges",
+        "atcoCode": "40004404078A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5670688,
+          51.3127304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wych Hill",
+        "atcoCode": "40004404077A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5698069,
+          51.3100392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "West Hill",
+        "atcoCode": "40004404076B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5679468,
+          51.309414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Acacia Avenue",
+        "atcoCode": "40004404075B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5686758,
+          51.3067342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Almond Avenue",
+        "atcoCode": "40004404074B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5711474,
+          51.302448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Bird in Hand",
+        "atcoCode": "40004404073B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.57231,
+          51.296896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Mayford Arms",
+        "atcoCode": "40004404072B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5709884,
+          51.2946317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Warners Corner",
+        "atcoCode": "40004404063C",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5620645,
+          51.2942617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Robin Hood Lane",
+        "atcoCode": "40004404062A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.559824,
+          51.28794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Pyle Hill",
+        "atcoCode": "40004404197A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5600371,
+          51.2852534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004404596B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.559713,
+          51.2827765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Olive Tree",
+        "atcoCode": "40004404061B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5593516,
+          51.2801193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lodge Gates",
+        "atcoCode": "40004404595A",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5644509,
+          51.2761443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Clay Lane Turn",
+        "atcoCode": "40004407199D",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.566213,
+          51.269296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407199A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.567713,
+          51.267615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queenhythe Road Turn",
+        "atcoCode": "40004407200B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5692857,
+          51.2654216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Jacobs Well Road",
+        "atcoCode": "40004407222A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5725187,
+          51.2637794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Oak Tree Drive",
+        "atcoCode": "40004407203A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575215,
+          51.260027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Christ's College",
+        "atcoCode": "40004407407B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5781794,
+          51.2563756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cypress Road",
+        "atcoCode": "40004407136A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578776,
+          51.2523632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stoughton Road Shops",
+        "atcoCode": "40004407209A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5735777,
+          51.2522551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5714459,
+          51.2521481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5715919,
+          51.2455854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571326,
+          51.242624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5719748,
+          51.2369214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "35",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    }
+  ]
+}

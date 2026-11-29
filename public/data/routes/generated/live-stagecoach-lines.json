@@ -1,0 +1,1606 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-07-01T02:01:13.832Z",
+  "operatorRef": "SCSO",
+  "source": "BODS live vehicle feed",
+  "note": "Live route discovery only. This shows Stagecoach lines currently visible inside the Surrey seed area. Stop sequences and ATCO codes require timetable/NaPTAN extraction next.",
+  "bounds": {
+    "minLat": 51.05,
+    "maxLat": 51.45,
+    "minLon": -0.9,
+    "maxLon": -0.05
+  },
+  "rawVehicleCount": 423,
+  "surreySeedVehicleCount": 113,
+  "routeLineCount": 36,
+  "lines": [
+    {
+      "line": "1",
+      "vehicleCount": 19,
+      "lineRefs": [
+        "1"
+      ],
+      "publishedLineNames": [
+        "1"
+      ],
+      "destinations": [
+        "Berkshire Road",
+        "Friary Bus Station",
+        "Pembroke Broadway",
+        "Union Yard"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-10762",
+          "operatorRef": "SCSO",
+          "lineRef": "1",
+          "publishedLineName": "1",
+          "destinationName": "Berkshire Road",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:11:41+00:00",
+          "lat": 51.342934,
+          "lon": -0.74421
+        },
+        {
+          "vehicleRef": "SCSO-10763",
+          "operatorRef": "SCSO",
+          "lineRef": "1",
+          "publishedLineName": "1",
+          "destinationName": "Union Yard",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:33:24+00:00",
+          "lat": 51.250366,
+          "lon": -0.764244
+        },
+        {
+          "vehicleRef": "SCSO-10764",
+          "operatorRef": "SCSO",
+          "lineRef": "1",
+          "publishedLineName": "1",
+          "destinationName": "Union Yard",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:59:06+00:00",
+          "lat": 51.250198,
+          "lon": -0.764789
+        },
+        {
+          "vehicleRef": "SCSO-10765",
+          "operatorRef": "SCSO",
+          "lineRef": "1",
+          "publishedLineName": "1",
+          "destinationName": "Union Yard",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T20:27:52+00:00",
+          "lat": 51.250038,
+          "lon": -0.764575
+        },
+        {
+          "vehicleRef": "SCSO-10767",
+          "operatorRef": "SCSO",
+          "lineRef": "1",
+          "publishedLineName": "1",
+          "destinationName": "Union Yard",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T21:27:27+00:00",
+          "lat": 51.250107,
+          "lon": -0.764657
+        }
+      ]
+    },
+    {
+      "line": "2",
+      "vehicleCount": 6,
+      "lineRefs": [
+        "2"
+      ],
+      "publishedLineNames": [
+        "2"
+      ],
+      "destinations": [
+        "Friary Bus Station",
+        "Kingsmead South",
+        "Pembroke Broadway",
+        "Prince Charles Cres"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36837",
+          "operatorRef": "SCSO",
+          "lineRef": "2",
+          "publishedLineName": "2",
+          "destinationName": "Pembroke Broadway",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T20:21:22+00:00",
+          "lat": 51.336514,
+          "lon": -0.746461
+        },
+        {
+          "vehicleRef": "SCSO-36911",
+          "operatorRef": "SCSO",
+          "lineRef": "2",
+          "publishedLineName": "2",
+          "destinationName": "Prince Charles Cres",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T22:02:57+00:00",
+          "lat": 51.30888,
+          "lon": -0.753138
+        },
+        {
+          "vehicleRef": "SCSO-36912",
+          "operatorRef": "SCSO",
+          "lineRef": "2",
+          "publishedLineName": "2",
+          "destinationName": "Kingsmead South",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:49:07+00:00",
+          "lat": 51.296246,
+          "lon": -0.776969
+        },
+        {
+          "vehicleRef": "SCSO-74002",
+          "operatorRef": "SCSO",
+          "lineRef": "2",
+          "publishedLineName": "2",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:42:32+00:00",
+          "lat": 51.236485,
+          "lon": -0.575673
+        },
+        {
+          "vehicleRef": "SCSO-74003",
+          "operatorRef": "SCSO",
+          "lineRef": "2",
+          "publishedLineName": "2",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:44:34+00:00",
+          "lat": 51.236736,
+          "lon": -0.575984
+        }
+      ]
+    },
+    {
+      "line": "3",
+      "vehicleCount": 9,
+      "lineRefs": [
+        "3"
+      ],
+      "publishedLineNames": [
+        "3"
+      ],
+      "destinations": [
+        "Pembroke Broadway",
+        "St Swithuns Church",
+        "Wellington Centre"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-27618",
+          "operatorRef": "SCSO",
+          "lineRef": "3",
+          "publishedLineName": "3",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T15:13:41+00:00",
+          "lat": 51.248154,
+          "lon": -0.76464
+        },
+        {
+          "vehicleRef": "SCSO-27620",
+          "operatorRef": "SCSO",
+          "lineRef": "3",
+          "publishedLineName": "3",
+          "destinationName": "St Swithuns Church",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:12:48+00:00",
+          "lat": 51.336769,
+          "lon": -0.844932
+        },
+        {
+          "vehicleRef": "SCSO-27622",
+          "operatorRef": "SCSO",
+          "lineRef": "3",
+          "publishedLineName": "3",
+          "destinationName": "St Swithuns Church",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:24:14+00:00",
+          "lat": 51.332668,
+          "lon": -0.838008
+        },
+        {
+          "vehicleRef": "SCSO-36139",
+          "operatorRef": "SCSO",
+          "lineRef": "3",
+          "publishedLineName": "3",
+          "destinationName": "St Swithuns Church",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T20:30:08+00:00",
+          "lat": 51.339455,
+          "lon": -0.832367
+        },
+        {
+          "vehicleRef": "SCSO-36838",
+          "operatorRef": "SCSO",
+          "lineRef": "3",
+          "publishedLineName": "3",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:30:45+00:00",
+          "lat": 51.248528,
+          "lon": -0.765124
+        }
+      ]
+    },
+    {
+      "line": "4",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "4"
+      ],
+      "publishedLineNames": [
+        "4"
+      ],
+      "destinations": [
+        "Union Road"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-47866",
+          "operatorRef": "SCSO",
+          "lineRef": "4",
+          "publishedLineName": "4",
+          "destinationName": "Union Road",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T14:47:23+00:00",
+          "lat": 51.242645,
+          "lon": -0.785962
+        }
+      ]
+    },
+    {
+      "line": "5",
+      "vehicleCount": 6,
+      "lineRefs": [
+        "5"
+      ],
+      "publishedLineNames": [
+        "5"
+      ],
+      "destinations": [
+        "Princes Gardens"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-10771",
+          "operatorRef": "SCSO",
+          "lineRef": "5",
+          "publishedLineName": "5",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T17:57:25+00:00",
+          "lat": 51.248009,
+          "lon": -0.764629
+        },
+        {
+          "vehicleRef": "SCSO-27616",
+          "operatorRef": "SCSO",
+          "lineRef": "5",
+          "publishedLineName": "5",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:13:31+00:00",
+          "lat": 51.250008,
+          "lon": -0.764525
+        },
+        {
+          "vehicleRef": "SCSO-47864",
+          "operatorRef": "SCSO",
+          "lineRef": "5",
+          "publishedLineName": "5",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:10:35+00:00",
+          "lat": 51.220089,
+          "lon": -0.786791
+        },
+        {
+          "vehicleRef": "SCSO-47928",
+          "operatorRef": "SCSO",
+          "lineRef": "5",
+          "publishedLineName": "5",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T23:05:58+00:00",
+          "lat": 51.248535,
+          "lon": -0.765169
+        },
+        {
+          "vehicleRef": "SCSO-48202",
+          "operatorRef": "SCSO",
+          "lineRef": "5",
+          "publishedLineName": "5",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T20:59:56+00:00",
+          "lat": 51.24857,
+          "lon": -0.768253
+        }
+      ]
+    },
+    {
+      "line": "6",
+      "vehicleCount": 6,
+      "lineRefs": [
+        "6"
+      ],
+      "publishedLineNames": [
+        "6"
+      ],
+      "destinations": [
+        "Friary Bus Station",
+        "Kingsmead South"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26218",
+          "operatorRef": "SCSO",
+          "lineRef": "6",
+          "publishedLineName": "6",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:13:50+00:00",
+          "lat": 51.251595,
+          "lon": -0.529966
+        },
+        {
+          "vehicleRef": "SCSO-36834",
+          "operatorRef": "SCSO",
+          "lineRef": "6",
+          "publishedLineName": "6",
+          "destinationName": "Kingsmead South",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T22:41:18+00:00",
+          "lat": 51.292107,
+          "lon": -0.753211
+        },
+        {
+          "vehicleRef": "SCSO-36923",
+          "operatorRef": "SCSO",
+          "lineRef": "6",
+          "publishedLineName": "6",
+          "destinationName": "Kingsmead South",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:58:27+00:00",
+          "lat": 51.290527,
+          "lon": -0.754312
+        },
+        {
+          "vehicleRef": "SCSO-37265",
+          "operatorRef": "SCSO",
+          "lineRef": "6",
+          "publishedLineName": "6",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T22:33:19+00:00",
+          "lat": 51.251347,
+          "lon": -0.533757
+        },
+        {
+          "vehicleRef": "SCSO-47865",
+          "operatorRef": "SCSO",
+          "lineRef": "6",
+          "publishedLineName": "6",
+          "destinationName": "Kingsmead South",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:44:37+00:00",
+          "lat": 51.290577,
+          "lon": -0.753967
+        }
+      ]
+    },
+    {
+      "line": "7",
+      "vehicleCount": 5,
+      "lineRefs": [
+        "7"
+      ],
+      "publishedLineNames": [
+        "7"
+      ],
+      "destinations": [
+        "All Hallows School",
+        "Friary Bus Station",
+        "Princes Gardens"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26213",
+          "operatorRef": "SCSO",
+          "lineRef": "7",
+          "publishedLineName": "7",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T20:21:09+00:00",
+          "lat": 51.236984,
+          "lon": -0.571269
+        },
+        {
+          "vehicleRef": "SCSO-36702",
+          "operatorRef": "SCSO",
+          "lineRef": "7",
+          "publishedLineName": "7",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T16:33:56+00:00",
+          "lat": 51.245144,
+          "lon": -0.763439
+        },
+        {
+          "vehicleRef": "SCSO-36910",
+          "operatorRef": "SCSO",
+          "lineRef": "7",
+          "publishedLineName": "7",
+          "destinationName": "All Hallows School",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T07:23:01+00:00",
+          "lat": 51.234726,
+          "lon": -0.776145
+        },
+        {
+          "vehicleRef": "SCSO-48206",
+          "operatorRef": "SCSO",
+          "lineRef": "7",
+          "publishedLineName": "7",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T17:48:59+00:00",
+          "lat": 51.245037,
+          "lon": -0.763367
+        },
+        {
+          "vehicleRef": "SCSO-74006",
+          "operatorRef": "SCSO",
+          "lineRef": "7",
+          "publishedLineName": "7",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:29:40+00:00",
+          "lat": 51.236591,
+          "lon": -0.575628
+        }
+      ]
+    },
+    {
+      "line": "10",
+      "vehicleCount": 3,
+      "lineRefs": [
+        "10"
+      ],
+      "publishedLineNames": [
+        "10"
+      ],
+      "destinations": [
+        "Kingsmead South",
+        "The Verne"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19333",
+          "operatorRef": "SCSO",
+          "lineRef": "10",
+          "publishedLineName": "10",
+          "destinationName": "Kingsmead South",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T16:25:03+00:00",
+          "lat": 51.290512,
+          "lon": -0.754408
+        },
+        {
+          "vehicleRef": "SCSO-19350",
+          "operatorRef": "SCSO",
+          "lineRef": "10",
+          "publishedLineName": "10",
+          "destinationName": "The Verne",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:37:21+00:00",
+          "lat": 51.264511,
+          "lon": -0.839525
+        },
+        {
+          "vehicleRef": "SCSO-19390",
+          "operatorRef": "SCSO",
+          "lineRef": "10",
+          "publishedLineName": "10",
+          "destinationName": "Kingsmead South",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T17:28:42+00:00",
+          "lat": 51.290588,
+          "lon": -0.753855
+        }
+      ]
+    },
+    {
+      "line": "13",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "13"
+      ],
+      "publishedLineNames": [
+        "13"
+      ],
+      "destinations": [
+        "Arrival Square"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26321",
+          "operatorRef": "SCSO",
+          "lineRef": "13",
+          "publishedLineName": "13",
+          "destinationName": "Arrival Square",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:26:50+00:00",
+          "lat": 51.113236,
+          "lon": -0.862684
+        }
+      ]
+    },
+    {
+      "line": "15",
+      "vehicleCount": 2,
+      "lineRefs": [
+        "15"
+      ],
+      "publishedLineNames": [
+        "15"
+      ],
+      "destinations": [
+        "Gloucester Road",
+        "Princes Gardens"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36025",
+          "operatorRef": "SCSO",
+          "lineRef": "15",
+          "publishedLineName": "15",
+          "destinationName": "Gloucester Road",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T13:58:03+00:00",
+          "lat": 51.244862,
+          "lon": -0.763995
+        },
+        {
+          "vehicleRef": "SCSO-47924",
+          "operatorRef": "SCSO",
+          "lineRef": "15",
+          "publishedLineName": "15",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T21:02:47+00:00",
+          "lat": 51.250099,
+          "lon": -0.765951
+        }
+      ]
+    },
+    {
+      "line": "16",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "16"
+      ],
+      "publishedLineNames": [
+        "16"
+      ],
+      "destinations": [
+        "Princes Gardens"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36913",
+          "operatorRef": "SCSO",
+          "lineRef": "16",
+          "publishedLineName": "16",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:04:59+00:00",
+          "lat": 51.25013,
+          "lon": -0.765219
+        }
+      ]
+    },
+    {
+      "line": "17",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "17"
+      ],
+      "publishedLineNames": [
+        "17"
+      ],
+      "destinations": [
+        "Horsham Bus Station"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26202",
+          "operatorRef": "SCSO",
+          "lineRef": "17",
+          "publishedLineName": "17",
+          "destinationName": "Horsham Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:54:22+00:00",
+          "lat": 51.062592,
+          "lon": -0.332738
+        }
+      ]
+    },
+    {
+      "line": "18",
+      "vehicleCount": 3,
+      "lineRefs": [
+        "18"
+      ],
+      "publishedLineNames": [
+        "18"
+      ],
+      "destinations": [
+        "Princes Gardens",
+        "The Shed"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-10761",
+          "operatorRef": "SCSO",
+          "lineRef": "18",
+          "publishedLineName": "18",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:00:48+00:00",
+          "lat": 51.250137,
+          "lon": -0.766442
+        },
+        {
+          "vehicleRef": "SCSO-19346",
+          "operatorRef": "SCSO",
+          "lineRef": "18",
+          "publishedLineName": "18",
+          "destinationName": "The Shed",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:34:47+00:00",
+          "lat": 51.135181,
+          "lon": -0.85479
+        },
+        {
+          "vehicleRef": "SCSO-19365",
+          "operatorRef": "SCSO",
+          "lineRef": "18",
+          "publishedLineName": "18",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:49:03+00:00",
+          "lat": 51.24617,
+          "lon": -0.762437
+        }
+      ]
+    },
+    {
+      "line": "19",
+      "vehicleCount": 2,
+      "lineRefs": [
+        "19"
+      ],
+      "publishedLineNames": [
+        "19"
+      ],
+      "destinations": [
+        "Princes Gardens"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36053",
+          "operatorRef": "SCSO",
+          "lineRef": "19",
+          "publishedLineName": "19",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T17:20:28+00:00",
+          "lat": 51.245712,
+          "lon": -0.762747
+        },
+        {
+          "vehicleRef": "SCSO-36909",
+          "operatorRef": "SCSO",
+          "lineRef": "19",
+          "publishedLineName": "19",
+          "destinationName": "Princes Gardens",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:17:12+00:00",
+          "lat": 51.25013,
+          "lon": -0.766177
+        }
+      ]
+    },
+    {
+      "line": "20",
+      "vehicleCount": 8,
+      "lineRefs": [
+        "20"
+      ],
+      "publishedLineNames": [
+        "20"
+      ],
+      "destinations": [
+        "Wellington Centre"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-10775",
+          "operatorRef": "SCSO",
+          "lineRef": "20",
+          "publishedLineName": "20",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T22:25:27+00:00",
+          "lat": 51.248692,
+          "lon": -0.767162
+        },
+        {
+          "vehicleRef": "SCSO-11228",
+          "operatorRef": "SCSO",
+          "lineRef": "20",
+          "publishedLineName": "20",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T20:29:04+00:00",
+          "lat": 51.248596,
+          "lon": -0.765274
+        },
+        {
+          "vehicleRef": "SCSO-27617",
+          "operatorRef": "SCSO",
+          "lineRef": "20",
+          "publishedLineName": "20",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:26:05+00:00",
+          "lat": 51.248604,
+          "lon": -0.765177
+        },
+        {
+          "vehicleRef": "SCSO-27621",
+          "operatorRef": "SCSO",
+          "lineRef": "20",
+          "publishedLineName": "20",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T17:33:06+00:00",
+          "lat": 51.244984,
+          "lon": -0.763588
+        },
+        {
+          "vehicleRef": "SCSO-27665",
+          "operatorRef": "SCSO",
+          "lineRef": "20",
+          "publishedLineName": "20",
+          "destinationName": "Wellington Centre",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:00:37+00:00",
+          "lat": 51.248562,
+          "lon": -0.766041
+        }
+      ]
+    },
+    {
+      "line": "23",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "23"
+      ],
+      "publishedLineNames": [
+        "23"
+      ],
+      "destinations": [
+        "Eco Station"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19345",
+          "operatorRef": "SCSO",
+          "lineRef": "23",
+          "publishedLineName": "23",
+          "destinationName": "Eco Station",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:06:25+00:00",
+          "lat": 51.134571,
+          "lon": -0.855086
+        }
+      ]
+    },
+    {
+      "line": "34",
+      "vehicleCount": 10,
+      "lineRefs": [
+        "34"
+      ],
+      "publishedLineNames": [
+        "34"
+      ],
+      "destinations": [
+        "Friary Bus Station",
+        "War Memorial"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26206",
+          "operatorRef": "SCSO",
+          "lineRef": "34",
+          "publishedLineName": "34",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T20:36:25+00:00",
+          "lat": 51.236378,
+          "lon": -0.575725
+        },
+        {
+          "vehicleRef": "SCSO-26208",
+          "operatorRef": "SCSO",
+          "lineRef": "34",
+          "publishedLineName": "34",
+          "destinationName": "War Memorial",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T23:24:41+00:00",
+          "lat": 51.351524,
+          "lon": -0.664913
+        },
+        {
+          "vehicleRef": "SCSO-26209",
+          "operatorRef": "SCSO",
+          "lineRef": "34",
+          "publishedLineName": "34",
+          "destinationName": "War Memorial",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:08:44+00:00",
+          "lat": 51.350986,
+          "lon": -0.664463
+        },
+        {
+          "vehicleRef": "SCSO-26210",
+          "operatorRef": "SCSO",
+          "lineRef": "34",
+          "publishedLineName": "34",
+          "destinationName": "War Memorial",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:50:28+00:00",
+          "lat": 51.351349,
+          "lon": -0.664879
+        },
+        {
+          "vehicleRef": "SCSO-26211",
+          "operatorRef": "SCSO",
+          "lineRef": "34",
+          "publishedLineName": "34",
+          "destinationName": "War Memorial",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T22:24:51+00:00",
+          "lat": 51.351337,
+          "lon": -0.664833
+        }
+      ]
+    },
+    {
+      "line": "35",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "35"
+      ],
+      "publishedLineNames": [
+        "35"
+      ],
+      "destinations": [
+        "Friary Bus Station"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-27654",
+          "operatorRef": "SCSO",
+          "lineRef": "35",
+          "publishedLineName": "35",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:37:46+00:00",
+          "lat": 51.236469,
+          "lon": -0.57573
+        }
+      ]
+    },
+    {
+      "line": "46",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "46"
+      ],
+      "publishedLineNames": [
+        "46"
+      ],
+      "destinations": [
+        "Cockhill"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-37266",
+          "operatorRef": "SCSO",
+          "lineRef": "46",
+          "publishedLineName": "46",
+          "destinationName": "Cockhill",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:15:14+00:00",
+          "lat": 51.171524,
+          "lon": -0.713962
+        }
+      ]
+    },
+    {
+      "line": "47",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "47"
+      ],
+      "publishedLineNames": [
+        "47"
+      ],
+      "destinations": [
+        "Gordon&apos;s School"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-37275",
+          "operatorRef": "SCSO",
+          "lineRef": "47",
+          "publishedLineName": "47",
+          "destinationName": "Gordon&apos;s School",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T18:33:38+00:00",
+          "lat": 51.337406,
+          "lon": -0.640419
+        }
+      ]
+    },
+    {
+      "line": "53",
+      "vehicleCount": 3,
+      "lineRefs": [
+        "53"
+      ],
+      "publishedLineNames": [
+        "53"
+      ],
+      "destinations": [
+        "Sherrydon",
+        "The Glebe"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36381",
+          "operatorRef": "SCSO",
+          "lineRef": "53",
+          "publishedLineName": "53",
+          "destinationName": "Sherrydon",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:07:13+00:00",
+          "lat": 51.145454,
+          "lon": -0.475346
+        },
+        {
+          "vehicleRef": "SCSO-37261",
+          "operatorRef": "SCSO",
+          "lineRef": "53",
+          "publishedLineName": "53",
+          "destinationName": "The Glebe",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T07:40:49+00:00",
+          "lat": 51.211311,
+          "lon": -0.569027
+        },
+        {
+          "vehicleRef": "SCSO-37270",
+          "operatorRef": "SCSO",
+          "lineRef": "53",
+          "publishedLineName": "53",
+          "destinationName": "The Glebe",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T23:03:45+00:00",
+          "lat": 51.163326,
+          "lon": -0.510407
+        }
+      ]
+    },
+    {
+      "line": "63",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "63"
+      ],
+      "publishedLineNames": [
+        "63"
+      ],
+      "destinations": [
+        "Horsham Bus Station"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26214",
+          "operatorRef": "SCSO",
+          "lineRef": "63",
+          "publishedLineName": "63",
+          "destinationName": "Horsham Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T16:06:01+00:00",
+          "lat": 51.087696,
+          "lon": -0.381054
+        }
+      ]
+    },
+    {
+      "line": "65",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "65"
+      ],
+      "publishedLineNames": [
+        "65"
+      ],
+      "destinations": [
+        "Friary Bus Station"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-37292",
+          "operatorRef": "SCSO",
+          "lineRef": "65",
+          "publishedLineName": "65",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T20:04:34+00:00",
+          "lat": 51.236549,
+          "lon": -0.575994
+        }
+      ]
+    },
+    {
+      "line": "65X",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "65X"
+      ],
+      "publishedLineNames": [
+        "65X"
+      ],
+      "destinations": [
+        "Bullers Road"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19099",
+          "operatorRef": "SCSO",
+          "lineRef": "65X",
+          "publishedLineName": "65X",
+          "destinationName": "Bullers Road",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T16:46:19+00:00",
+          "lat": 51.229191,
+          "lon": -0.779246
+        }
+      ]
+    },
+    {
+      "line": "70",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "70"
+      ],
+      "publishedLineNames": [
+        "70"
+      ],
+      "destinations": [
+        "Friary Bus Station"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-27657",
+          "operatorRef": "SCSO",
+          "lineRef": "70",
+          "publishedLineName": "70",
+          "destinationName": "Friary Bus Station",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T19:44:56+00:00",
+          "lat": 51.237045,
+          "lon": -0.575802
+        }
+      ]
+    },
+    {
+      "line": "71",
+      "vehicleCount": 6,
+      "lineRefs": [
+        "71"
+      ],
+      "publishedLineNames": [
+        "71"
+      ],
+      "destinations": [
+        "Bridge Street",
+        "Crown Inn",
+        "Friary Bus Station",
+        "Hindhead Road"
+      ],
+      "directionRefs": [
+        "inbound",
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19342",
+          "operatorRef": "SCSO",
+          "lineRef": "71",
+          "publishedLineName": "71",
+          "destinationName": "Bridge Street",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T16:52:50+00:00",
+          "lat": 51.18597,
+          "lon": -0.610212
+        },
+        {
+          "vehicleRef": "SCSO-27658",
+          "operatorRef": "SCSO",
+          "lineRef": "71",
+          "publishedLineName": "71",
+          "destinationName": "Crown Inn",
+          "directionRef": "outbound",
+          "recordedAt": "2026-07-01T02:01:00+00:00",
+          "lat": 51.205685,
+          "lon": -0.581817
+        },
+        {
+          "vehicleRef": "SCSO-37264",
+          "operatorRef": "SCSO",
+          "lineRef": "71",
+          "publishedLineName": "71",
+          "destinationName": "Hindhead Road",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:13:40+00:00",
+          "lat": 51.162121,
+          "lon": -0.649478
+        },
+        {
+          "vehicleRef": "SCSO-37267",
+          "operatorRef": "SCSO",
+          "lineRef": "71",
+          "publishedLineName": "71",
+          "destinationName": "Crown Inn",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T21:29:27+00:00",
+          "lat": 51.110176,
+          "lon": -0.629243
+        },
+        {
+          "vehicleRef": "SCSO-37268",
+          "operatorRef": "SCSO",
+          "lineRef": "71",
+          "publishedLineName": "71",
+          "destinationName": "Crown Inn",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T19:13:24+00:00",
+          "lat": 51.110172,
+          "lon": -0.629289
+        }
+      ]
+    },
+    {
+      "line": "72",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "72"
+      ],
+      "publishedLineNames": [
+        "72"
+      ],
+      "destinations": [
+        "The Horseshoe"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36175",
+          "operatorRef": "SCSO",
+          "lineRef": "72",
+          "publishedLineName": "72",
+          "destinationName": "The Horseshoe",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:50:15+00:00",
+          "lat": 51.183495,
+          "lon": -0.625827
+        }
+      ]
+    },
+    {
+      "line": "91",
+      "vehicleCount": 3,
+      "lineRefs": [
+        "91"
+      ],
+      "publishedLineNames": [
+        "91"
+      ],
+      "destinations": [
+        "Sainsbury&apos;s"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-27649",
+          "operatorRef": "SCSO",
+          "lineRef": "91",
+          "publishedLineName": "91",
+          "destinationName": "Sainsbury&apos;s",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:01:20+00:00",
+          "lat": 51.311691,
+          "lon": -0.623945
+        },
+        {
+          "vehicleRef": "SCSO-37263",
+          "operatorRef": "SCSO",
+          "lineRef": "91",
+          "publishedLineName": "91",
+          "destinationName": "Sainsbury&apos;s",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T22:14:55+00:00",
+          "lat": 51.311703,
+          "lon": -0.622517
+        },
+        {
+          "vehicleRef": "SCSO-37273",
+          "operatorRef": "SCSO",
+          "lineRef": "91",
+          "publishedLineName": "91",
+          "destinationName": "Sainsbury&apos;s",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T23:02:31+00:00",
+          "lat": 51.311817,
+          "lon": -0.624363
+        }
+      ]
+    },
+    {
+      "line": "123",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "123"
+      ],
+      "publishedLineNames": [
+        "123"
+      ],
+      "destinations": [
+        "The Square"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19334",
+          "operatorRef": "SCSO",
+          "lineRef": "123",
+          "publishedLineName": "123",
+          "destinationName": "The Square",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T16:58:38+00:00",
+          "lat": 51.077152,
+          "lon": -0.803633
+        }
+      ]
+    },
+    {
+      "line": "300",
+      "vehicleCount": 2,
+      "lineRefs": [
+        "300"
+      ],
+      "publishedLineNames": [
+        "300"
+      ],
+      "destinations": [
+        "Merrow Park and Rid"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-74007",
+          "operatorRef": "SCSO",
+          "lineRef": "300",
+          "publishedLineName": "300",
+          "destinationName": "Merrow Park and Rid",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:28:32+00:00",
+          "lat": 51.246758,
+          "lon": -0.527152
+        },
+        {
+          "vehicleRef": "SCSO-74009",
+          "operatorRef": "SCSO",
+          "lineRef": "300",
+          "publishedLineName": "300",
+          "destinationName": "Merrow Park and Rid",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T18:58:40+00:00",
+          "lat": 51.245987,
+          "lon": -0.520757
+        }
+      ]
+    },
+    {
+      "line": "405",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "405"
+      ],
+      "publishedLineNames": [
+        "405"
+      ],
+      "destinations": [
+        "Baldreys"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-10774",
+          "operatorRef": "SCSO",
+          "lineRef": "405",
+          "publishedLineName": "405",
+          "destinationName": "Baldreys",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T16:14:41+00:00",
+          "lat": 51.192558,
+          "lon": -0.812228
+        }
+      ]
+    },
+    {
+      "line": "471",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "471"
+      ],
+      "publishedLineNames": [
+        "471"
+      ],
+      "destinations": [
+        "Winterton Arms"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-26216",
+          "operatorRef": "SCSO",
+          "lineRef": "471",
+          "publishedLineName": "471",
+          "destinationName": "Winterton Arms",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T15:11:55+00:00",
+          "lat": 51.11813,
+          "lon": -0.623059
+        }
+      ]
+    },
+    {
+      "line": "603",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "603"
+      ],
+      "publishedLineNames": [
+        "603"
+      ],
+      "destinations": [
+        "Church Road"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-36703",
+          "operatorRef": "SCSO",
+          "lineRef": "603",
+          "publishedLineName": "603",
+          "destinationName": "Church Road",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T15:06:50+00:00",
+          "lat": 51.314331,
+          "lon": -0.743106
+        }
+      ]
+    },
+    {
+      "line": "737",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "737"
+      ],
+      "publishedLineNames": [
+        "737"
+      ],
+      "destinations": [
+        "Bus Turning Circle"
+      ],
+      "directionRefs": [
+        "outbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-27878",
+          "operatorRef": "SCSO",
+          "lineRef": "737",
+          "publishedLineName": "737",
+          "destinationName": "Bus Turning Circle",
+          "directionRef": "outbound",
+          "recordedAt": "2026-06-30T17:02:36+00:00",
+          "lat": 51.087212,
+          "lon": -0.877487
+        }
+      ]
+    },
+    {
+      "line": "SP2",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "SP2"
+      ],
+      "publishedLineNames": [
+        "SP2"
+      ],
+      "destinations": [
+        "Sherrydon"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19343",
+          "operatorRef": "SCSO",
+          "lineRef": "SP2",
+          "publishedLineName": "SP2",
+          "destinationName": "Sherrydon",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T14:45:52+00:00",
+          "lat": 51.145542,
+          "lon": -0.475076
+        }
+      ]
+    },
+    {
+      "line": "SP3",
+      "vehicleCount": 1,
+      "lineRefs": [
+        "SP3"
+      ],
+      "publishedLineNames": [
+        "SP3"
+      ],
+      "destinations": [
+        "Flambard Way"
+      ],
+      "directionRefs": [
+        "inbound"
+      ],
+      "samples": [
+        {
+          "vehicleRef": "SCSO-19341",
+          "operatorRef": "SCSO",
+          "lineRef": "SP3",
+          "publishedLineName": "SP3",
+          "destinationName": "Flambard Way",
+          "directionRef": "inbound",
+          "recordedAt": "2026-06-30T14:35:55+00:00",
+          "lat": 51.184479,
+          "lon": -0.616375
+        }
+      ]
+    }
+  ]
+}

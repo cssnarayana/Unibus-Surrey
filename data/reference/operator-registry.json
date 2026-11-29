@@ -1,0 +1,86 @@
+[
+  {
+    "operatorRef": "BEAR",
+    "name": "Bear Buses",
+    "gtfsAgencyId": "OP446"
+  },
+  {
+    "operatorRef": "CARD",
+    "name": "Cardinal Buses",
+    "gtfsAgencyId": "OP461"
+  },
+  {
+    "operatorRef": "CLNB",
+    "name": "Carlone Buses",
+    "gtfsAgencyId": "OP455"
+  },
+  {
+    "operatorRef": "COMT",
+    "name": "Compass Travel",
+    "gtfsAgencyId": "OP410"
+  },
+  {
+    "operatorRef": "CSLB",
+    "name": "Carousel Buses",
+    "gtfsAgencyId": "OP363"
+  },
+  {
+    "operatorRef": "FALC",
+    "name": "Falcon Buses",
+    "gtfsAgencyId": "OP442"
+  },
+  {
+    "operatorRef": "FTVA",
+    "name": "First Berkshire & The Thames Valley",
+    "gtfsAgencyId": "OP365"
+  },
+  {
+    "operatorRef": "GHOP",
+    "name": "Gatwick Hoppa",
+    "gtfsAgencyId": "OP473"
+  },
+  {
+    "operatorRef": "METR",
+    "name": "Metrobus",
+    "gtfsAgencyId": "OP412"
+  },
+  {
+    "operatorRef": "NATX",
+    "name": "National Express",
+    "gtfsAgencyId": "OP5050"
+  },
+  {
+    "operatorRef": "OXBC",
+    "name": "Oxford Bus Company",
+    "gtfsAgencyId": "OP376"
+  },
+  {
+    "operatorRef": "REPT",
+    "name": "Reptons Coaches",
+    "gtfsAgencyId": "OP458"
+  },
+  {
+    "operatorRef": "SCSO",
+    "name": "Stagecoach South",
+    "gtfsAgencyId": "OP12475"
+  },
+  {
+    "operatorRef": "SFGC",
+    "name": "Safeguard Coaches",
+    "gtfsAgencyId": "OP454"
+  },
+  {
+    "operatorRef": "SULV",
+    "name": "Sullivan Buses",
+    "gtfsAgencyId": "OP467"
+  },
+  {
+    "operatorRef": "TFLO",
+    "name": "Transport for London"
+  },
+  {
+    "operatorRef": "WBSV",
+    "name": "White Bus Services",
+    "gtfsAgencyId": "OP369"
+  }
+]

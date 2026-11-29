@@ -1,0 +1,146 @@
+{
+  "status": "PASS",
+  "mode": "static",
+  "checkedAt": "2026-09-02T22:19:25.892Z",
+  "node": "v24.18.0",
+  "modelRuntimeSha256": "7a319374d786ca073d0f817a05272bdad1d3af9cc33376cdfeed62ca9e32b1f7",
+  "results": [
+    {
+      "name": "typescript",
+      "executable": "node.exe",
+      "args": [
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "--incremental",
+        "false"
+      ],
+      "exitCode": 0,
+      "durationMs": 2603,
+      "log": "typescript.log"
+    },
+    {
+      "name": "lint",
+      "executable": "node.exe",
+      "args": [
+        "node_modules/eslint/bin/eslint.js",
+        "--max-warnings=0"
+      ],
+      "exitCode": 0,
+      "durationMs": 6618,
+      "log": "lint.log"
+    },
+    {
+      "name": "rate-limit",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-rate-limit.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 111,
+      "log": "rate-limit.log"
+    },
+    {
+      "name": "chronology",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-chronology.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 135,
+      "log": "chronology.log"
+    },
+    {
+      "name": "passenger-contracts",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-passenger-contracts.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 578,
+      "log": "passenger-contracts.log"
+    },
+    {
+      "name": "live-invariants",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-live-invariants.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 656,
+      "log": "live-invariants.log"
+    },
+    {
+      "name": "deadline",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-deadline.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 248,
+      "log": "deadline.log"
+    },
+    {
+      "name": "network",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-network.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 33107,
+      "log": "network.log"
+    },
+    {
+      "name": "timezone-utc",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-timezone.mjs",
+        "UTC"
+      ],
+      "exitCode": 0,
+      "durationMs": 305,
+      "log": "timezone-utc.log"
+    },
+    {
+      "name": "model-c-parity",
+      "executable": "node.exe",
+      "args": [
+        "--import",
+        "./scripts/unibus-test-loader.mjs",
+        "scripts/test-unibus-model-c-parity.ts"
+      ],
+      "exitCode": 0,
+      "durationMs": 178,
+      "log": "model-c-parity.log"
+    },
+    {
+      "name": "unibus-model-c-runtime-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-model-c-runtime-smoke.py"
+      ],
+      "exitCode": 0,
+      "durationMs": 133,
+      "log": "unibus-model-c-runtime-smoke.log"
+    },
+    {
+      "name": "fare-v3-parser",
+      "executable": "python",
+      "args": [
+        "scripts/test-unibus-fare-v3-parser.py"
+      ],
+      "exitCode": 0,
+      "durationMs": 96,
+      "log": "fare-v3-parser.log"
+    },
+    {
+      "name": "unibus-trust-gate",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-trust-gate.py"
+      ],
+      "exitCode": 0,
+      "durationMs": 1286,
+      "log": "unibus-trust-gate.log"
+    }
+  ]
+}

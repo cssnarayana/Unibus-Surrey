@@ -1,0 +1,29 @@
+{
+  "route": "70",
+  "generatedAt": "2026-07-01T19:22:43.510Z",
+  "routeId": "2598308",
+  "directions": [
+    {
+      "id": "70-0-midhurst-bus-stand",
+      "name": "Midhurst Bus Stand",
+      "stopCount": 65,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Bus Station"
+    },
+    {
+      "id": "70-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 61,
+      "firstStop": "Bus Station",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "70-1-haslemere-haslemere-railway-station",
+      "name": "Haslemere Haslemere Railway Station",
+      "stopCount": 23,
+      "firstStop": "Bus Station",
+      "lastStop": "Haslemere Railway Station"
+    }
+  ],
+  "uniqueStopCount": 124
+}

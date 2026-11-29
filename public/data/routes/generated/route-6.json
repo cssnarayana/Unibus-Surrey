@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "route": "6",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford / Burpham / Merrow",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 4,
+  "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-6.geojson"
+  },
+  "gtfs": {
+    "routeId": "48282",
+    "candidateRouteCount": 18,
+    "selectedTripCount": 157,
+    "extractedDirectionCount": 1
+  },
+  "directions": [
+    {
+      "id": "6-0-friary-bus-station",
+      "directionId": "0",
+      "name": "Friary Bus Station",
+      "representativeTripId": "VJ00666421438e826e69da8c75ec8f4270e57b3f6b",
+      "stopCount": 33,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985T",
+          "naptanCode": "surawjta",
+          "name": "Friary Bus Station",
+          "lat": 51.2372364,
+          "lon": -0.5756896,
+          "arrivalTime": "13:10:00",
+          "departureTime": "13:10:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407326B",
+          "naptanCode": "suratatj",
+          "name": "Library",
+          "lat": 51.2369904,
+          "lon": -0.5724741,
+          "arrivalTime": "13:11:00",
+          "departureTime": "13:11:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407251A",
+          "naptanCode": "suraptdj",
+          "name": "G Live",
+          "lat": 51.238143,
+          "lon": -0.5659777,
+          "arrivalTime": "13:12:00",
+          "departureTime": "13:12:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407250A",
+          "naptanCode": "suraptda",
+          "name": "London Road Railway Station",
+          "lat": 51.2411204,
+          "lon": -0.5638509,
+          "arrivalTime": "13:13:00",
+          "departureTime": "13:13:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407249A",
+          "naptanCode": "suraptat",
+          "name": "Ennismore Avenue",
+          "lat": 51.2434385,
+          "lon": -0.5615007,
+          "arrivalTime": "13:14:00",
+          "departureTime": "13:14:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407248A",
+          "naptanCode": "suraptam",
+          "name": "Avonmore Avenue",
+          "lat": 51.2468487,
+          "lon": -0.5558208,
+          "arrivalTime": "13:17:00",
+          "departureTime": "13:17:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407247A",
+          "naptanCode": "suraptag",
+          "name": "Elgin Gardens",
+          "lat": 51.247627,
+          "lon": -0.554722,
+          "arrivalTime": "13:17:00",
+          "departureTime": "13:17:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407246A",
+          "naptanCode": "surapmwt",
+          "name": "Ganghill",
+          "lat": 51.2511712,
+          "lon": -0.5526762,
+          "arrivalTime": "13:18:00",
+          "departureTime": "13:18:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407245A",
+          "naptanCode": "surapmwj",
+          "name": "Highclere",
+          "lat": 51.2551828,
+          "lon": -0.5491253,
+          "arrivalTime": "13:19:00",
+          "departureTime": "13:19:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407244A",
+          "naptanCode": "surapmtw",
+          "name": "Burpham Shops",
+          "lat": 51.2593917,
+          "lon": -0.5448079,
+          "arrivalTime": "13:21:00",
+          "departureTime": "13:21:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407284A",
+          "naptanCode": "surapwdm",
+          "name": "Winterhill Way",
+          "lat": 51.2616511,
+          "lon": -0.5399352,
+          "arrivalTime": "13:22:00",
+          "departureTime": "13:22:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407242B",
+          "naptanCode": "surapmtm",
+          "name": "Glendale Drive",
+          "lat": 51.2605171,
+          "lon": -0.5384232,
+          "arrivalTime": "13:23:00",
+          "departureTime": "13:23:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407285A",
+          "naptanCode": "surapwdp",
+          "name": "New Inn Lane",
+          "lat": 51.257913,
+          "lon": -0.539394,
+          "arrivalTime": "13:24:00",
+          "departureTime": "13:24:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004407265A",
+          "naptanCode": "suraptmw",
+          "name": "Merrow Lane",
+          "lat": 51.2561703,
+          "lon": -0.5338319,
+          "arrivalTime": "13:25:00",
+          "departureTime": "13:25:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004407287A",
+          "naptanCode": "surapwdw",
+          "name": "Fitzjohn Close",
+          "lat": 51.2548798,
+          "lon": -0.5363378,
+          "arrivalTime": "13:26:00",
+          "departureTime": "13:26:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004407402A",
+          "naptanCode": "suratjat",
+          "name": "Greenhill Gardens",
+          "lat": 51.2527386,
+          "lon": -0.5376954,
+          "arrivalTime": "13:27:00",
+          "departureTime": "13:27:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004407401A",
+          "naptanCode": "suratjap",
+          "name": "Baldwin Crescent",
+          "lat": 51.2514422,
+          "lon": -0.5339822,
+          "arrivalTime": "13:27:00",
+          "departureTime": "13:27:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004407266B",
+          "naptanCode": "suraptpg",
+          "name": "Kingfisher Drive Shops",
+          "lat": 51.2516709,
+          "lon": -0.5299914,
+          "arrivalTime": "13:28:00",
+          "departureTime": "13:28:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004407286A",
+          "naptanCode": "surapwdt",
+          "name": "Merrow Lane",
+          "lat": 51.256119,
+          "lon": -0.534049,
+          "arrivalTime": "13:30:00",
+          "departureTime": "13:30:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407241A",
+          "naptanCode": "surapmtg",
+          "name": "New Inn Lane",
+          "lat": 51.257728,
+          "lon": -0.5397442,
+          "arrivalTime": "13:31:00",
+          "departureTime": "13:31:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004407242A",
+          "naptanCode": "surapmtj",
+          "name": "Glendale Drive",
+          "lat": 51.2604673,
+          "lon": -0.5387544,
+          "arrivalTime": "13:32:00",
+          "departureTime": "13:32:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004407243A",
+          "naptanCode": "surapmtp",
+          "name": "Winterhill Way",
+          "lat": 51.261806,
+          "lon": -0.5408189,
+          "arrivalTime": "13:33:00",
+          "departureTime": "13:33:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004407458A",
+          "naptanCode": "suratmaj",
+          "name": "Sainsbury's",
+          "lat": 51.260556,
+          "lon": -0.544442,
+          "arrivalTime": "13:35:00",
+          "departureTime": "13:35:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004407244B",
+          "naptanCode": "surapmwa",
+          "name": "Burpham Shops",
+          "lat": 51.2578498,
+          "lon": -0.5459171,
+          "arrivalTime": "13:36:00",
+          "departureTime": "13:36:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004407245B",
+          "naptanCode": "surapmwm",
+          "name": "Woodruff Avenue",
+          "lat": 51.2560384,
+          "lon": -0.5477799,
+          "arrivalTime": "13:37:00",
+          "departureTime": "13:37:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004407246B",
+          "naptanCode": "suraptad",
+          "name": "Ganghill",
+          "lat": 51.2519153,
+          "lon": -0.5517644,
+          "arrivalTime": "13:38:00",
+          "departureTime": "13:38:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004407247B",
+          "naptanCode": "suraptaj",
+          "name": "Elgin Gardens",
+          "lat": 51.2481215,
+          "lon": -0.5540328,
+          "arrivalTime": "13:40:00",
+          "departureTime": "13:40:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004407248B",
+          "naptanCode": "suraptap",
+          "name": "Avonmore Avenue",
+          "lat": 51.245822,
+          "lon": -0.5571567,
+          "arrivalTime": "13:42:00",
+          "departureTime": "13:42:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004407249B",
+          "naptanCode": "suraptaw",
+          "name": "Ennismore Avenue",
+          "lat": 51.2436758,
+          "lon": -0.5610492,
+          "arrivalTime": "13:43:00",
+          "departureTime": "13:43:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004407250B",
+          "naptanCode": "suraptdg",
+          "name": "London Road Railway Station",
+          "lat": 51.2401883,
+          "lon": -0.5641091,
+          "arrivalTime": "13:44:00",
+          "departureTime": "13:44:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004407251B",
+          "naptanCode": "suraptdm",
+          "name": "G Live",
+          "lat": 51.2379979,
+          "lon": -0.565882,
+          "arrivalTime": "13:45:00",
+          "departureTime": "13:45:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004407326A",
+          "naptanCode": "suratatg",
+          "name": "Library",
+          "lat": 51.2369214,
+          "lon": -0.5719748,
+          "arrivalTime": "13:46:00",
+          "departureTime": "13:46:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407985X",
+          "naptanCode": "surgwgdw",
+          "name": "Friary Bus Station",
+          "lat": 51.236681,
+          "lon": -0.575666,
+          "arrivalTime": "13:47:00",
+          "departureTime": "13:47:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "40004407985T",
+      "naptanCode": "surawjta",
+      "name": "Friary Bus Station",
+      "lat": 51.2372364,
+      "lon": -0.5756896
+    },
+    {
+      "atcoCode": "40004407326B",
+      "naptanCode": "suratatj",
+      "name": "Library",
+      "lat": 51.2369904,
+      "lon": -0.5724741
+    },
+    {
+      "atcoCode": "40004407251A",
+      "naptanCode": "suraptdj",
+      "name": "G Live",
+      "lat": 51.238143,
+      "lon": -0.5659777
+    },
+    {
+      "atcoCode": "40004407250A",
+      "naptanCode": "suraptda",
+      "name": "London Road Railway Station",
+      "lat": 51.2411204,
+      "lon": -0.5638509
+    },
+    {
+      "atcoCode": "40004407249A",
+      "naptanCode": "suraptat",
+      "name": "Ennismore Avenue",
+      "lat": 51.2434385,
+      "lon": -0.5615007
+    },
+    {
+      "atcoCode": "40004407248A",
+      "naptanCode": "suraptam",
+      "name": "Avonmore Avenue",
+      "lat": 51.2468487,
+      "lon": -0.5558208
+    },
+    {
+      "atcoCode": "40004407247A",
+      "naptanCode": "suraptag",
+      "name": "Elgin Gardens",
+      "lat": 51.247627,
+      "lon": -0.554722
+    },
+    {
+      "atcoCode": "40004407246A",
+      "naptanCode": "surapmwt",
+      "name": "Ganghill",
+      "lat": 51.2511712,
+      "lon": -0.5526762
+    },
+    {
+      "atcoCode": "40004407245A",
+      "naptanCode": "surapmwj",
+      "name": "Highclere",
+      "lat": 51.2551828,
+      "lon": -0.5491253
+    },
+    {
+      "atcoCode": "40004407244A",
+      "naptanCode": "surapmtw",
+      "name": "Burpham Shops",
+      "lat": 51.2593917,
+      "lon": -0.5448079
+    },
+    {
+      "atcoCode": "40004407284A",
+      "naptanCode": "surapwdm",
+      "name": "Winterhill Way",
+      "lat": 51.2616511,
+      "lon": -0.5399352
+    },
+    {
+      "atcoCode": "40004407242B",
+      "naptanCode": "surapmtm",
+      "name": "Glendale Drive",
+      "lat": 51.2605171,
+      "lon": -0.5384232
+    },
+    {
+      "atcoCode": "40004407285A",
+      "naptanCode": "surapwdp",
+      "name": "New Inn Lane",
+      "lat": 51.257913,
+      "lon": -0.539394
+    },
+    {
+      "atcoCode": "40004407265A",
+      "naptanCode": "suraptmw",
+      "name": "Merrow Lane",
+      "lat": 51.2561703,
+      "lon": -0.5338319
+    },
+    {
+      "atcoCode": "40004407287A",
+      "naptanCode": "surapwdw",
+      "name": "Fitzjohn Close",
+      "lat": 51.2548798,
+      "lon": -0.5363378
+    },
+    {
+      "atcoCode": "40004407402A",
+      "naptanCode": "suratjat",
+      "name": "Greenhill Gardens",
+      "lat": 51.2527386,
+      "lon": -0.5376954
+    },
+    {
+      "atcoCode": "40004407401A",
+      "naptanCode": "suratjap",
+      "name": "Baldwin Crescent",
+      "lat": 51.2514422,
+      "lon": -0.5339822
+    },
+    {
+      "atcoCode": "40004407266B",
+      "naptanCode": "suraptpg",
+      "name": "Kingfisher Drive Shops",
+      "lat": 51.2516709,
+      "lon": -0.5299914
+    },
+    {
+      "atcoCode": "40004407286A",
+      "naptanCode": "surapwdt",
+      "name": "Merrow Lane",
+      "lat": 51.256119,
+      "lon": -0.534049
+    },
+    {
+      "atcoCode": "40004407241A",
+      "naptanCode": "surapmtg",
+      "name": "New Inn Lane",
+      "lat": 51.257728,
+      "lon": -0.5397442
+    },
+    {
+      "atcoCode": "40004407242A",
+      "naptanCode": "surapmtj",
+      "name": "Glendale Drive",
+      "lat": 51.2604673,
+      "lon": -0.5387544
+    },
+    {
+      "atcoCode": "40004407243A",
+      "naptanCode": "surapmtp",
+      "name": "Winterhill Way",
+      "lat": 51.261806,
+      "lon": -0.5408189
+    },
+    {
+      "atcoCode": "40004407458A",
+      "naptanCode": "suratmaj",
+      "name": "Sainsbury's",
+      "lat": 51.260556,
+      "lon": -0.544442
+    },
+    {
+      "atcoCode": "40004407244B",
+      "naptanCode": "surapmwa",
+      "name": "Burpham Shops",
+      "lat": 51.2578498,
+      "lon": -0.5459171
+    },
+    {
+      "atcoCode": "40004407245B",
+      "naptanCode": "surapmwm",
+      "name": "Woodruff Avenue",
+      "lat": 51.2560384,
+      "lon": -0.5477799
+    },
+    {
+      "atcoCode": "40004407246B",
+      "naptanCode": "suraptad",
+      "name": "Ganghill",
+      "lat": 51.2519153,
+      "lon": -0.5517644
+    },
+    {
+      "atcoCode": "40004407247B",
+      "naptanCode": "suraptaj",
+      "name": "Elgin Gardens",
+      "lat": 51.2481215,
+      "lon": -0.5540328
+    },
+    {
+      "atcoCode": "40004407248B",
+      "naptanCode": "suraptap",
+      "name": "Avonmore Avenue",
+      "lat": 51.245822,
+      "lon": -0.5571567
+    },
+    {
+      "atcoCode": "40004407249B",
+      "naptanCode": "suraptaw",
+      "name": "Ennismore Avenue",
+      "lat": 51.2436758,
+      "lon": -0.5610492
+    },
+    {
+      "atcoCode": "40004407250B",
+      "naptanCode": "suraptdg",
+      "name": "London Road Railway Station",
+      "lat": 51.2401883,
+      "lon": -0.5641091
+    },
+    {
+      "atcoCode": "40004407251B",
+      "naptanCode": "suraptdm",
+      "name": "G Live",
+      "lat": 51.2379979,
+      "lon": -0.565882
+    },
+    {
+      "atcoCode": "40004407326A",
+      "naptanCode": "suratatg",
+      "name": "Library",
+      "lat": 51.2369214,
+      "lon": -0.5719748
+    },
+    {
+      "atcoCode": "40004407985X",
+      "naptanCode": "surgwgdw",
+      "name": "Friary Bus Station",
+      "lat": 51.236681,
+      "lon": -0.575666
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-6.geojson"
+  },
+  "updatedAt": "2026-07-01T19:21:45.139Z"
+}

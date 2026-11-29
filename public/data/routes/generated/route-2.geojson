@@ -1,0 +1,2522 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 2 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.2320498,
+            51.1091587
+          ],
+          [
+            -0.2349986,
+            51.1097518
+          ],
+          [
+            -0.2328356,
+            51.1106544
+          ],
+          [
+            -0.22963,
+            51.111182
+          ],
+          [
+            -0.2262342,
+            51.1132973
+          ],
+          [
+            -0.2223679,
+            51.1153879
+          ],
+          [
+            -0.2155926,
+            51.1169484
+          ],
+          [
+            -0.2129677,
+            51.1220253
+          ],
+          [
+            -0.210473,
+            51.1241
+          ],
+          [
+            -0.2076702,
+            51.1259821
+          ],
+          [
+            -0.2051273,
+            51.1263298
+          ],
+          [
+            -0.2002492,
+            51.1231432
+          ],
+          [
+            -0.1971264,
+            51.1211346
+          ],
+          [
+            -0.1988178,
+            51.1187956
+          ],
+          [
+            -0.1963493,
+            51.1176064
+          ],
+          [
+            -0.1936442,
+            51.1158919
+          ],
+          [
+            -0.1920809,
+            51.1156789
+          ],
+          [
+            -0.1880579,
+            51.1158864
+          ],
+          [
+            -0.1867939,
+            51.1135017
+          ],
+          [
+            -0.182459,
+            51.110737
+          ],
+          [
+            -0.1821321,
+            51.1085101
+          ],
+          [
+            -0.177439,
+            51.10653
+          ],
+          [
+            -0.1733232,
+            51.1069249
+          ],
+          [
+            -0.1687827,
+            51.1068719
+          ],
+          [
+            -0.1712955,
+            51.103287
+          ],
+          [
+            -0.1779126,
+            51.1021043
+          ],
+          [
+            -0.182177,
+            51.1008128
+          ],
+          [
+            -0.185708,
+            51.099654
+          ],
+          [
+            -0.1901259,
+            51.1017185
+          ],
+          [
+            -0.192138,
+            51.0977387
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Yewlands Walk",
+        "atcoCode": "4400CY0010",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2320498,
+          51.1091587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Stoneycroft Walk",
+        "atcoCode": "4400CY0011",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2349986,
+          51.1097518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Tern Road",
+        "atcoCode": "4400CY0144",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2328356,
+          51.1106544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Dobbins Place",
+        "atcoCode": "4400CY0012",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.22963,
+          51.111182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Capsey Road",
+        "atcoCode": "4400CY0008",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2262342,
+          51.1132973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ifield Mill",
+        "atcoCode": "4400CY0007",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2223679,
+          51.1153879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ifield Station",
+        "atcoCode": "4400CY0058",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2155926,
+          51.1169484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ifield Parade",
+        "atcoCode": "4400CY0063",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2129677,
+          51.1220253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ifield Green",
+        "atcoCode": "4400CY0065",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.210473,
+          51.1241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Graffham Close",
+        "atcoCode": "4400CY0145",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2076702,
+          51.1259821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Climping Road",
+        "atcoCode": "4400CY0115",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2051273,
+          51.1263298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ifield Drive",
+        "atcoCode": "4400CY0118",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2002492,
+          51.1231432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Ewhurst Road",
+        "atcoCode": "4400CY0330",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1971264,
+          51.1211346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "The Apple Tree",
+        "atcoCode": "4400CY0334",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1988178,
+          51.1187956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Crawley Hospital",
+        "atcoCode": "4400CY0336",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1963493,
+          51.1176064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Smalls Mead",
+        "atcoCode": "4400CY0338",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1936442,
+          51.1158919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Orchard Street",
+        "atcoCode": "4400CY0339",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1920809,
+          51.1156789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0306",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1880579,
+          51.1158864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0292",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1867939,
+          51.1135017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Arora Hotel",
+        "atcoCode": "4400CY0514",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182459,
+          51.110737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Southgate Avenue North",
+        "atcoCode": "4400CY0268",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1821321,
+          51.1085101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Loppets Road",
+        "atcoCode": "4400CY0245",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.177439,
+          51.10653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Brantridge Road",
+        "atcoCode": "4400CY0247",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1733232,
+          51.1069249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "The Charcoal Burner",
+        "atcoCode": "4400CY0252",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1687827,
+          51.1068719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Weirbrook",
+        "atcoCode": "4400CY0254",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1712955,
+          51.103287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Whistler Close",
+        "atcoCode": "4400CY0256",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1779126,
+          51.1021043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Nash Road",
+        "atcoCode": "4400CY0258",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182177,
+          51.1008128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Canterbury Road",
+        "atcoCode": "4400CY0259",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.185708,
+          51.099654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "Thomas Bennett School",
+        "atcoCode": "4400CY0262",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1901259,
+          51.1017185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "K2 Leisure Centre",
+        "kind": "stop",
+        "name": "K2 Leisure Centre",
+        "atcoCode": "4400CY0534",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.192138,
+          51.0977387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.192138,
+            51.0977387
+          ],
+          [
+            -0.1934993,
+            51.0976249
+          ],
+          [
+            -0.1898961,
+            51.1017509
+          ],
+          [
+            -0.185902,
+            51.099783
+          ],
+          [
+            -0.1824036,
+            51.1008613
+          ],
+          [
+            -0.1776779,
+            51.1022626
+          ],
+          [
+            -0.1711135,
+            51.103554
+          ],
+          [
+            -0.1694858,
+            51.1071527
+          ],
+          [
+            -0.1739756,
+            51.1066833
+          ],
+          [
+            -0.177994,
+            51.1065751
+          ],
+          [
+            -0.182483,
+            51.10866
+          ],
+          [
+            -0.1829357,
+            51.1124256
+          ],
+          [
+            -0.187139,
+            51.1134441
+          ],
+          [
+            -0.1882619,
+            51.1161504
+          ],
+          [
+            -0.1917745,
+            51.1154763
+          ],
+          [
+            -0.196025,
+            51.117116
+          ],
+          [
+            -0.1987541,
+            51.1185967
+          ],
+          [
+            -0.1979909,
+            51.1213188
+          ],
+          [
+            -0.2007146,
+            51.1233033
+          ],
+          [
+            -0.2049402,
+            51.1259942
+          ],
+          [
+            -0.2077942,
+            51.1257322
+          ],
+          [
+            -0.2103196,
+            51.1239902
+          ],
+          [
+            -0.2128719,
+            51.1219159
+          ],
+          [
+            -0.2161194,
+            51.1192227
+          ],
+          [
+            -0.2154272,
+            51.1171617
+          ],
+          [
+            -0.2171954,
+            51.1168829
+          ],
+          [
+            -0.2223786,
+            51.1151093
+          ],
+          [
+            -0.225747,
+            51.1133349
+          ],
+          [
+            -0.228383,
+            51.111271
+          ],
+          [
+            -0.2320498,
+            51.1091587
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "K2 Leisure Centre",
+        "atcoCode": "4400CY0534",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.192138,
+          51.0977387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Broadfield Park",
+        "atcoCode": "4400CY0341",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1934993,
+          51.0976249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Thomas Bennett School",
+        "atcoCode": "4400CY0261",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1898961,
+          51.1017509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Canterbury Road",
+        "atcoCode": "4400CY0260",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.185902,
+          51.099783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Nash Road",
+        "atcoCode": "4400CY0257",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1824036,
+          51.1008613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Whistler Close",
+        "atcoCode": "4400CY0255",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1776779,
+          51.1022626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Weirbrook",
+        "atcoCode": "4400CY0253",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1711135,
+          51.103554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "The Charcoal Burner",
+        "atcoCode": "4400CY0248",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1694858,
+          51.1071527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Brantridge Road",
+        "atcoCode": "4400CY0246",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1739756,
+          51.1066833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Loppets Road",
+        "atcoCode": "4400CY0244",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.177994,
+          51.1065751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Southgate Avenue North",
+        "atcoCode": "4400CY0267",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182483,
+          51.10866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Town Centre South",
+        "atcoCode": "4400CY0420",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1829357,
+          51.1124256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0298",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.187139,
+          51.1134441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0301",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1882619,
+          51.1161504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Orchard Street",
+        "atcoCode": "4400CY0340",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1917745,
+          51.1154763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Crawley Hospital",
+        "atcoCode": "4400CY0337",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.196025,
+          51.117116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "The Apple Tree",
+        "atcoCode": "4400CY0335",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1987541,
+          51.1185967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ewhurst Road",
+        "atcoCode": "4400CY0331",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1979909,
+          51.1213188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ifield Drive",
+        "atcoCode": "4400CY0117",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2007146,
+          51.1233033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Climping Road",
+        "atcoCode": "4400CY0116",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2049402,
+          51.1259942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Graffham Close",
+        "atcoCode": "4400CY0114",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2077942,
+          51.1257322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ifield Green",
+        "atcoCode": "4400CY0064",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2103196,
+          51.1239902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ifield Parade",
+        "atcoCode": "4400CY0062",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2128719,
+          51.1219159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Shipley Road",
+        "atcoCode": "4400CY0061",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2161194,
+          51.1192227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ifield Station",
+        "atcoCode": "4400CY0059",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2154272,
+          51.1171617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Tangmere Road",
+        "atcoCode": "4400CY0060",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2171954,
+          51.1168829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Ifield Mill",
+        "atcoCode": "4400CY0014",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2223786,
+          51.1151093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Capsey Road",
+        "atcoCode": "4400CY0013",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.225747,
+          51.1133349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Hanbury Road",
+        "atcoCode": "4400CY0009",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.228383,
+          51.111271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Ifield West, Yewlands Walk",
+        "kind": "stop",
+        "name": "Yewlands Walk",
+        "atcoCode": "4400CY0010",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2320498,
+          51.1091587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.2320498,
+            51.1091587
+          ],
+          [
+            -0.2349986,
+            51.1097518
+          ],
+          [
+            -0.2328356,
+            51.1106544
+          ],
+          [
+            -0.22963,
+            51.111182
+          ],
+          [
+            -0.2262342,
+            51.1132973
+          ],
+          [
+            -0.2223679,
+            51.1153879
+          ],
+          [
+            -0.2155926,
+            51.1169484
+          ],
+          [
+            -0.2129677,
+            51.1220253
+          ],
+          [
+            -0.210473,
+            51.1241
+          ],
+          [
+            -0.2076702,
+            51.1259821
+          ],
+          [
+            -0.2051273,
+            51.1263298
+          ],
+          [
+            -0.2002492,
+            51.1231432
+          ],
+          [
+            -0.1971264,
+            51.1211346
+          ],
+          [
+            -0.1988178,
+            51.1187956
+          ],
+          [
+            -0.1963493,
+            51.1176064
+          ],
+          [
+            -0.1936442,
+            51.1158919
+          ],
+          [
+            -0.1920809,
+            51.1156789
+          ],
+          [
+            -0.1880579,
+            51.1158864
+          ],
+          [
+            -0.1867939,
+            51.1135017
+          ],
+          [
+            -0.182459,
+            51.110737
+          ],
+          [
+            -0.1821321,
+            51.1085101
+          ],
+          [
+            -0.177439,
+            51.10653
+          ],
+          [
+            -0.1733232,
+            51.1069249
+          ],
+          [
+            -0.1687827,
+            51.1068719
+          ],
+          [
+            -0.1712955,
+            51.103287
+          ],
+          [
+            -0.1779126,
+            51.1021043
+          ],
+          [
+            -0.182177,
+            51.1008128
+          ],
+          [
+            -0.185708,
+            51.099654
+          ],
+          [
+            -0.1901259,
+            51.1017185
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Yewlands Walk",
+        "atcoCode": "4400CY0010",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2320498,
+          51.1091587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Stoneycroft Walk",
+        "atcoCode": "4400CY0011",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2349986,
+          51.1097518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Tern Road",
+        "atcoCode": "4400CY0144",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2328356,
+          51.1106544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Dobbins Place",
+        "atcoCode": "4400CY0012",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.22963,
+          51.111182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Capsey Road",
+        "atcoCode": "4400CY0008",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2262342,
+          51.1132973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ifield Mill",
+        "atcoCode": "4400CY0007",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2223679,
+          51.1153879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ifield Station",
+        "atcoCode": "4400CY0058",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2155926,
+          51.1169484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ifield Parade",
+        "atcoCode": "4400CY0063",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2129677,
+          51.1220253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ifield Green",
+        "atcoCode": "4400CY0065",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.210473,
+          51.1241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Graffham Close",
+        "atcoCode": "4400CY0145",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2076702,
+          51.1259821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Climping Road",
+        "atcoCode": "4400CY0115",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2051273,
+          51.1263298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ifield Drive",
+        "atcoCode": "4400CY0118",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2002492,
+          51.1231432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Ewhurst Road",
+        "atcoCode": "4400CY0330",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1971264,
+          51.1211346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "The Apple Tree",
+        "atcoCode": "4400CY0334",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1988178,
+          51.1187956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Crawley Hospital",
+        "atcoCode": "4400CY0336",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1963493,
+          51.1176064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Smalls Mead",
+        "atcoCode": "4400CY0338",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1936442,
+          51.1158919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Orchard Street",
+        "atcoCode": "4400CY0339",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1920809,
+          51.1156789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0306",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1880579,
+          51.1158864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0292",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1867939,
+          51.1135017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Arora Hotel",
+        "atcoCode": "4400CY0514",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182459,
+          51.110737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Southgate Avenue North",
+        "atcoCode": "4400CY0268",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1821321,
+          51.1085101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Loppets Road",
+        "atcoCode": "4400CY0245",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.177439,
+          51.10653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Brantridge Road",
+        "atcoCode": "4400CY0247",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1733232,
+          51.1069249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "The Charcoal Burner",
+        "atcoCode": "4400CY0252",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1687827,
+          51.1068719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Weirbrook",
+        "atcoCode": "4400CY0254",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1712955,
+          51.103287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Whistler Close",
+        "atcoCode": "4400CY0256",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1779126,
+          51.1021043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Nash Road",
+        "atcoCode": "4400CY0258",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.182177,
+          51.1008128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Canterbury Road",
+        "atcoCode": "4400CY0259",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.185708,
+          51.099654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Tilgate, Thomas Bennett Sch",
+        "kind": "stop",
+        "name": "Thomas Bennett School",
+        "atcoCode": "4400CY0262",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1901259,
+          51.1017185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.2320498,
+            51.1091587
+          ],
+          [
+            -0.2349986,
+            51.1097518
+          ],
+          [
+            -0.2328356,
+            51.1106544
+          ],
+          [
+            -0.22963,
+            51.111182
+          ],
+          [
+            -0.2262342,
+            51.1132973
+          ],
+          [
+            -0.2223679,
+            51.1153879
+          ],
+          [
+            -0.2155926,
+            51.1169484
+          ],
+          [
+            -0.2129677,
+            51.1220253
+          ],
+          [
+            -0.210473,
+            51.1241
+          ],
+          [
+            -0.2076702,
+            51.1259821
+          ],
+          [
+            -0.2051273,
+            51.1263298
+          ],
+          [
+            -0.2002492,
+            51.1231432
+          ],
+          [
+            -0.1971264,
+            51.1211346
+          ],
+          [
+            -0.1988178,
+            51.1187956
+          ],
+          [
+            -0.1963493,
+            51.1176064
+          ],
+          [
+            -0.1936442,
+            51.1158919
+          ],
+          [
+            -0.1920809,
+            51.1156789
+          ],
+          [
+            -0.1880579,
+            51.1158864
+          ],
+          [
+            -0.1867939,
+            51.1135017
+          ],
+          [
+            -0.1803789,
+            51.1175028
+          ],
+          [
+            -0.1781654,
+            51.1189252
+          ],
+          [
+            -0.1725728,
+            51.1234154
+          ],
+          [
+            -0.1681802,
+            51.1253611
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Yewlands Walk",
+        "atcoCode": "4400CY0010",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2320498,
+          51.1091587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Stoneycroft Walk",
+        "atcoCode": "4400CY0011",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2349986,
+          51.1097518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Tern Road",
+        "atcoCode": "4400CY0144",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2328356,
+          51.1106544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Dobbins Place",
+        "atcoCode": "4400CY0012",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.22963,
+          51.111182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Capsey Road",
+        "atcoCode": "4400CY0008",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2262342,
+          51.1132973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ifield Mill",
+        "atcoCode": "4400CY0007",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2223679,
+          51.1153879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ifield Station",
+        "atcoCode": "4400CY0058",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2155926,
+          51.1169484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ifield Parade",
+        "atcoCode": "4400CY0063",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2129677,
+          51.1220253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ifield Green",
+        "atcoCode": "4400CY0065",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.210473,
+          51.1241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Graffham Close",
+        "atcoCode": "4400CY0145",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2076702,
+          51.1259821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Climping Road",
+        "atcoCode": "4400CY0115",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2051273,
+          51.1263298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ifield Drive",
+        "atcoCode": "4400CY0118",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2002492,
+          51.1231432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Ewhurst Road",
+        "atcoCode": "4400CY0330",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1971264,
+          51.1211346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "The Apple Tree",
+        "atcoCode": "4400CY0334",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1988178,
+          51.1187956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Crawley Hospital",
+        "atcoCode": "4400CY0336",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1963493,
+          51.1176064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Smalls Mead",
+        "atcoCode": "4400CY0338",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1936442,
+          51.1158919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Orchard Street",
+        "atcoCode": "4400CY0339",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1920809,
+          51.1156789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0306",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1880579,
+          51.1158864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0292",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1867939,
+          51.1135017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Northgate Avenue South",
+        "atcoCode": "4400CY0574",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1803789,
+          51.1175028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Northgate Avenue Central",
+        "atcoCode": "4400CY0572",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1781654,
+          51.1189252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Northgate Avenue North",
+        "atcoCode": "4400CY0576",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1725728,
+          51.1234154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "2",
+        "direction": "Hazelwick School",
+        "kind": "stop",
+        "name": "Hazelwick School",
+        "atcoCode": "4400CY0207",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1681802,
+          51.1253611
+        ]
+      }
+    }
+  ]
+}

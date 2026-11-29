@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "route": "35",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford / Woking",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 8,
+  "notes": "Discovered in the live Stagecoach feed. Regional Surrey expansion candidate.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-35.geojson"
+  },
+  "gtfs": {
+    "routeId": "66742",
+    "candidateRouteCount": 4,
+    "selectedTripCount": 48,
+    "extractedDirectionCount": 2
+  },
+  "directions": [
+    {
+      "id": "35-0-woking-station",
+      "directionId": "0",
+      "name": "Woking Station",
+      "representativeTripId": "VJ4cef91bd6e6a03ebc6a3440400ec628fe3539e54",
+      "stopCount": 31,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985G",
+          "naptanCode": "surawjma",
+          "name": "Friary Bus Station",
+          "lat": 51.2375374,
+          "lon": -0.5760384,
+          "arrivalTime": "15:15:00",
+          "departureTime": "15:15:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407215A",
+          "naptanCode": "surapjpw",
+          "name": "Queen's Road",
+          "lat": 51.2418599,
+          "lon": -0.5713778,
+          "arrivalTime": "15:18:00",
+          "departureTime": "15:18:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407214A",
+          "naptanCode": "surapjpm",
+          "name": "Guildford College",
+          "lat": 51.2449849,
+          "lon": -0.5717538,
+          "arrivalTime": "15:19:00",
+          "departureTime": "15:19:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407213A",
+          "naptanCode": "surapjpd",
+          "name": "Stoke Bridges",
+          "lat": 51.252088,
+          "lon": -0.571633,
+          "arrivalTime": "15:22:00",
+          "departureTime": "15:22:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407209B",
+          "naptanCode": "surapjmj",
+          "name": "Stoughton Road Shops",
+          "lat": 51.251902,
+          "lon": -0.574148,
+          "arrivalTime": "15:23:00",
+          "departureTime": "15:23:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407220A",
+          "naptanCode": "surapjwg",
+          "name": "Cypress Road",
+          "lat": 51.2522787,
+          "lon": -0.5792228,
+          "arrivalTime": "15:25:00",
+          "departureTime": "15:25:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407407A",
+          "naptanCode": "suratjdm",
+          "name": "Christ's College",
+          "lat": 51.256316,
+          "lon": -0.578496,
+          "arrivalTime": "15:27:00",
+          "departureTime": "15:27:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004406976A",
+          "naptanCode": "surgtjtw",
+          "name": "Pond Meadow School",
+          "lat": 51.2574172,
+          "lon": -0.577316,
+          "arrivalTime": "15:28:00",
+          "departureTime": "15:28:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407203B",
+          "naptanCode": "surapjgd",
+          "name": "Oak Tree Drive",
+          "lat": 51.2604944,
+          "lon": -0.5752432,
+          "arrivalTime": "15:29:00",
+          "departureTime": "15:29:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407201C",
+          "naptanCode": "surapjdm",
+          "name": "Jacobs Well Road",
+          "lat": 51.2637579,
+          "lon": -0.5729637,
+          "arrivalTime": "15:30:00",
+          "departureTime": "15:30:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407952A",
+          "naptanCode": "surawgpt",
+          "name": "Queenhythe Road Turn",
+          "lat": 51.2655404,
+          "lon": -0.5694397,
+          "arrivalTime": "15:31:00",
+          "departureTime": "15:31:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407199C",
+          "naptanCode": "surapjda",
+          "name": "Village Hall",
+          "lat": 51.2669843,
+          "lon": -0.5683915,
+          "arrivalTime": "15:31:00",
+          "departureTime": "15:31:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407199B",
+          "naptanCode": "surapjaw",
+          "name": "Clay Lane Turn",
+          "lat": 51.2693431,
+          "lon": -0.5664117,
+          "arrivalTime": "15:31:00",
+          "departureTime": "15:31:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004404165A",
+          "naptanCode": "suradamd",
+          "name": "Lodge Gates",
+          "lat": 51.2764994,
+          "lon": -0.5648126,
+          "arrivalTime": "15:32:00",
+          "departureTime": "15:32:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004404061A",
+          "naptanCode": "surgdjpw",
+          "name": "The Olive Tree",
+          "lat": 51.2802906,
+          "lon": -0.5593893,
+          "arrivalTime": "15:33:00",
+          "departureTime": "15:33:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004404596A",
+          "naptanCode": "suradjdg",
+          "name": "Village Hall",
+          "lat": 51.2826159,
+          "lon": -0.5598184,
+          "arrivalTime": "15:34:00",
+          "departureTime": "15:34:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004404197B",
+          "naptanCode": "suradgdp",
+          "name": "Pyle Hill",
+          "lat": 51.285166,
+          "lon": -0.5602406,
+          "arrivalTime": "15:35:00",
+          "departureTime": "15:35:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004404062B",
+          "naptanCode": "surgdjtg",
+          "name": "Robin Hood Lane",
+          "lat": 51.2882287,
+          "lon": -0.559944,
+          "arrivalTime": "15:35:00",
+          "departureTime": "15:35:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004404063B",
+          "naptanCode": "surgdjtj",
+          "name": "Warners Corner",
+          "lat": 51.2941103,
+          "lon": -0.5621839,
+          "arrivalTime": "15:37:00",
+          "departureTime": "15:37:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004404072A",
+          "naptanCode": "surgdmaw",
+          "name": "The Mayford Arms",
+          "lat": 51.2944601,
+          "lon": -0.5709221,
+          "arrivalTime": "15:39:00",
+          "departureTime": "15:39:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004404073A",
+          "naptanCode": "surgdmdg",
+          "name": "The Bird in Hand",
+          "lat": 51.2963734,
+          "lon": -0.5729711,
+          "arrivalTime": "15:40:00",
+          "departureTime": "15:40:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004404074A",
+          "naptanCode": "surgdmdm",
+          "name": "Almond Avenue",
+          "lat": 51.3025316,
+          "lon": -0.57136,
+          "arrivalTime": "15:42:00",
+          "departureTime": "15:42:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004404075A",
+          "naptanCode": "surgdmdt",
+          "name": "Acacia Avenue",
+          "lat": 51.306342,
+          "lon": -0.5696923,
+          "arrivalTime": "15:43:00",
+          "departureTime": "15:43:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004404076A",
+          "naptanCode": "surgdmga",
+          "name": "West Hill",
+          "lat": 51.309109,
+          "lon": -0.5672676,
+          "arrivalTime": "15:44:00",
+          "departureTime": "15:44:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004404077B",
+          "naptanCode": "surgdmgm",
+          "name": "Wych Hill",
+          "lat": 51.3098993,
+          "lon": -0.5701269,
+          "arrivalTime": "15:45:00",
+          "departureTime": "15:45:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004404078B",
+          "naptanCode": "surgdmgt",
+          "name": "Twin Bridges",
+          "lat": 51.3128491,
+          "lon": -0.5672085,
+          "arrivalTime": "15:46:00",
+          "departureTime": "15:46:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004404079B",
+          "naptanCode": "surgdmja",
+          "name": "United Reform Church",
+          "lat": 51.314381,
+          "lon": -0.5638032,
+          "arrivalTime": "15:47:00",
+          "departureTime": "15:47:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004404081D",
+          "naptanCode": "surgdmjt",
+          "name": "Consort Court",
+          "lat": 51.314861,
+          "lon": -0.5604162,
+          "arrivalTime": "15:48:00",
+          "departureTime": "15:48:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004406994B",
+          "naptanCode": "surgtmgm",
+          "name": "Town Quay",
+          "lat": 51.3211698,
+          "lon": -0.5601039,
+          "arrivalTime": "15:51:00",
+          "departureTime": "15:51:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004404138A",
+          "naptanCode": "surgdtpw",
+          "name": "Board School Road",
+          "lat": 51.3224774,
+          "lon": -0.5538344,
+          "arrivalTime": "15:53:00",
+          "departureTime": "15:53:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004404140D",
+          "naptanCode": "surgdwad",
+          "name": "Woking Railway Station",
+          "lat": 51.3193333,
+          "lon": -0.5555549,
+          "arrivalTime": "15:55:00",
+          "departureTime": "15:55:00"
+        }
+      ]
+    },
+    {
+      "id": "35-1-guildford-bus-station",
+      "directionId": "1",
+      "name": "Guildford Bus Station",
+      "representativeTripId": "VJ468b6c99a9745ad7e8caa31a46617d37752d483a",
+      "stopCount": 30,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004404140D",
+          "naptanCode": "surgdwad",
+          "name": "Woking Railway Station",
+          "lat": 51.3193333,
+          "lon": -0.5555549,
+          "arrivalTime": "07:50:00",
+          "departureTime": "07:50:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004406977A",
+          "naptanCode": "surgtjwa",
+          "name": "High Street Link Road",
+          "lat": 51.3176361,
+          "lon": -0.5601284,
+          "arrivalTime": "07:52:00",
+          "departureTime": "07:52:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004404081C",
+          "naptanCode": "surgdmjp",
+          "name": "Consort Court",
+          "lat": 51.3147381,
+          "lon": -0.5606639,
+          "arrivalTime": "07:54:00",
+          "departureTime": "07:54:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004404079A",
+          "naptanCode": "surgdmgw",
+          "name": "United Reform Church",
+          "lat": 51.31409,
+          "lon": -0.564228,
+          "arrivalTime": "07:55:00",
+          "departureTime": "07:55:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004404078A",
+          "naptanCode": "surgdmgp",
+          "name": "Twin Bridges",
+          "lat": 51.3127304,
+          "lon": -0.5670688,
+          "arrivalTime": "07:56:00",
+          "departureTime": "07:56:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004404077A",
+          "naptanCode": "surgdmgj",
+          "name": "Wych Hill",
+          "lat": 51.3100392,
+          "lon": -0.5698069,
+          "arrivalTime": "07:58:00",
+          "departureTime": "07:58:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004404076B",
+          "naptanCode": "surgdmgd",
+          "name": "West Hill",
+          "lat": 51.309414,
+          "lon": -0.5679468,
+          "arrivalTime": "07:58:00",
+          "departureTime": "07:58:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004404075B",
+          "naptanCode": "surgdmdw",
+          "name": "Acacia Avenue",
+          "lat": 51.3067342,
+          "lon": -0.5686758,
+          "arrivalTime": "08:00:00",
+          "departureTime": "08:00:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004404074B",
+          "naptanCode": "surgdmdp",
+          "name": "Almond Avenue",
+          "lat": 51.302448,
+          "lon": -0.5711474,
+          "arrivalTime": "08:01:00",
+          "departureTime": "08:01:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004404073B",
+          "naptanCode": "surgdmdj",
+          "name": "The Bird in Hand",
+          "lat": 51.296896,
+          "lon": -0.57231,
+          "arrivalTime": "08:03:00",
+          "departureTime": "08:03:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004404072B",
+          "naptanCode": "surgdmda",
+          "name": "The Mayford Arms",
+          "lat": 51.2946317,
+          "lon": -0.5709884,
+          "arrivalTime": "08:03:00",
+          "departureTime": "08:03:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004404063C",
+          "naptanCode": "surgdjtm",
+          "name": "Warners Corner",
+          "lat": 51.2942617,
+          "lon": -0.5620645,
+          "arrivalTime": "08:05:00",
+          "departureTime": "08:05:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004404062A",
+          "naptanCode": "surgdjtd",
+          "name": "Robin Hood Lane",
+          "lat": 51.28794,
+          "lon": -0.559824,
+          "arrivalTime": "08:07:00",
+          "departureTime": "08:07:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004404197A",
+          "naptanCode": "suradgdm",
+          "name": "Pyle Hill",
+          "lat": 51.2852534,
+          "lon": -0.5600371,
+          "arrivalTime": "08:07:00",
+          "departureTime": "08:07:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004404596B",
+          "naptanCode": "suradjdj",
+          "name": "Village Hall",
+          "lat": 51.2827765,
+          "lon": -0.559713,
+          "arrivalTime": "08:08:00",
+          "departureTime": "08:08:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004404061B",
+          "naptanCode": "surgdjta",
+          "name": "The Olive Tree",
+          "lat": 51.2801193,
+          "lon": -0.5593516,
+          "arrivalTime": "08:09:00",
+          "departureTime": "08:09:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004404595A",
+          "naptanCode": "suradjda",
+          "name": "Lodge Gates",
+          "lat": 51.2761443,
+          "lon": -0.5644509,
+          "arrivalTime": "08:10:00",
+          "departureTime": "08:10:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004407199D",
+          "naptanCode": "surgpgmg",
+          "name": "Clay Lane Turn",
+          "lat": 51.269296,
+          "lon": -0.566213,
+          "arrivalTime": "08:12:00",
+          "departureTime": "08:12:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004407199A",
+          "naptanCode": "surapjat",
+          "name": "Village Hall",
+          "lat": 51.267615,
+          "lon": -0.567713,
+          "arrivalTime": "08:13:00",
+          "departureTime": "08:13:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407200B",
+          "naptanCode": "surapjdg",
+          "name": "Queenhythe Road Turn",
+          "lat": 51.2654216,
+          "lon": -0.5692857,
+          "arrivalTime": "08:14:00",
+          "departureTime": "08:14:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004407222A",
+          "naptanCode": "surapjwp",
+          "name": "Jacobs Well Road",
+          "lat": 51.2637794,
+          "lon": -0.5725187,
+          "arrivalTime": "08:15:00",
+          "departureTime": "08:15:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004407203A",
+          "naptanCode": "surapjdw",
+          "name": "Oak Tree Drive",
+          "lat": 51.260027,
+          "lon": -0.575215,
+          "arrivalTime": "08:16:00",
+          "departureTime": "08:16:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004407407B",
+          "naptanCode": "suratjdp",
+          "name": "Christ's College",
+          "lat": 51.2563756,
+          "lon": -0.5781794,
+          "arrivalTime": "08:18:00",
+          "departureTime": "08:18:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004407136A",
+          "naptanCode": "surapamp",
+          "name": "Cypress Road",
+          "lat": 51.2523632,
+          "lon": -0.578776,
+          "arrivalTime": "08:21:00",
+          "departureTime": "08:21:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004407209A",
+          "naptanCode": "surapjmg",
+          "name": "Stoughton Road Shops",
+          "lat": 51.2522551,
+          "lon": -0.5735777,
+          "arrivalTime": "08:23:00",
+          "departureTime": "08:23:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004407213B",
+          "naptanCode": "surapjpg",
+          "name": "Stoke Bridges",
+          "lat": 51.2521481,
+          "lon": -0.5714459,
+          "arrivalTime": "08:24:00",
+          "departureTime": "08:24:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004407214B",
+          "naptanCode": "surapjpt",
+          "name": "Guildford College",
+          "lat": 51.2455854,
+          "lon": -0.5715919,
+          "arrivalTime": "08:28:00",
+          "departureTime": "08:28:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004407215B",
+          "naptanCode": "surapjta",
+          "name": "Queen's Road",
+          "lat": 51.242624,
+          "lon": -0.571326,
+          "arrivalTime": "08:29:00",
+          "departureTime": "08:29:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004407326A",
+          "naptanCode": "suratatg",
+          "name": "Library",
+          "lat": 51.2369214,
+          "lon": -0.5719748,
+          "arrivalTime": "08:33:00",
+          "departureTime": "08:33:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004407400B",
+          "naptanCode": "surgmwjm",
+          "name": "Friary Bus Station",
+          "lat": 51.236789,
+          "lon": -0.5758753,
+          "arrivalTime": "08:35:00",
+          "departureTime": "08:35:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "40004407985G",
+      "naptanCode": "surawjma",
+      "name": "Friary Bus Station",
+      "lat": 51.2375374,
+      "lon": -0.5760384
+    },
+    {
+      "atcoCode": "40004407215A",
+      "naptanCode": "surapjpw",
+      "name": "Queen's Road",
+      "lat": 51.2418599,
+      "lon": -0.5713778
+    },
+    {
+      "atcoCode": "40004407214A",
+      "naptanCode": "surapjpm",
+      "name": "Guildford College",
+      "lat": 51.2449849,
+      "lon": -0.5717538
+    },
+    {
+      "atcoCode": "40004407213A",
+      "naptanCode": "surapjpd",
+      "name": "Stoke Bridges",
+      "lat": 51.252088,
+      "lon": -0.571633
+    },
+    {
+      "atcoCode": "40004407209B",
+      "naptanCode": "surapjmj",
+      "name": "Stoughton Road Shops",
+      "lat": 51.251902,
+      "lon": -0.574148
+    },
+    {
+      "atcoCode": "40004407220A",
+      "naptanCode": "surapjwg",
+      "name": "Cypress Road",
+      "lat": 51.2522787,
+      "lon": -0.5792228
+    },
+    {
+      "atcoCode": "40004407407A",
+      "naptanCode": "suratjdm",
+      "name": "Christ's College",
+      "lat": 51.256316,
+      "lon": -0.578496
+    },
+    {
+      "atcoCode": "40004406976A",
+      "naptanCode": "surgtjtw",
+      "name": "Pond Meadow School",
+      "lat": 51.2574172,
+      "lon": -0.577316
+    },
+    {
+      "atcoCode": "40004407203B",
+      "naptanCode": "surapjgd",
+      "name": "Oak Tree Drive",
+      "lat": 51.2604944,
+      "lon": -0.5752432
+    },
+    {
+      "atcoCode": "40004407201C",
+      "naptanCode": "surapjdm",
+      "name": "Jacobs Well Road",
+      "lat": 51.2637579,
+      "lon": -0.5729637
+    },
+    {
+      "atcoCode": "40004407952A",
+      "naptanCode": "surawgpt",
+      "name": "Queenhythe Road Turn",
+      "lat": 51.2655404,
+      "lon": -0.5694397
+    },
+    {
+      "atcoCode": "40004407199C",
+      "naptanCode": "surapjda",
+      "name": "Village Hall",
+      "lat": 51.2669843,
+      "lon": -0.5683915
+    },
+    {
+      "atcoCode": "40004407199B",
+      "naptanCode": "surapjaw",
+      "name": "Clay Lane Turn",
+      "lat": 51.2693431,
+      "lon": -0.5664117
+    },
+    {
+      "atcoCode": "40004404165A",
+      "naptanCode": "suradamd",
+      "name": "Lodge Gates",
+      "lat": 51.2764994,
+      "lon": -0.5648126
+    },
+    {
+      "atcoCode": "40004404061A",
+      "naptanCode": "surgdjpw",
+      "name": "The Olive Tree",
+      "lat": 51.2802906,
+      "lon": -0.5593893
+    },
+    {
+      "atcoCode": "40004404596A",
+      "naptanCode": "suradjdg",
+      "name": "Village Hall",
+      "lat": 51.2826159,
+      "lon": -0.5598184
+    },
+    {
+      "atcoCode": "40004404197B",
+      "naptanCode": "suradgdp",
+      "name": "Pyle Hill",
+      "lat": 51.285166,
+      "lon": -0.5602406
+    },
+    {
+      "atcoCode": "40004404062B",
+      "naptanCode": "surgdjtg",
+      "name": "Robin Hood Lane",
+      "lat": 51.2882287,
+      "lon": -0.559944
+    },
+    {
+      "atcoCode": "40004404063B",
+      "naptanCode": "surgdjtj",
+      "name": "Warners Corner",
+      "lat": 51.2941103,
+      "lon": -0.5621839
+    },
+    {
+      "atcoCode": "40004404072A",
+      "naptanCode": "surgdmaw",
+      "name": "The Mayford Arms",
+      "lat": 51.2944601,
+      "lon": -0.5709221
+    },
+    {
+      "atcoCode": "40004404073A",
+      "naptanCode": "surgdmdg",
+      "name": "The Bird in Hand",
+      "lat": 51.2963734,
+      "lon": -0.5729711
+    },
+    {
+      "atcoCode": "40004404074A",
+      "naptanCode": "surgdmdm",
+      "name": "Almond Avenue",
+      "lat": 51.3025316,
+      "lon": -0.57136
+    },
+    {
+      "atcoCode": "40004404075A",
+      "naptanCode": "surgdmdt",
+      "name": "Acacia Avenue",
+      "lat": 51.306342,
+      "lon": -0.5696923
+    },
+    {
+      "atcoCode": "40004404076A",
+      "naptanCode": "surgdmga",
+      "name": "West Hill",
+      "lat": 51.309109,
+      "lon": -0.5672676
+    },
+    {
+      "atcoCode": "40004404077B",
+      "naptanCode": "surgdmgm",
+      "name": "Wych Hill",
+      "lat": 51.3098993,
+      "lon": -0.5701269
+    },
+    {
+      "atcoCode": "40004404078B",
+      "naptanCode": "surgdmgt",
+      "name": "Twin Bridges",
+      "lat": 51.3128491,
+      "lon": -0.5672085
+    },
+    {
+      "atcoCode": "40004404079B",
+      "naptanCode": "surgdmja",
+      "name": "United Reform Church",
+      "lat": 51.314381,
+      "lon": -0.5638032
+    },
+    {
+      "atcoCode": "40004404081D",
+      "naptanCode": "surgdmjt",
+      "name": "Consort Court",
+      "lat": 51.314861,
+      "lon": -0.5604162
+    },
+    {
+      "atcoCode": "40004406994B",
+      "naptanCode": "surgtmgm",
+      "name": "Town Quay",
+      "lat": 51.3211698,
+      "lon": -0.5601039
+    },
+    {
+      "atcoCode": "40004404138A",
+      "naptanCode": "surgdtpw",
+      "name": "Board School Road",
+      "lat": 51.3224774,
+      "lon": -0.5538344
+    },
+    {
+      "atcoCode": "40004404140D",
+      "naptanCode": "surgdwad",
+      "name": "Woking Railway Station",
+      "lat": 51.3193333,
+      "lon": -0.5555549
+    },
+    {
+      "atcoCode": "40004406977A",
+      "naptanCode": "surgtjwa",
+      "name": "High Street Link Road",
+      "lat": 51.3176361,
+      "lon": -0.5601284
+    },
+    {
+      "atcoCode": "40004404081C",
+      "naptanCode": "surgdmjp",
+      "name": "Consort Court",
+      "lat": 51.3147381,
+      "lon": -0.5606639
+    },
+    {
+      "atcoCode": "40004404079A",
+      "naptanCode": "surgdmgw",
+      "name": "United Reform Church",
+      "lat": 51.31409,
+      "lon": -0.564228
+    },
+    {
+      "atcoCode": "40004404078A",
+      "naptanCode": "surgdmgp",
+      "name": "Twin Bridges",
+      "lat": 51.3127304,
+      "lon": -0.5670688
+    },
+    {
+      "atcoCode": "40004404077A",
+      "naptanCode": "surgdmgj",
+      "name": "Wych Hill",
+      "lat": 51.3100392,
+      "lon": -0.5698069
+    },
+    {
+      "atcoCode": "40004404076B",
+      "naptanCode": "surgdmgd",
+      "name": "West Hill",
+      "lat": 51.309414,
+      "lon": -0.5679468
+    },
+    {
+      "atcoCode": "40004404075B",
+      "naptanCode": "surgdmdw",
+      "name": "Acacia Avenue",
+      "lat": 51.3067342,
+      "lon": -0.5686758
+    },
+    {
+      "atcoCode": "40004404074B",
+      "naptanCode": "surgdmdp",
+      "name": "Almond Avenue",
+      "lat": 51.302448,
+      "lon": -0.5711474
+    },
+    {
+      "atcoCode": "40004404073B",
+      "naptanCode": "surgdmdj",
+      "name": "The Bird in Hand",
+      "lat": 51.296896,
+      "lon": -0.57231
+    },
+    {
+      "atcoCode": "40004404072B",
+      "naptanCode": "surgdmda",
+      "name": "The Mayford Arms",
+      "lat": 51.2946317,
+      "lon": -0.5709884
+    },
+    {
+      "atcoCode": "40004404063C",
+      "naptanCode": "surgdjtm",
+      "name": "Warners Corner",
+      "lat": 51.2942617,
+      "lon": -0.5620645
+    },
+    {
+      "atcoCode": "40004404062A",
+      "naptanCode": "surgdjtd",
+      "name": "Robin Hood Lane",
+      "lat": 51.28794,
+      "lon": -0.559824
+    },
+    {
+      "atcoCode": "40004404197A",
+      "naptanCode": "suradgdm",
+      "name": "Pyle Hill",
+      "lat": 51.2852534,
+      "lon": -0.5600371
+    },
+    {
+      "atcoCode": "40004404596B",
+      "naptanCode": "suradjdj",
+      "name": "Village Hall",
+      "lat": 51.2827765,
+      "lon": -0.559713
+    },
+    {
+      "atcoCode": "40004404061B",
+      "naptanCode": "surgdjta",
+      "name": "The Olive Tree",
+      "lat": 51.2801193,
+      "lon": -0.5593516
+    },
+    {
+      "atcoCode": "40004404595A",
+      "naptanCode": "suradjda",
+      "name": "Lodge Gates",
+      "lat": 51.2761443,
+      "lon": -0.5644509
+    },
+    {
+      "atcoCode": "40004407199D",
+      "naptanCode": "surgpgmg",
+      "name": "Clay Lane Turn",
+      "lat": 51.269296,
+      "lon": -0.566213
+    },
+    {
+      "atcoCode": "40004407199A",
+      "naptanCode": "surapjat",
+      "name": "Village Hall",
+      "lat": 51.267615,
+      "lon": -0.567713
+    },
+    {
+      "atcoCode": "40004407200B",
+      "naptanCode": "surapjdg",
+      "name": "Queenhythe Road Turn",
+      "lat": 51.2654216,
+      "lon": -0.5692857
+    },
+    {
+      "atcoCode": "40004407222A",
+      "naptanCode": "surapjwp",
+      "name": "Jacobs Well Road",
+      "lat": 51.2637794,
+      "lon": -0.5725187
+    },
+    {
+      "atcoCode": "40004407203A",
+      "naptanCode": "surapjdw",
+      "name": "Oak Tree Drive",
+      "lat": 51.260027,
+      "lon": -0.575215
+    },
+    {
+      "atcoCode": "40004407407B",
+      "naptanCode": "suratjdp",
+      "name": "Christ's College",
+      "lat": 51.2563756,
+      "lon": -0.5781794
+    },
+    {
+      "atcoCode": "40004407136A",
+      "naptanCode": "surapamp",
+      "name": "Cypress Road",
+      "lat": 51.2523632,
+      "lon": -0.578776
+    },
+    {
+      "atcoCode": "40004407209A",
+      "naptanCode": "surapjmg",
+      "name": "Stoughton Road Shops",
+      "lat": 51.2522551,
+      "lon": -0.5735777
+    },
+    {
+      "atcoCode": "40004407213B",
+      "naptanCode": "surapjpg",
+      "name": "Stoke Bridges",
+      "lat": 51.2521481,
+      "lon": -0.5714459
+    },
+    {
+      "atcoCode": "40004407214B",
+      "naptanCode": "surapjpt",
+      "name": "Guildford College",
+      "lat": 51.2455854,
+      "lon": -0.5715919
+    },
+    {
+      "atcoCode": "40004407215B",
+      "naptanCode": "surapjta",
+      "name": "Queen's Road",
+      "lat": 51.242624,
+      "lon": -0.571326
+    },
+    {
+      "atcoCode": "40004407326A",
+      "naptanCode": "suratatg",
+      "name": "Library",
+      "lat": 51.2369214,
+      "lon": -0.5719748
+    },
+    {
+      "atcoCode": "40004407400B",
+      "naptanCode": "surgmwjm",
+      "name": "Friary Bus Station",
+      "lat": 51.236789,
+      "lon": -0.5758753
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-35.geojson"
+  },
+  "updatedAt": "2026-07-01T19:22:20.575Z"
+}

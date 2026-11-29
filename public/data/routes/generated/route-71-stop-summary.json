@@ -1,0 +1,36 @@
+{
+  "route": "71",
+  "generatedAt": "2026-07-01T14:51:16.918Z",
+  "routeId": "2598309",
+  "directions": [
+    {
+      "id": "71-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 52,
+      "firstStop": "Hatchetts Drive",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "71-0-shottermill-hindhead-road",
+      "name": "Shottermill Hindhead Road",
+      "stopCount": 49,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Hindhead Road"
+    },
+    {
+      "id": "71-0-woolmer-hill-hatchetts-drive",
+      "name": "Woolmer Hill (Hatchetts Drive)",
+      "stopCount": 49,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Hatchetts Drive"
+    },
+    {
+      "id": "71-0-woolmer-hill-school",
+      "name": "Woolmer Hill School",
+      "stopCount": 49,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Woolmer Hill School"
+    }
+  ],
+  "uniqueStopCount": 100
+}

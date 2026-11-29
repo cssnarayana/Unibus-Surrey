@@ -1,0 +1,36 @@
+{
+  "route": "34",
+  "generatedAt": "2026-07-01T12:33:11.699Z",
+  "routeId": "93082",
+  "directions": [
+    {
+      "id": "34-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 70,
+      "firstStop": "Pembroke Broadway",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "34-0-camberley-station",
+      "name": "Camberley Station",
+      "stopCount": 66,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Pembroke Broadway"
+    },
+    {
+      "id": "34-0-lightwater-war-memorial",
+      "name": "Lightwater War Memorial",
+      "stopCount": 53,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "War Memorial"
+    },
+    {
+      "id": "34-0-knaphill-sainsburys",
+      "name": "Knaphill Sainsburys",
+      "stopCount": 40,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Sainsbury's"
+    }
+  ],
+  "uniqueStopCount": 132
+}

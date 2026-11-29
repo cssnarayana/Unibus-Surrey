@@ -1,0 +1,29 @@
+{
+  "route": "72",
+  "generatedAt": "2026-07-01T19:22:54.811Z",
+  "routeId": "2598310",
+  "directions": [
+    {
+      "id": "72-0-aaron-s-hill-the-horseshoe",
+      "name": "Aaron's Hill (The Horseshoe)",
+      "stopCount": 29,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "The Horseshoe"
+    },
+    {
+      "id": "72-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 28,
+      "firstStop": "Ockford Ridge Green",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "72-0-ockford-ridge-green",
+      "name": "Ockford Ridge Green",
+      "stopCount": 25,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Ockford Ridge Green"
+    }
+  ],
+  "uniqueStopCount": 51
+}

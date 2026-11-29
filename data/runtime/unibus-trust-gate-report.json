@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-09-03T13:55:35.982781+00:00",
+  "checks": [
+    "Stop Places integrity: 4,923 stop points mapped once into 2,729 passenger places without unsafe same-name chain-linking.",
+    "Fare V3 integrity: 1,882 strict FareTable/product entries; 97 current BODS dataset caches freshness-checked.",
+    "Timetable integrity: 909 exact patterns and 36,260 published trips indexed.",
+    "Source trust rules: shared exact-pattern Journey/Fare/Chat, strict fresh high-confidence frozen Model C ETA with validated B1 and Scheduled fallbacks, ambiguity-safe stops, location-scoped weather, legacy retirement and security guards confirmed.",
+    "Fare V3 runtime freshness: generated 60.7 hours ago."
+  ],
+  "failures": []
+}

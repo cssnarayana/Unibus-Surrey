@@ -1,0 +1,28 @@
+﻿{
+    "schemaVersion":  1,
+    "route":  "1",
+    "nightRoute":  "N1",
+    "operator":  "Stagecoach South",
+    "area":  "Guildford / University of Surrey / Manor Park",
+    "status":  "active-mvp",
+    "dataStatus":  "seeded-from-current-mvp",
+    "priority":  1,
+    "notes":  "Current working MVP route. Live BODS vehicles, timetable fallback, ETA, map and journey guidance already implemented.",
+    "sources":  {
+                    "liveVehicles":  "BODS live vehicle feed discovered",
+                    "timetable":  "BODS / Stagecoach TransXChange - to be extracted",
+                    "stops":  "NaPTAN ATCO stop coordinates - to be matched",
+                    "mapLine":  "/data/route1.geojson"
+                },
+    "directions":  [
+
+                   ],
+    "stops":  [
+
+              ],
+    "map":  {
+                "type":  "existing-geojson",
+                "geoJsonPath":  "/data/route1.geojson"
+            },
+    "updatedAt":  "2026-07-01T12:17:15.1439379Z"
+}

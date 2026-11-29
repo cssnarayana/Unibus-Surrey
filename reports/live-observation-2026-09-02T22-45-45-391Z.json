@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-09-02T22:45:46.052Z",
+  "attempted": 5,
+  "observed": {
+    "journeyId": "FTVA::FTVA-23604|P293|VJ900e20378ed0011c6b17f112617aae7b7af1da7d|20260902",
+    "tripId": "VJ900e20378ed0011c6b17f112617aae7b7af1da7d",
+    "serviceDate": "20260902",
+    "method": "Model C",
+    "operator": "FTVA",
+    "atco": "40004407119B",
+    "confidence": "high",
+    "ageSeconds": 17,
+    "estimatedAt": "2026-09-02T22:55:15.500Z",
+    "catchCandidateCount": 4,
+    "reminderStatus": "Device location reminder"
+  },
+  "scope": "Real public bus observations; synthetic passenger coordinates for contract testing only. No physical catch or on-board reminder certification."
+}

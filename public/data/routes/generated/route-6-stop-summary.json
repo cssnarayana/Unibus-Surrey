@@ -1,0 +1,15 @@
+{
+  "route": "6",
+  "generatedAt": "2026-07-01T19:21:45.141Z",
+  "routeId": "48282",
+  "directions": [
+    {
+      "id": "6-0-friary-bus-station",
+      "name": "Friary Bus Station",
+      "stopCount": 33,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Friary Bus Station"
+    }
+  ],
+  "uniqueStopCount": 33
+}

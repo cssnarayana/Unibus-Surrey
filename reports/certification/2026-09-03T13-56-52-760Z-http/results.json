@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "mode": "http",
+  "checkedAt": "2026-09-03T13:57:03.318Z",
+  "node": "v24.18.0",
+  "modelRuntimeSha256": "7a319374d786ca073d0f817a05272bdad1d3af9cc33376cdfeed62ca9e32b1f7",
+  "results": [
+    {
+      "name": "unibus-production-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-production-smoke.py",
+        "--base-url",
+        "http://127.0.0.1:3210"
+      ],
+      "exitCode": 0,
+      "durationMs": 3733,
+      "log": "unibus-production-smoke.log"
+    },
+    {
+      "name": "unibus-interaction-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-interaction-smoke.py",
+        "--base-url",
+        "http://127.0.0.1:3210"
+      ],
+      "exitCode": 0,
+      "durationMs": 2291,
+      "log": "unibus-interaction-smoke.log"
+    },
+    {
+      "name": "unibus-live-eta-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-live-eta-smoke.py",
+        "--base-url",
+        "http://127.0.0.1:3210"
+      ],
+      "exitCode": 0,
+      "durationMs": 983,
+      "log": "unibus-live-eta-smoke.log"
+    },
+    {
+      "name": "unibus-model-c-integration-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-model-c-integration-smoke.py",
+        "--base-url",
+        "http://127.0.0.1:3210"
+      ],
+      "exitCode": 0,
+      "durationMs": 344,
+      "log": "unibus-model-c-integration-smoke.log"
+    },
+    {
+      "name": "unibus-passenger-quality-smoke",
+      "executable": "python",
+      "args": [
+        "scripts/unibus-passenger-quality-smoke.py",
+        "--base-url",
+        "http://127.0.0.1:3210"
+      ],
+      "exitCode": 0,
+      "durationMs": 496,
+      "log": "unibus-passenger-quality-smoke.log"
+    },
+    {
+      "name": "http-contracts",
+      "executable": "node.exe",
+      "args": [
+        "scripts/test-unibus-http-contracts.mjs"
+      ],
+      "exitCode": 0,
+      "durationMs": 2695,
+      "log": "http-contracts.log"
+    }
+  ]
+}

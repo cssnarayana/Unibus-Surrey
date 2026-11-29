@@ -1,0 +1,158 @@
+import { STOP_COORDS, STOP_NAMES, STOP_ORDER, haversine } from './stops';
+import { getMedianRunTime } from './timetable';
+import type { LiveBus } from './types';
+
+export interface BusETA {
+  vehicleRef: string;
+  etaMins: number;
+  etaSecs: number;
+  busLat: number;
+  busLon: number;
+  busSegmentIdx: number;
+  busSegmentFromStop: string;
+  busSegmentFromName: string;
+  segmentProgress: number;
+  distFromRouteM: number;
+  bearing?: number;
+}
+
+export interface ETAResult {
+  targetStop: string;
+  targetStopName: string;
+  buses: BusETA[];
+  nextBus: BusETA | null;
+  followingBus: BusETA | null;
+  updatedAt: string;
+}
+
+interface RoutePosition {
+  segmentIdx: number;
+  frac: number;
+  distFromRouteM: number;
+}
+
+function projectOntoSegment(
+  px: number,
+  py: number,
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+): { frac: number; dist: number } {
+  const abx = bx - ax;
+  const aby = by - ay;
+  const ab2 = abx * abx + aby * aby;
+  if (ab2 === 0) return { frac: 0, dist: haversine(py, px, ay, ax) };
+
+  const frac = Math.max(0, Math.min(1, ((px - ax) * abx + (py - ay) * aby) / ab2));
+  const cx = ax + frac * abx;
+  const cy = ay + frac * aby;
+  return { frac, dist: haversine(py, px, cy, cx) };
+}
+
+export function findPositionOnRoute(lat: number, lon: number): RoutePosition {
+  let bestDist = Number.POSITIVE_INFINITY;
+  let bestSeg = 0;
+  let bestFrac = 0;
+
+  for (let i = 0; i < STOP_ORDER.length - 1; i += 1) {
+    const from = STOP_COORDS[STOP_ORDER[i]];
+    const to = STOP_COORDS[STOP_ORDER[i + 1]];
+    if (!from || !to) continue;
+
+    const { frac, dist } = projectOntoSegment(lon, lat, from[1], from[0], to[1], to[0]);
+    if (dist < bestDist) {
+      bestDist = dist;
+      bestSeg = i;
+      bestFrac = frac;
+    }
+  }
+
+  return { segmentIdx: bestSeg, frac: bestFrac, distFromRouteM: Math.round(bestDist) };
+}
+
+export function computeETA(
+  position: RoutePosition,
+  targetAtco: string,
+): { etaSecs: number; etaMins: number } | null {
+  const targetIdx = STOP_ORDER.indexOf(targetAtco);
+  if (targetIdx === -1) return null;
+
+  const { segmentIdx, frac } = position;
+
+  // Direction-aware stop codes should be used before calling this function.
+  // If the bus has already passed the target in this service pattern, ignore it.
+  if (segmentIdx >= targetIdx) return null;
+
+  const segFrom = STOP_ORDER[segmentIdx];
+  const segTo = STOP_ORDER[segmentIdx + 1];
+  const segTime = getMedianRunTime(segFrom, segTo);
+  let totalSecs = segTime * (1 - frac);
+
+  for (let i = segmentIdx + 1; i < targetIdx; i += 1) {
+    totalSecs += getMedianRunTime(STOP_ORDER[i], STOP_ORDER[i + 1]);
+  }
+
+  return {
+    etaSecs: Math.max(0, Math.round(totalSecs)),
+    etaMins: Math.max(0, Math.round(totalSecs / 60)),
+  };
+}
+
+export function getETAsForStop(
+  buses: LiveBus[],
+  targetAtco: string,
+  maxDistM = 300,
+): ETAResult {
+  const approaching: BusETA[] = [];
+
+  for (const bus of buses) {
+    const position = findPositionOnRoute(bus.lat, bus.lon);
+    if (position.distFromRouteM > maxDistM) continue;
+
+    const eta = computeETA(position, targetAtco);
+    if (!eta) continue;
+
+    const fromStop = STOP_ORDER[position.segmentIdx];
+    approaching.push({
+      vehicleRef: bus.vehicleRef,
+      etaMins: eta.etaMins,
+      etaSecs: eta.etaSecs,
+      busLat: bus.lat,
+      busLon: bus.lon,
+      busSegmentIdx: position.segmentIdx,
+      busSegmentFromStop: fromStop,
+      busSegmentFromName: STOP_NAMES[fromStop] ?? 'Unknown stop',
+      segmentProgress: Math.round(position.frac * 100),
+      distFromRouteM: position.distFromRouteM,
+      bearing: bus.bearing,
+    });
+  }
+
+  approaching.sort((a, b) => a.etaSecs - b.etaSecs);
+
+  return {
+    targetStop: targetAtco,
+    targetStopName: STOP_NAMES[targetAtco] ?? targetAtco,
+    buses: approaching,
+    nextBus: approaching[0] ?? null,
+    followingBus: approaching[1] ?? null,
+    updatedAt: new Date().toISOString(),
+  };
+}
+
+export function etaLabel(etaMins: number): string {
+  if (etaMins <= 0) return 'Arriving';
+  if (etaMins === 1) return '1 min';
+  return `${etaMins} min`;
+}
+
+export function busLocationLabel(eta: BusETA): string {
+  const name = eta.busSegmentFromName;
+  const pct = eta.segmentProgress;
+  if (pct < 20) return `Bus just left ${name}`;
+  if (pct > 80) return `Bus approaching next stop after ${name}`;
+  return `Bus is near ${name}`;
+}
+
+export type { LiveBus };

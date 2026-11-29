@@ -1,0 +1,92 @@
+
+# ==========================================
+# UniBus - Git Ignore Configuration
+# ==========================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Deployment
+.vercel/
+
+# Environment variables and credentials
+.env*
+!.env.example
+*.pem
+*.key
+
+# Debug logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python dependencies and cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Temporary files and caches
+.cache/
+*.tmp
+*.temp
+
+# Local backups
+backups/
+manual-backup-after-fix/
+*.backup
+*.bak
+
+# Downloaded BODS datasets
+/data/downloads/
+/data/gtfs/
+/data/derived/
+/data/history/
+
+# Previous development snapshots
+/unibus-automatic-nearest-bus/
+/unibus-best-nearby-stop/
+/unibus-fare-follows-eta/
+/unibus-journey-null-fix/
+/unibus-live-eta-all-buses-fix/
+/unibus-selected-bus-timetable-fallback/
+/unibus-surrey-journey-planner/
+/unibus-surrey-stop-picker/
+/unibus-transfer-aware-journey-planner/
+/unibus-universal-surrey-fares/
+
+# Private academic materials
+/reports/dissertation-audit-2026-09-03/
+
+# Generated browser testing artifacts
+/reports/browser/
+/reports/browser-inspection/
+
+# Windows metadata
+desktop.ini

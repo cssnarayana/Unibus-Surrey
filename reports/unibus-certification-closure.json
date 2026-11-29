@@ -1,0 +1,813 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-09-02T23:17:33.702Z",
+  "baselineId": "unibus-web-reference-4-Pv4wrsK2LLwofDvWBGx",
+  "buildId": "4-Pv4wrsK2LLwofDvWBGx",
+  "priorManifest": {
+    "path": "backups/codex-certification-closure-20260902T230622Z/reports/unibus-final-manifest.json",
+    "bytes": 40834,
+    "sha256": "20680129c1c595b9e1e7b31595ebbd262db29d7cafc9fac9bf50f45c5108e92d"
+  },
+  "priorRecordCounts": {
+    "source": 164,
+    "runtime": 9,
+    "evidence": 6
+  },
+  "unchangedPriorRecords": 175,
+  "closureOnlyChangedRecords": [
+    "docs/UNIBUS-HARDENING-CERTIFICATION-2026-09-02.md",
+    "docs/UNIBUS-HARDENING-CHECKPOINT.md",
+    "docs/UNIBUS-ISSUE-REGISTER-2026-09-02.md",
+    "scripts/generate-unibus-final-manifest.mjs"
+  ],
+  "productionAndRuntimeFilesChecked": 172,
+  "productionChangedAfterBuild": [],
+  "buildStartedAt": "2026-09-02T22:44:30.970Z",
+  "buildIdWrittenAt": "2026-09-02T22:44:35.404Z",
+  "productionFileTimes": [
+    {
+      "path": "app/api/buses/route.ts",
+      "modifiedAt": "2026-09-01T00:49:54.904Z"
+    },
+    {
+      "path": "app/api/catchability/route.ts",
+      "modifiedAt": "2026-09-02T21:44:26.383Z"
+    },
+    {
+      "path": "app/api/chat/route.ts",
+      "modifiedAt": "2026-09-02T22:14:23.075Z"
+    },
+    {
+      "path": "app/api/departures/route.ts",
+      "modifiedAt": "2026-09-01T01:47:59.065Z"
+    },
+    {
+      "path": "app/api/dev/live-stagecoach-lines/route.ts",
+      "modifiedAt": "2026-08-31T11:52:30.213Z"
+    },
+    {
+      "path": "app/api/eta/route.ts",
+      "modifiedAt": "2026-09-02T21:54:11.158Z"
+    },
+    {
+      "path": "app/api/fare-stops/route.ts",
+      "modifiedAt": "2026-09-01T01:47:59.094Z"
+    },
+    {
+      "path": "app/api/fares/calculate/route.ts",
+      "modifiedAt": "2026-09-02T21:59:03.609Z"
+    },
+    {
+      "path": "app/api/fares/inspect/route.ts",
+      "modifiedAt": "2026-08-31T11:52:30.214Z"
+    },
+    {
+      "path": "app/api/fares/route1/route.ts",
+      "modifiedAt": "2026-08-31T11:52:30.215Z"
+    },
+    {
+      "path": "app/api/get-off-alert/route.ts",
+      "modifiedAt": "2026-09-02T22:13:09.359Z"
+    },
+    {
+      "path": "app/api/health/route.ts",
+      "modifiedAt": "2026-09-01T00:49:55.011Z"
+    },
+    {
+      "path": "app/api/journey-options/route.ts",
+      "modifiedAt": "2026-09-01T00:49:55.058Z"
+    },
+    {
+      "path": "app/api/journey-planner/route.ts",
+      "modifiedAt": "2026-09-02T21:54:11.159Z"
+    },
+    {
+      "path": "app/api/journey/route.ts",
+      "modifiedAt": "2026-09-01T00:49:54.995Z"
+    },
+    {
+      "path": "app/api/route-geometry/route.ts",
+      "modifiedAt": "2026-09-02T21:59:03.610Z"
+    },
+    {
+      "path": "app/api/route-line/route.ts",
+      "modifiedAt": "2026-09-02T22:13:09.359Z"
+    },
+    {
+      "path": "app/api/route1/timetable-inspect/route.ts",
+      "modifiedAt": "2026-08-31T11:52:30.216Z"
+    },
+    {
+      "path": "app/api/stops/route.ts",
+      "modifiedAt": "2026-09-02T21:59:03.608Z"
+    },
+    {
+      "path": "app/api/timetable/route.ts",
+      "modifiedAt": "2026-09-02T21:59:03.609Z"
+    },
+    {
+      "path": "app/api/vehicles/route.ts",
+      "modifiedAt": "2026-09-02T22:44:08.006Z"
+    },
+    {
+      "path": "app/api/weather/route.ts",
+      "modifiedAt": "2026-09-02T21:59:03.610Z"
+    },
+    {
+      "path": "app/components/DepartureBoard.tsx",
+      "modifiedAt": "2026-08-31T00:23:12.782Z"
+    },
+    {
+      "path": "app/components/JourneyPlanner.tsx",
+      "modifiedAt": "2026-06-26T02:36:15.710Z"
+    },
+    {
+      "path": "app/components/PWARegister.tsx",
+      "modifiedAt": "2026-08-30T23:51:29.393Z"
+    },
+    {
+      "path": "app/components/TimetableView.tsx",
+      "modifiedAt": "2026-08-31T00:23:12.785Z"
+    },
+    {
+      "path": "app/favicon.ico",
+      "modifiedAt": "2026-06-25T02:15:14.435Z"
+    },
+    {
+      "path": "app/globals.css",
+      "modifiedAt": "2026-09-02T22:33:32.776Z"
+    },
+    {
+      "path": "app/layout.tsx",
+      "modifiedAt": "2026-08-31T17:35:25.405Z"
+    },
+    {
+      "path": "app/page.tsx",
+      "modifiedAt": "2026-09-02T22:31:07.316Z"
+    },
+    {
+      "path": "app/routes/[route]/page.tsx",
+      "modifiedAt": "2026-08-30T23:51:29.400Z"
+    },
+    {
+      "path": "app/routes/page.tsx",
+      "modifiedAt": "2026-09-01T00:49:54.814Z"
+    },
+    {
+      "path": "app/surrey-live/page.tsx",
+      "modifiedAt": "2026-09-01T00:49:54.798Z"
+    },
+    {
+      "path": "app/surrey-map/page.tsx",
+      "modifiedAt": "2026-09-01T00:49:54.827Z"
+    },
+    {
+      "path": "components/BusMap.tsx",
+      "modifiedAt": "2026-09-02T22:40:02.825Z"
+    },
+    {
+      "path": "components/CatchabilityCard.tsx",
+      "modifiedAt": "2026-09-02T21:37:15.602Z"
+    },
+    {
+      "path": "components/FareEstimator.tsx",
+      "modifiedAt": "2026-08-31T18:18:21.196Z"
+    },
+    {
+      "path": "components/GetOffAlert.tsx",
+      "modifiedAt": "2026-09-02T22:31:07.318Z"
+    },
+    {
+      "path": "components/JourneyFinder.tsx",
+      "modifiedAt": "2026-08-31T17:45:56.135Z"
+    },
+    {
+      "path": "components/JourneyTicketsPlanner.tsx",
+      "modifiedAt": "2026-09-02T22:31:07.317Z"
+    },
+    {
+      "path": "components/LiveETA.tsx",
+      "modifiedAt": "2026-08-31T18:18:21.201Z"
+    },
+    {
+      "path": "components/RouteSelector.tsx",
+      "modifiedAt": "2026-08-31T17:35:26.049Z"
+    },
+    {
+      "path": "components/SurreyStopPicker.tsx",
+      "modifiedAt": "2026-09-02T22:00:42.617Z"
+    },
+    {
+      "path": "components/TrustedDepartures.tsx",
+      "modifiedAt": "2026-09-02T22:13:09.357Z"
+    },
+    {
+      "path": "components/UniBusLogo.tsx",
+      "modifiedAt": "2026-08-31T20:08:30.798Z"
+    },
+    {
+      "path": "components/WelcomeSplash.tsx",
+      "modifiedAt": "2026-09-02T22:23:33.094Z"
+    },
+    {
+      "path": "components/surrey/SurreyLiveMap.tsx",
+      "modifiedAt": "2026-08-31T17:35:26.066Z"
+    },
+    {
+      "path": "components/surrey/SurreyLivePanel.tsx",
+      "modifiedAt": "2026-08-31T17:35:26.071Z"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "modifiedAt": "2026-08-31T00:23:12.777Z"
+    },
+    {
+      "path": "hooks/useLiveVehicles.ts",
+      "modifiedAt": "2026-08-31T01:07:10.183Z"
+    },
+    {
+      "path": "lib/bods/apiResponse.ts",
+      "modifiedAt": "2026-07-17T22:21:32.338Z"
+    },
+    {
+      "path": "lib/bods/freshness.ts",
+      "modifiedAt": "2026-07-17T19:49:49.036Z"
+    },
+    {
+      "path": "lib/bods/parseSiriVm.ts",
+      "modifiedAt": "2026-09-01T14:37:57.833Z"
+    },
+    {
+      "path": "lib/bods/types.ts",
+      "modifiedAt": "2026-09-01T14:37:57.840Z"
+    },
+    {
+      "path": "lib/clientFetch.ts",
+      "modifiedAt": "2026-09-02T22:02:38.991Z"
+    },
+    {
+      "path": "lib/geo/geometry.ts",
+      "modifiedAt": "2026-09-02T21:26:55.442Z"
+    },
+    {
+      "path": "lib/geo/passengerLocation.ts",
+      "modifiedAt": "2026-09-02T21:37:15.600Z"
+    },
+    {
+      "path": "lib/route1/config.ts",
+      "modifiedAt": "2026-06-26T04:21:11.035Z"
+    },
+    {
+      "path": "lib/route1/routePath.ts",
+      "modifiedAt": "2026-06-26T23:11:17.375Z"
+    },
+    {
+      "path": "lib/route1/stops.ts",
+      "modifiedAt": "2026-06-26T04:21:11.039Z"
+    },
+    {
+      "path": "lib/route1/timetable.ts",
+      "modifiedAt": "2026-08-31T13:50:37.242Z"
+    },
+    {
+      "path": "lib/route1/types.ts",
+      "modifiedAt": "2026-06-26T04:21:11.030Z"
+    },
+    {
+      "path": "lib/server/bodsLiveCache.ts",
+      "modifiedAt": "2026-09-02T22:44:08.004Z"
+    },
+    {
+      "path": "lib/server/developmentOnlyRoute.ts",
+      "modifiedAt": "2026-08-31T11:52:30.210Z"
+    },
+    {
+      "path": "lib/server/env.ts",
+      "modifiedAt": "2026-08-31T11:26:08.517Z"
+    },
+    {
+      "path": "lib/server/fetchWithTimeout.ts",
+      "modifiedAt": "2026-08-31T12:20:57.332Z"
+    },
+    {
+      "path": "lib/server/fetchWithTtlCache.ts",
+      "modifiedAt": "2026-09-02T22:44:08.006Z"
+    },
+    {
+      "path": "lib/server/publicRateLimit.ts",
+      "modifiedAt": "2026-09-02T21:58:29.885Z"
+    },
+    {
+      "path": "lib/server/rateLimit.ts",
+      "modifiedAt": "2026-09-02T21:25:03.332Z"
+    },
+    {
+      "path": "lib/server/readBoundedText.ts",
+      "modifiedAt": "2026-09-02T22:44:08.004Z"
+    },
+    {
+      "path": "lib/server/requestValidation.ts",
+      "modifiedAt": "2026-09-02T22:23:33.093Z"
+    },
+    {
+      "path": "lib/server/runtimeData.ts",
+      "modifiedAt": "2026-09-01T00:49:54.695Z"
+    },
+    {
+      "path": "lib/siri.ts",
+      "modifiedAt": "2026-06-26T04:21:25.057Z"
+    },
+    {
+      "path": "lib/surrey/boundary.ts",
+      "modifiedAt": "2026-07-17T20:25:11.221Z"
+    },
+    {
+      "path": "lib/time/london.ts",
+      "modifiedAt": "2026-09-02T21:31:47.867Z"
+    },
+    {
+      "path": "lib/timetable.ts",
+      "modifiedAt": "2026-06-26T04:21:25.987Z"
+    },
+    {
+      "path": "lib/transit/gtfsDestinationMatcher.ts",
+      "modifiedAt": "2026-08-31T13:18:02.001Z"
+    },
+    {
+      "path": "lib/transit/gtfsShapeGeometry.ts",
+      "modifiedAt": "2026-08-31T13:18:02.002Z"
+    },
+    {
+      "path": "lib/transit/operatorNames.ts",
+      "modifiedAt": "2026-07-17T21:49:05.993Z"
+    },
+    {
+      "path": "lib/transit/operatorRegistry.ts",
+      "modifiedAt": "2026-07-17T21:52:37.342Z"
+    },
+    {
+      "path": "lib/transit/servicePattern.ts",
+      "modifiedAt": "2026-07-17T21:45:56.148Z"
+    },
+    {
+      "path": "lib/unibus/catchability.ts",
+      "modifiedAt": "2026-09-02T22:40:02.824Z"
+    },
+    {
+      "path": "lib/unibus/deployment.ts",
+      "modifiedAt": "2026-09-02T21:26:55.444Z"
+    },
+    {
+      "path": "lib/unibus/exactTripLeg.ts",
+      "modifiedAt": "2026-09-02T21:50:25.288Z"
+    },
+    {
+      "path": "lib/unibus/fareEngine.ts",
+      "modifiedAt": "2026-09-01T00:49:54.735Z"
+    },
+    {
+      "path": "lib/unibus/journeyEngine.ts",
+      "modifiedAt": "2026-09-02T22:40:02.823Z"
+    },
+    {
+      "path": "lib/unibus/liveEta.ts",
+      "modifiedAt": "2026-09-02T22:40:02.824Z"
+    },
+    {
+      "path": "lib/unibus/mobilityPolicy.ts",
+      "modifiedAt": "2026-09-02T15:37:50.111Z"
+    },
+    {
+      "path": "lib/unibus/modelC.ts",
+      "modifiedAt": "2026-09-01T18:16:10.697Z"
+    },
+    {
+      "path": "lib/unibus/rideReminder.ts",
+      "modifiedAt": "2026-09-02T21:58:29.885Z"
+    },
+    {
+      "path": "lib/unibus/runtime.ts",
+      "modifiedAt": "2026-09-01T00:49:54.741Z"
+    },
+    {
+      "path": "lib/unibus/serviceCalendar.ts",
+      "modifiedAt": "2026-09-02T21:26:55.450Z"
+    },
+    {
+      "path": "lib/unibus/stopPlaceLabels.ts",
+      "modifiedAt": "2026-09-02T21:46:43.227Z"
+    },
+    {
+      "path": "lib/unibus/stopPlaces.ts",
+      "modifiedAt": "2026-09-02T21:46:43.227Z"
+    },
+    {
+      "path": "lib/unibus/types.ts",
+      "modifiedAt": "2026-09-01T00:49:54.728Z"
+    },
+    {
+      "path": "next-env.d.ts",
+      "modifiedAt": "2026-09-02T15:49:43.280Z"
+    },
+    {
+      "path": "next.config.ts",
+      "modifiedAt": "2026-08-31T16:02:54.260Z"
+    },
+    {
+      "path": "package-lock.json",
+      "modifiedAt": "2026-09-01T18:19:41.703Z"
+    },
+    {
+      "path": "package.json",
+      "modifiedAt": "2026-09-01T18:19:39.720Z"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "modifiedAt": "2026-06-25T02:15:14.580Z"
+    },
+    {
+      "path": "public/data/route1.geojson",
+      "modifiedAt": "2026-06-27T23:43:47.115Z"
+    },
+    {
+      "path": "public/data/routes/generated/README.md",
+      "modifiedAt": "2026-06-30T22:34:47.758Z"
+    },
+    {
+      "path": "public/data/routes/generated/extracted-routes.json",
+      "modifiedAt": "2026-07-01T19:30:45.595Z"
+    },
+    {
+      "path": "public/data/routes/generated/live-stagecoach-lines.json",
+      "modifiedAt": "2026-07-01T02:01:13.834Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-1.json",
+      "modifiedAt": "2026-07-01T12:17:15.145Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-2-stop-summary.json",
+      "modifiedAt": "2026-07-01T13:42:39.388Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-2.geojson",
+      "modifiedAt": "2026-07-01T13:40:51.495Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-2.json",
+      "modifiedAt": "2026-07-01T13:40:51.494Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-20-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:22:09.242Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-20.geojson",
+      "modifiedAt": "2026-07-01T19:22:09.242Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-20.json",
+      "modifiedAt": "2026-07-01T19:22:09.241Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-300-stop-summary.json",
+      "modifiedAt": "2026-07-01T13:28:26.537Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-300.geojson",
+      "modifiedAt": "2026-07-01T13:28:26.537Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-300.json",
+      "modifiedAt": "2026-07-01T13:28:26.536Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-34-stop-summary.json",
+      "modifiedAt": "2026-07-01T12:33:11.700Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-34.geojson",
+      "modifiedAt": "2026-07-01T12:33:11.700Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-34.json",
+      "modifiedAt": "2026-07-01T12:33:11.699Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-35-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:22:20.576Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-35.geojson",
+      "modifiedAt": "2026-07-01T19:22:20.576Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-35.json",
+      "modifiedAt": "2026-07-01T19:22:20.576Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-46-stop-summary.json",
+      "modifiedAt": "2026-07-01T14:31:29.083Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-46.geojson",
+      "modifiedAt": "2026-07-01T14:31:29.083Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-46.json",
+      "modifiedAt": "2026-07-01T14:31:29.083Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-5-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:21:33.167Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-5.geojson",
+      "modifiedAt": "2026-07-01T19:21:33.167Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-5.json",
+      "modifiedAt": "2026-07-01T19:21:33.166Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-53-stop-summary.json",
+      "modifiedAt": "2026-07-01T14:42:41.798Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-53.geojson",
+      "modifiedAt": "2026-07-01T14:42:41.798Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-53.json",
+      "modifiedAt": "2026-07-01T14:42:41.797Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-6-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:21:45.142Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-6.geojson",
+      "modifiedAt": "2026-07-01T19:21:45.141Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-6.json",
+      "modifiedAt": "2026-07-01T19:21:45.141Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-63-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:22:31.923Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-63.geojson",
+      "modifiedAt": "2026-07-01T19:22:31.922Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-63.json",
+      "modifiedAt": "2026-07-01T19:22:31.922Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-7-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:21:57.007Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-7.geojson",
+      "modifiedAt": "2026-07-01T19:21:57.007Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-7.json",
+      "modifiedAt": "2026-07-01T19:21:57.006Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-70-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:22:43.511Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-70.geojson",
+      "modifiedAt": "2026-07-01T19:22:43.511Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-70.json",
+      "modifiedAt": "2026-07-01T19:22:43.510Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-71-stop-summary.json",
+      "modifiedAt": "2026-07-01T14:51:16.919Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-71.geojson",
+      "modifiedAt": "2026-07-01T14:51:16.918Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-71.json",
+      "modifiedAt": "2026-07-01T14:51:16.918Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-72-stop-summary.json",
+      "modifiedAt": "2026-07-01T19:22:54.812Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-72.geojson",
+      "modifiedAt": "2026-07-01T19:22:54.812Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-72.json",
+      "modifiedAt": "2026-07-01T19:22:54.811Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-91-stop-summary.json",
+      "modifiedAt": "2026-07-01T14:55:29.143Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-91.geojson",
+      "modifiedAt": "2026-07-01T14:55:29.140Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-91.json",
+      "modifiedAt": "2026-07-01T14:55:29.139Z"
+    },
+    {
+      "path": "public/data/routes/generated/route-data-manifest.json",
+      "modifiedAt": "2026-06-30T22:38:12.442Z"
+    },
+    {
+      "path": "public/data/routes/surrey-routes-index.json",
+      "modifiedAt": "2026-07-01T19:27:00.457Z"
+    },
+    {
+      "path": "public/data/surrey-route-index.json",
+      "modifiedAt": "2026-08-05T17:14:54.826Z"
+    },
+    {
+      "path": "public/data/surrey-stops.json",
+      "modifiedAt": "2026-08-05T16:26:13.431Z"
+    },
+    {
+      "path": "public/file.svg",
+      "modifiedAt": "2026-06-25T02:15:14.588Z"
+    },
+    {
+      "path": "public/globe.svg",
+      "modifiedAt": "2026-06-25T02:15:14.595Z"
+    },
+    {
+      "path": "public/next.svg",
+      "modifiedAt": "2026-06-25T02:15:14.603Z"
+    },
+    {
+      "path": "public/timetable_compact.json",
+      "modifiedAt": "2026-06-26T04:21:27.827Z"
+    },
+    {
+      "path": "public/vercel.svg",
+      "modifiedAt": "2026-06-25T02:15:14.610Z"
+    },
+    {
+      "path": "public/window.svg",
+      "modifiedAt": "2026-06-25T02:15:14.616Z"
+    },
+    {
+      "path": "tsconfig.json",
+      "modifiedAt": "2026-08-30T23:46:05.538Z"
+    },
+    {
+      "path": "types/unibusRoutes.ts",
+      "modifiedAt": "2026-06-30T22:27:24.814Z"
+    },
+    {
+      "path": "data/runtime/destination-route-index.json",
+      "modifiedAt": "2026-07-17T22:13:22.608Z"
+    },
+    {
+      "path": "data/runtime/surrey-fare-catalog.json",
+      "modifiedAt": "2026-08-05T18:39:31.394Z"
+    },
+    {
+      "path": "data/runtime/surrey-route-geometry.json",
+      "modifiedAt": "2026-07-17T23:05:02.981Z"
+    },
+    {
+      "path": "data/runtime/surrey-route-index.json",
+      "modifiedAt": "2026-08-05T17:14:54.826Z"
+    },
+    {
+      "path": "data/runtime/surrey-route-patterns.json",
+      "modifiedAt": "2026-08-05T18:34:41.294Z"
+    },
+    {
+      "path": "data/runtime/surrey-transfer-links.json",
+      "modifiedAt": "2026-08-05T23:27:26.363Z"
+    },
+    {
+      "path": "data/runtime/unibus-fare-catalog-v3.json",
+      "modifiedAt": "2026-09-01T01:13:57.063Z"
+    },
+    {
+      "path": "data/runtime/unibus-model-c-v1.json.gz",
+      "modifiedAt": "2026-09-01T18:16:10.607Z"
+    },
+    {
+      "path": "data/runtime/unibus-stop-places-v1.json",
+      "modifiedAt": "2026-09-01T00:50:09.594Z"
+    },
+    {
+      "path": "data/runtime/unibus-timetable-v1.json.gz",
+      "modifiedAt": "2026-09-01T01:07:41.208Z"
+    }
+  ],
+  "productionBaselineSha256": "b2a904489f9daaaee0ecce8b01cabee096e3c3d51aeff742629f3ccab432fcc2",
+  "expensiveGatesRerun": false,
+  "rerunDecision": "No production, tested contract script or saved evidence changed. Only documents and manifest inventory tooling changed; saved PASS suites remain applicable.",
+  "evidenceLinkageLimit": "The original gates did not atomically record source digests. Linkage uses the unchanged post-gate manifest, production timestamps predating the retained build, compiled build identity and passing downstream tests; this is not a signed release attestation.",
+  "metrics": {
+    "network": {
+      "status": "PASS",
+      "seed": 20260902,
+      "pairs": 192,
+      "options": 870,
+      "scheduled": 536,
+      "legs": 1283,
+      "walks": 611,
+      "operators": [
+        "CARD",
+        "CLNB",
+        "COMT",
+        "CSLB",
+        "FALC",
+        "FTVA",
+        "METR",
+        "OP14145",
+        "OP14712",
+        "OP364",
+        "OP383",
+        "OP401",
+        "OP406",
+        "OP418",
+        "OP42",
+        "OP426",
+        "OP443",
+        "OP448",
+        "REPT",
+        "SCSO",
+        "SFGC",
+        "WBSV"
+      ],
+      "patterns": 355,
+      "limited": 18,
+      "empty": 18,
+      "p95Ms": 394,
+      "maxMs": 565
+    },
+    "passenger": {
+      "status": "PASS",
+      "places": 2729,
+      "members": 4923,
+      "ambiguousNamesHandled": 589,
+      "checks": "canonical membership, unique labels, text/identifier resolution, repeated exact legs, boarding, reminder GPS/progress fail-closed, bounded malformed JSON"
+    },
+    "parity": {
+      "status": "PASS",
+      "modelId": "C",
+      "modelArtifactSha256": "41c2348858b01c0fc09dc746fe02082211a2350daba262ff7bb0dbbde3c15f44",
+      "featureCount": 34,
+      "oracleCases": 1024,
+      "oracleSeed": 120612,
+      "matrixInputDtype": "float32",
+      "tolerance": 1e-10,
+      "maxAbsolutePredictionDifference": 0
+    },
+    "live": {
+      "journeyId": "FTVA::FTVA-23604|P293|VJ900e20378ed0011c6b17f112617aae7b7af1da7d|20260902",
+      "tripId": "VJ900e20378ed0011c6b17f112617aae7b7af1da7d",
+      "serviceDate": "20260902",
+      "method": "Model C",
+      "operator": "FTVA",
+      "atco": "40004407119B",
+      "confidence": "high",
+      "ageSeconds": 17,
+      "estimatedAt": "2026-09-02T22:55:15.500Z",
+      "catchCandidateCount": 4,
+      "reminderStatus": "Device location reminder"
+    },
+    "dependencyAudit": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 42,
+        "dev": 384,
+        "optional": 88,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 463
+      }
+    }
+  },
+  "frozenOriginalSha256": "41c2348858b01c0fc09dc746fe02082211a2350daba262ff7bb0dbbde3c15f44",
+  "frozenRuntimeSha256": "7a319374d786ca073d0f817a05272bdad1d3af9cc33376cdfeed62ca9e32b1f7",
+  "scope": "Local Surrey reference-app certification; open release/field/device/generalisation conditions remain in the issue register."
+}

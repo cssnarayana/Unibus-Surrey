@@ -1,0 +1,4238 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 46 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.7968414,
+            51.2133709
+          ],
+          [
+            -0.7957878,
+            51.208756
+          ],
+          [
+            -0.793978,
+            51.206229
+          ],
+          [
+            -0.789065,
+            51.2058091
+          ],
+          [
+            -0.7844527,
+            51.210815
+          ],
+          [
+            -0.7772613,
+            51.2093642
+          ],
+          [
+            -0.7548924,
+            51.2027348
+          ],
+          [
+            -0.7376661,
+            51.1940704
+          ],
+          [
+            -0.7038505,
+            51.1848162
+          ],
+          [
+            -0.7081978,
+            51.1823464
+          ],
+          [
+            -0.709398,
+            51.1793292
+          ],
+          [
+            -0.7107166,
+            51.1777071
+          ],
+          [
+            -0.7140072,
+            51.1715296
+          ],
+          [
+            -0.7111657,
+            51.1775052
+          ],
+          [
+            -0.7096269,
+            51.1793317
+          ],
+          [
+            -0.708056,
+            51.182822
+          ],
+          [
+            -0.7025124,
+            51.1850802
+          ],
+          [
+            -0.6968332,
+            51.1840189
+          ],
+          [
+            -0.6633666,
+            51.1998368
+          ],
+          [
+            -0.6416889,
+            51.1991196
+          ],
+          [
+            -0.6308619,
+            51.2007829
+          ],
+          [
+            -0.621958,
+            51.198877
+          ],
+          [
+            -0.61948,
+            51.197599
+          ],
+          [
+            -0.6162739,
+            51.1922663
+          ],
+          [
+            -0.6163613,
+            51.1874383
+          ],
+          [
+            -0.6170024,
+            51.186097
+          ],
+          [
+            -0.6162196,
+            51.1845231
+          ],
+          [
+            -0.610403,
+            51.185963
+          ],
+          [
+            -0.6091066,
+            51.1869567
+          ],
+          [
+            -0.6078,
+            51.190017
+          ],
+          [
+            -0.609486,
+            51.191123
+          ],
+          [
+            -0.608036,
+            51.195892
+          ],
+          [
+            -0.61012,
+            51.1975079
+          ],
+          [
+            -0.6128759,
+            51.2001035
+          ],
+          [
+            -0.6138368,
+            51.2014727
+          ],
+          [
+            -0.6108141,
+            51.2020304
+          ],
+          [
+            -0.608057,
+            51.202816
+          ],
+          [
+            -0.6120038,
+            51.206262
+          ],
+          [
+            -0.6217992,
+            51.2104513
+          ],
+          [
+            -0.6260729,
+            51.2121292
+          ],
+          [
+            -0.6304443,
+            51.2129358
+          ],
+          [
+            -0.6340323,
+            51.2145784
+          ],
+          [
+            -0.635123,
+            51.2178824
+          ],
+          [
+            -0.6302032,
+            51.2210622
+          ],
+          [
+            -0.616834,
+            51.228539
+          ],
+          [
+            -0.6056859,
+            51.2301248
+          ],
+          [
+            -0.5953624,
+            51.2323754
+          ],
+          [
+            -0.592403,
+            51.233149
+          ],
+          [
+            -0.5892709,
+            51.2339118
+          ],
+          [
+            -0.5860831,
+            51.2346377
+          ],
+          [
+            -0.5804419,
+            51.2359542
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Union Road",
+        "atcoCode": "40004411356A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7968414,
+          51.2133709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Alfred Road",
+        "atcoCode": "40004411337B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7957878,
+          51.208756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sheephouse",
+        "atcoCode": "40004411336B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.793978,
+          51.206229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Great Austins",
+        "atcoCode": "40004411804I",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.789065,
+          51.2058091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Waverley Lane",
+        "atcoCode": "40004411924A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7844527,
+          51.210815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Abbot's Ride Turn",
+        "atcoCode": "40004411499B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7772613,
+          51.2093642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Waverley Abbey",
+        "atcoCode": "40004411278A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7548924,
+          51.2027348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Charles Hill",
+        "atcoCode": "40004411811B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7376661,
+          51.1940704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7038505,
+          51.1848162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7081978,
+          51.1823464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.709398,
+          51.1793292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7107166,
+          51.1777071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cockhill",
+        "atcoCode": "40004411086A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7140072,
+          51.1715296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7111657,
+          51.1775052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7096269,
+          51.1793317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.708056,
+          51.182822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411203B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7025124,
+          51.1850802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hookley Lane",
+        "atcoCode": "40004411204B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6968332,
+          51.1840189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004407001A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6633666,
+          51.1998368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Quarry Road",
+        "atcoCode": "40004407004B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6416889,
+          51.1991196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stag Hill Motors",
+        "atcoCode": "40004411264B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6308619,
+          51.2007829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Charterhouse School",
+        "atcoCode": "40004411521A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621958,
+          51.198877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chapel Fields",
+        "atcoCode": "40004411261B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.61948,
+          51.197599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Peperharow Road",
+        "atcoCode": "40004411260A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6162739,
+          51.1922663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Borough Road",
+        "atcoCode": "40004411557B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6163613,
+          51.1874383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Godalming Railway Station",
+        "atcoCode": "40004411472B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6170024,
+          51.186097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Flambard Way",
+        "atcoCode": "40004411414A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6162196,
+          51.1845231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bridge Street",
+        "atcoCode": "40004411009A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.610403,
+          51.185963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Borough Hall",
+        "atcoCode": "40004411246A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6091066,
+          51.1869567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Old Station Way",
+        "atcoCode": "40004411010B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078,
+          51.190017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Filmer Grove",
+        "atcoCode": "40004411252A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.609486,
+          51.191123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004411253A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.608036,
+          51.195892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Farncombe Hill",
+        "atcoCode": "40004411254B",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.61012,
+          51.1975079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004411255B",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6128759,
+          51.2001035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Oak Mead",
+        "atcoCode": "40004411256B",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6138368,
+          51.2014727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Loseley Road",
+        "atcoCode": "40004411257A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6108141,
+          51.2020304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Spring Grove",
+        "atcoCode": "40004411546A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.608057,
+          51.202816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Loseley Fields School",
+        "atcoCode": "40004411259B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6120038,
+          51.206262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Withies Lane",
+        "atcoCode": "40004407029B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6217992,
+          51.2104513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Polsted Lane",
+        "atcoCode": "40004407030B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6260729,
+          51.2121292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407031B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6304443,
+          51.2129358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407032B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6340323,
+          51.2145784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Down Lane",
+        "atcoCode": "40004407033B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.635123,
+          51.2178824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Watts Gallery",
+        "atcoCode": "40004406953A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6302032,
+          51.2210622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Down Lane",
+        "atcoCode": "40004407344A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.616834,
+          51.228539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "High View Road",
+        "atcoCode": "40004407047A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6056859,
+          51.2301248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Drive",
+        "atcoCode": "40004407048A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5953624,
+          51.2323754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friar's Gate",
+        "atcoCode": "40004407049A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592403,
+          51.233149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wodeland Avenue top",
+        "atcoCode": "40004407050A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5892709,
+          51.2339118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Farnham Road Hospital",
+        "atcoCode": "40004407051A",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5860831,
+          51.2346377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Guildford Railway Station",
+        "atcoCode": "40004407139A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5804419,
+          51.2359542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760257,
+            51.2374833
+          ],
+          [
+            -0.5808812,
+            51.2356448
+          ],
+          [
+            -0.5850502,
+            51.2346882
+          ],
+          [
+            -0.5895642,
+            51.2336905
+          ],
+          [
+            -0.5935773,
+            51.2326687
+          ],
+          [
+            -0.596538,
+            51.231886
+          ],
+          [
+            -0.6070088,
+            51.2299517
+          ],
+          [
+            -0.6167657,
+            51.2284128
+          ],
+          [
+            -0.6299906,
+            51.2209878
+          ],
+          [
+            -0.6340638,
+            51.2149655
+          ],
+          [
+            -0.6304543,
+            51.2130798
+          ],
+          [
+            -0.6256719,
+            51.2121335
+          ],
+          [
+            -0.6217809,
+            51.210586
+          ],
+          [
+            -0.6114228,
+            51.2060662
+          ],
+          [
+            -0.6088941,
+            51.2039949
+          ],
+          [
+            -0.6104166,
+            51.202871
+          ],
+          [
+            -0.6119899,
+            51.2019634
+          ],
+          [
+            -0.6135951,
+            51.2014159
+          ],
+          [
+            -0.6125908,
+            51.2000641
+          ],
+          [
+            -0.6097537,
+            51.1973147
+          ],
+          [
+            -0.6078164,
+            51.1960597
+          ],
+          [
+            -0.609352,
+            51.191052
+          ],
+          [
+            -0.6074683,
+            51.1900396
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6172313,
+            51.1860997
+          ],
+          [
+            -0.6165874,
+            51.1875309
+          ],
+          [
+            -0.6164569,
+            51.1923674
+          ],
+          [
+            -0.618488,
+            51.1962312
+          ],
+          [
+            -0.621955,
+            51.198769
+          ],
+          [
+            -0.63108,
+            51.200677
+          ],
+          [
+            -0.641491,
+            51.1990363
+          ],
+          [
+            -0.6633666,
+            51.1998368
+          ],
+          [
+            -0.6966232,
+            51.1838547
+          ],
+          [
+            -0.7038505,
+            51.1848162
+          ],
+          [
+            -0.7081978,
+            51.1823464
+          ],
+          [
+            -0.709398,
+            51.1793292
+          ],
+          [
+            -0.7107166,
+            51.1777071
+          ],
+          [
+            -0.7140072,
+            51.1715296
+          ],
+          [
+            -0.7111657,
+            51.1775052
+          ],
+          [
+            -0.7096269,
+            51.1793317
+          ],
+          [
+            -0.708056,
+            51.182822
+          ],
+          [
+            -0.7039659,
+            51.1852941
+          ],
+          [
+            -0.7377414,
+            51.1939363
+          ],
+          [
+            -0.7556717,
+            51.2025003
+          ],
+          [
+            -0.7775488,
+            51.2093223
+          ],
+          [
+            -0.7852598,
+            51.210068
+          ],
+          [
+            -0.7893701,
+            51.2094631
+          ],
+          [
+            -0.7918013,
+            51.2117453
+          ],
+          [
+            -0.7968414,
+            51.2133709
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985F",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760257,
+          51.2374833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Guildford Railway Station",
+        "atcoCode": "40004407139B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5808812,
+          51.2356448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Farnham Road Hospital",
+        "atcoCode": "40004407051B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5850502,
+          51.2346882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Wodeland Avenue top",
+        "atcoCode": "40004407050B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5895642,
+          51.2336905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Friar's Gate",
+        "atcoCode": "40004407049B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5935773,
+          51.2326687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "The Drive",
+        "atcoCode": "40004407048B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.596538,
+          51.231886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "High View Road",
+        "atcoCode": "40004407047B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6070088,
+          51.2299517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Down Lane",
+        "atcoCode": "40004407542A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6167657,
+          51.2284128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Watts Gallery",
+        "atcoCode": "40004406953B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6299906,
+          51.2209878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407032A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6340638,
+          51.2149655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407031A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6304543,
+          51.2130798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Polsted Lane",
+        "atcoCode": "40004407030A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6256719,
+          51.2121335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Withies Lane",
+        "atcoCode": "40004407029A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6217809,
+          51.210586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Loseley Fields School",
+        "atcoCode": "40004411259A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6114228,
+          51.2060662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Broad Acres",
+        "atcoCode": "40004411258A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088941,
+          51.2039949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Barnes Road",
+        "atcoCode": "40004411007A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6104166,
+          51.202871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Loseley Road",
+        "atcoCode": "40004411257B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6119899,
+          51.2019634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Oak Mead",
+        "atcoCode": "40004411256A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135951,
+          51.2014159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004411255A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6125908,
+          51.2000641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Farncombe Hill",
+        "atcoCode": "40004411254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6097537,
+          51.1973147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004411253B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078164,
+          51.1960597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Filmer Grove",
+        "atcoCode": "40004411252B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.609352,
+          51.191052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Old Station Way",
+        "atcoCode": "40004411010A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6074683,
+          51.1900396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Godalming Railway Station",
+        "atcoCode": "40004411472C",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6172313,
+          51.1860997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Borough Road",
+        "atcoCode": "40004411557A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6165874,
+          51.1875309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Peperharow Road",
+        "atcoCode": "40004411260B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6164569,
+          51.1923674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Chapel Fields",
+        "atcoCode": "40004411261A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.618488,
+          51.1962312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Charterhouse School",
+        "atcoCode": "40004411263A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621955,
+          51.198769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Stag Hill Motors",
+        "atcoCode": "40004411264A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.63108,
+          51.200677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Quarry Road",
+        "atcoCode": "40004407004A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641491,
+          51.1990363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004407001A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6633666,
+          51.1998368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Hookley Lane",
+        "atcoCode": "40004411204A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6966232,
+          51.1838547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7038505,
+          51.1848162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7081978,
+          51.1823464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.709398,
+          51.1793292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7107166,
+          51.1777071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Cockhill",
+        "atcoCode": "40004411086A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7140072,
+          51.1715296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7111657,
+          51.1775052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7096269,
+          51.1793317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.708056,
+          51.182822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202B",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7039659,
+          51.1852941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Charles Hill",
+        "atcoCode": "40004411811M",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7377414,
+          51.1939363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Waverley Abbey",
+        "atcoCode": "40004411279A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7556717,
+          51.2025003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Abbot's Ride Turn",
+        "atcoCode": "40004411499A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7775488,
+          51.2093223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Waverley Lane",
+        "atcoCode": "40004411344A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7852598,
+          51.210068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Morley Road",
+        "atcoCode": "40004411299B",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7893701,
+          51.2094631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Farnham Railway Station",
+        "atcoCode": "40004411419A",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7918013,
+          51.2117453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Union Road",
+        "kind": "stop",
+        "name": "Union Road",
+        "atcoCode": "40004411356A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7968414,
+          51.2133709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760257,
+            51.2374833
+          ],
+          [
+            -0.5808812,
+            51.2356448
+          ],
+          [
+            -0.5850502,
+            51.2346882
+          ],
+          [
+            -0.5895642,
+            51.2336905
+          ],
+          [
+            -0.5935773,
+            51.2326687
+          ],
+          [
+            -0.596538,
+            51.231886
+          ],
+          [
+            -0.6070088,
+            51.2299517
+          ],
+          [
+            -0.6167657,
+            51.2284128
+          ],
+          [
+            -0.6299906,
+            51.2209878
+          ],
+          [
+            -0.6340638,
+            51.2149655
+          ],
+          [
+            -0.6304543,
+            51.2130798
+          ],
+          [
+            -0.6256719,
+            51.2121335
+          ],
+          [
+            -0.6217809,
+            51.210586
+          ],
+          [
+            -0.6114228,
+            51.2060662
+          ],
+          [
+            -0.6088941,
+            51.2039949
+          ],
+          [
+            -0.6104166,
+            51.202871
+          ],
+          [
+            -0.6119899,
+            51.2019634
+          ],
+          [
+            -0.6135951,
+            51.2014159
+          ],
+          [
+            -0.6125908,
+            51.2000641
+          ],
+          [
+            -0.6097537,
+            51.1973147
+          ],
+          [
+            -0.6078164,
+            51.1960597
+          ],
+          [
+            -0.609352,
+            51.191052
+          ],
+          [
+            -0.6074683,
+            51.1900396
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6172313,
+            51.1860997
+          ],
+          [
+            -0.6165874,
+            51.1875309
+          ],
+          [
+            -0.6164569,
+            51.1923674
+          ],
+          [
+            -0.618488,
+            51.1962312
+          ],
+          [
+            -0.621955,
+            51.198769
+          ],
+          [
+            -0.63108,
+            51.200677
+          ],
+          [
+            -0.641491,
+            51.1990363
+          ],
+          [
+            -0.6966232,
+            51.1838547
+          ],
+          [
+            -0.7038505,
+            51.1848162
+          ],
+          [
+            -0.7081978,
+            51.1823464
+          ],
+          [
+            -0.709398,
+            51.1793292
+          ],
+          [
+            -0.7107166,
+            51.1777071
+          ],
+          [
+            -0.7140072,
+            51.1715296
+          ],
+          [
+            -0.7111657,
+            51.1775052
+          ],
+          [
+            -0.7096269,
+            51.1793317
+          ],
+          [
+            -0.708056,
+            51.182822
+          ],
+          [
+            -0.7039659,
+            51.1852941
+          ],
+          [
+            -0.7377414,
+            51.1939363
+          ],
+          [
+            -0.7556717,
+            51.2025003
+          ],
+          [
+            -0.7775488,
+            51.2093223
+          ],
+          [
+            -0.7852598,
+            51.210068
+          ],
+          [
+            -0.809724,
+            51.204061
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985F",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760257,
+          51.2374833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Guildford Railway Station",
+        "atcoCode": "40004407139B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5808812,
+          51.2356448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Farnham Road Hospital",
+        "atcoCode": "40004407051B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5850502,
+          51.2346882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Wodeland Avenue top",
+        "atcoCode": "40004407050B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5895642,
+          51.2336905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Friar's Gate",
+        "atcoCode": "40004407049B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5935773,
+          51.2326687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "The Drive",
+        "atcoCode": "40004407048B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.596538,
+          51.231886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "High View Road",
+        "atcoCode": "40004407047B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6070088,
+          51.2299517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Down Lane",
+        "atcoCode": "40004407542A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6167657,
+          51.2284128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Watts Gallery",
+        "atcoCode": "40004406953B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6299906,
+          51.2209878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407032A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6340638,
+          51.2149655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407031A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6304543,
+          51.2130798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Polsted Lane",
+        "atcoCode": "40004407030A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6256719,
+          51.2121335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Withies Lane",
+        "atcoCode": "40004407029A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6217809,
+          51.210586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Loseley Fields School",
+        "atcoCode": "40004411259A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6114228,
+          51.2060662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Broad Acres",
+        "atcoCode": "40004411258A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088941,
+          51.2039949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Barnes Road",
+        "atcoCode": "40004411007A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6104166,
+          51.202871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Loseley Road",
+        "atcoCode": "40004411257B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6119899,
+          51.2019634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Oak Mead",
+        "atcoCode": "40004411256A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135951,
+          51.2014159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004411255A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6125908,
+          51.2000641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Farncombe Hill",
+        "atcoCode": "40004411254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6097537,
+          51.1973147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004411253B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078164,
+          51.1960597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Filmer Grove",
+        "atcoCode": "40004411252B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.609352,
+          51.191052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Old Station Way",
+        "atcoCode": "40004411010A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6074683,
+          51.1900396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Godalming Railway Station",
+        "atcoCode": "40004411472C",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6172313,
+          51.1860997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Borough Road",
+        "atcoCode": "40004411557A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6165874,
+          51.1875309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Peperharow Road",
+        "atcoCode": "40004411260B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6164569,
+          51.1923674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Chapel Fields",
+        "atcoCode": "40004411261A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.618488,
+          51.1962312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Charterhouse School",
+        "atcoCode": "40004411263A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621955,
+          51.198769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Stag Hill Motors",
+        "atcoCode": "40004411264A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.63108,
+          51.200677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Quarry Road",
+        "atcoCode": "40004407004A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641491,
+          51.1990363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Hookley Lane",
+        "atcoCode": "40004411204A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6966232,
+          51.1838547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7038505,
+          51.1848162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7081978,
+          51.1823464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.709398,
+          51.1793292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7107166,
+          51.1777071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Cockhill",
+        "atcoCode": "40004411086A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7140072,
+          51.1715296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7111657,
+          51.1775052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7096269,
+          51.1793317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.708056,
+          51.182822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7039659,
+          51.1852941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Charles Hill",
+        "atcoCode": "40004411811M",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7377414,
+          51.1939363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Waverley Abbey",
+        "atcoCode": "40004411279A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7556717,
+          51.2025003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Abbot's Ride Turn",
+        "atcoCode": "40004411499A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7775488,
+          51.2093223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Waverley Lane",
+        "atcoCode": "40004411344A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7852598,
+          51.210068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Farnham Weydon Lane",
+        "kind": "stop",
+        "name": "Weydon Lane",
+        "atcoCode": "40004411408A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.809724,
+          51.204061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760257,
+            51.2374833
+          ],
+          [
+            -0.5808812,
+            51.2356448
+          ],
+          [
+            -0.5850502,
+            51.2346882
+          ],
+          [
+            -0.5895642,
+            51.2336905
+          ],
+          [
+            -0.5935773,
+            51.2326687
+          ],
+          [
+            -0.596538,
+            51.231886
+          ],
+          [
+            -0.6070088,
+            51.2299517
+          ],
+          [
+            -0.6167657,
+            51.2284128
+          ],
+          [
+            -0.6299906,
+            51.2209878
+          ],
+          [
+            -0.6340638,
+            51.2149655
+          ],
+          [
+            -0.6304543,
+            51.2130798
+          ],
+          [
+            -0.6256719,
+            51.2121335
+          ],
+          [
+            -0.6217809,
+            51.210586
+          ],
+          [
+            -0.6114228,
+            51.2060662
+          ],
+          [
+            -0.6088941,
+            51.2039949
+          ],
+          [
+            -0.6104166,
+            51.202871
+          ],
+          [
+            -0.6119899,
+            51.2019634
+          ],
+          [
+            -0.6135951,
+            51.2014159
+          ],
+          [
+            -0.6125908,
+            51.2000641
+          ],
+          [
+            -0.6097537,
+            51.1973147
+          ],
+          [
+            -0.6078164,
+            51.1960597
+          ],
+          [
+            -0.609352,
+            51.191052
+          ],
+          [
+            -0.6074683,
+            51.1900396
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6172313,
+            51.1860997
+          ],
+          [
+            -0.6165874,
+            51.1875309
+          ],
+          [
+            -0.6164569,
+            51.1923674
+          ],
+          [
+            -0.618488,
+            51.1962312
+          ],
+          [
+            -0.621955,
+            51.198769
+          ],
+          [
+            -0.63108,
+            51.200677
+          ],
+          [
+            -0.641491,
+            51.1990363
+          ],
+          [
+            -0.6966232,
+            51.1838547
+          ],
+          [
+            -0.7038505,
+            51.1848162
+          ],
+          [
+            -0.7081978,
+            51.1823464
+          ],
+          [
+            -0.709398,
+            51.1793292
+          ],
+          [
+            -0.7107166,
+            51.1777071
+          ],
+          [
+            -0.7140072,
+            51.1715296
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985F",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760257,
+          51.2374833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Guildford Railway Station",
+        "atcoCode": "40004407139B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5808812,
+          51.2356448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Farnham Road Hospital",
+        "atcoCode": "40004407051B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5850502,
+          51.2346882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Wodeland Avenue top",
+        "atcoCode": "40004407050B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5895642,
+          51.2336905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Friar's Gate",
+        "atcoCode": "40004407049B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5935773,
+          51.2326687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "The Drive",
+        "atcoCode": "40004407048B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.596538,
+          51.231886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "High View Road",
+        "atcoCode": "40004407047B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6070088,
+          51.2299517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Down Lane",
+        "atcoCode": "40004407542A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6167657,
+          51.2284128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Watts Gallery",
+        "atcoCode": "40004406953B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6299906,
+          51.2209878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407032A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6340638,
+          51.2149655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Village Hall",
+        "atcoCode": "40004407031A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6304543,
+          51.2130798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Polsted Lane",
+        "atcoCode": "40004407030A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6256719,
+          51.2121335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Withies Lane",
+        "atcoCode": "40004407029A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6217809,
+          51.210586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Loseley Fields School",
+        "atcoCode": "40004411259A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6114228,
+          51.2060662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Broad Acres",
+        "atcoCode": "40004411258A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088941,
+          51.2039949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Barnes Road",
+        "atcoCode": "40004411007A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6104166,
+          51.202871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Loseley Road",
+        "atcoCode": "40004411257B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6119899,
+          51.2019634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Oak Mead",
+        "atcoCode": "40004411256A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135951,
+          51.2014159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004411255A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6125908,
+          51.2000641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Farncombe Hill",
+        "atcoCode": "40004411254A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6097537,
+          51.1973147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004411253B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078164,
+          51.1960597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Filmer Grove",
+        "atcoCode": "40004411252B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.609352,
+          51.191052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Old Station Way",
+        "atcoCode": "40004411010A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6074683,
+          51.1900396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Godalming Railway Station",
+        "atcoCode": "40004411472C",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6172313,
+          51.1860997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Borough Road",
+        "atcoCode": "40004411557A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6165874,
+          51.1875309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Peperharow Road",
+        "atcoCode": "40004411260B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6164569,
+          51.1923674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Chapel Fields",
+        "atcoCode": "40004411261A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.618488,
+          51.1962312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Charterhouse School",
+        "atcoCode": "40004411263A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621955,
+          51.198769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Stag Hill Motors",
+        "atcoCode": "40004411264A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.63108,
+          51.200677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Quarry Road",
+        "atcoCode": "40004407004A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641491,
+          51.1990363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Hookley Lane",
+        "atcoCode": "40004411204A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6966232,
+          51.1838547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Elstead Green",
+        "atcoCode": "40004411202A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7038505,
+          51.1848162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411201A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7081978,
+          51.1823464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Post Office",
+        "atcoCode": "40004411200A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.709398,
+          51.1793292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Beacon View Road",
+        "atcoCode": "40004411199A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7107166,
+          51.1777071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "46",
+        "direction": "Elstead Cockhill",
+        "kind": "stop",
+        "name": "Cockhill",
+        "atcoCode": "40004411086A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7140072,
+          51.1715296
+        ]
+      }
+    }
+  ]
+}

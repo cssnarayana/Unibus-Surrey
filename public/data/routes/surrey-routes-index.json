@@ -1,0 +1,137 @@
+﻿{
+  "product": "UniBus UK",
+  "phase": "Surrey multi-route pilot",
+  "currentStableMvp": "Guildford Route 1",
+  "strategy": "Use official Stagecoach/BODS live data and open transport data first. Manually verify only suspicious or missing stops.",
+  "routes": [
+    {
+      "route": "1",
+      "nightRoute": "N1",
+      "operator": "Stagecoach South",
+      "area": "Guildford / University of Surrey / Manor Park",
+      "status": "active-mvp",
+      "priority": 1,
+      "notes": "Current working MVP route. Live BODS vehicles, timetable fallback, ETA, map and journey guidance already implemented."
+    },
+    {
+      "route": "2",
+      "operator": "Stagecoach South",
+      "area": "Guildford local",
+      "status": "extracted",
+      "priority": 2,
+      "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route."
+    },
+    {
+      "route": "5",
+      "operator": "Stagecoach South",
+      "area": "Guildford local",
+      "status": "extracted",
+      "priority": 3,
+      "notes": "Discovered in the live Stagecoach feed. Useful local Guildford expansion candidate."
+    },
+    {
+      "route": "6",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Burpham / Merrow",
+      "status": "extracted",
+      "priority": 4,
+      "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route."
+    },
+    {
+      "route": "7",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Merrow / local Surrey",
+      "status": "extracted",
+      "priority": 5,
+      "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route."
+    },
+    {
+      "route": "20",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Aldershot",
+      "status": "extracted",
+      "priority": 6,
+      "notes": "Discovered in the live Stagecoach feed. Regional Surrey expansion candidate."
+    },
+    {
+      "route": "34",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Woking / Camberley",
+      "status": "extracted",
+      "priority": 7,
+      "notes": "Discovered in the live Stagecoach feed. Strong regional route proving the system can scale beyond Guildford."
+    },
+    {
+      "route": "35",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Woking",
+      "status": "extracted",
+      "priority": 8,
+      "notes": "Discovered in the live Stagecoach feed. Regional Surrey expansion candidate."
+    },
+    {
+      "route": "46",
+      "operator": "Stagecoach South",
+      "area": "Farnham / Godalming / Guildford",
+      "status": "extracted",
+      "priority": 9,
+      "notes": "Discovered in the live Stagecoach feed. Useful south-west Surrey expansion route."
+    },
+    {
+      "route": "53",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Cranleigh area",
+      "status": "extracted",
+      "priority": 10,
+      "notes": "Discovered in the live Stagecoach feed. Regional Surrey expansion candidate."
+    },
+    {
+      "route": "63",
+      "operator": "Stagecoach South",
+      "area": "Cranleigh / Horsham / Surrey border",
+      "status": "extracted",
+      "priority": 11,
+      "notes": "Discovered in the live Stagecoach feed. Future wider Surrey expansion candidate."
+    },
+    {
+      "route": "70",
+      "operator": "Stagecoach South",
+      "area": "Guildford / local Surrey",
+      "status": "extracted",
+      "priority": 12,
+      "notes": "Discovered in the live Stagecoach feed. Future expansion candidate."
+    },
+    {
+      "route": "71",
+      "operator": "Stagecoach South",
+      "area": "Guildford / Godalming / Haslemere area",
+      "status": "extracted",
+      "priority": 13,
+      "notes": "Discovered in the live Stagecoach feed. Important regional Surrey candidate."
+    },
+    {
+      "route": "72",
+      "operator": "Stagecoach South",
+      "area": "Guildford / local Surrey",
+      "status": "extracted",
+      "priority": 14,
+      "notes": "Discovered in the live Stagecoach feed. Future expansion candidate."
+    },
+    {
+      "route": "91",
+      "operator": "Stagecoach South",
+      "area": "Woking / Knaphill area",
+      "status": "extracted",
+      "priority": 15,
+      "notes": "Discovered in the live Stagecoach feed. Useful Woking-side expansion candidate."
+    },
+    {
+      "route": "300",
+      "operator": "Stagecoach South",
+      "area": "Merrow Park and Ride / Guildford",
+      "status": "extracted",
+      "priority": 16,
+      "notes": "Discovered in the live Stagecoach feed. Park and Ride route useful for town-centre travel."
+    }
+  ]
+}

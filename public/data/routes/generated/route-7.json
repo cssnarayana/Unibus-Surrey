@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "route": "7",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford / Merrow / local Surrey",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 5,
+  "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-7.geojson"
+  },
+  "gtfs": {
+    "routeId": "132918",
+    "candidateRouteCount": 18,
+    "selectedTripCount": 158,
+    "extractedDirectionCount": 2
+  },
+  "directions": [
+    {
+      "id": "7-0-friary-bus-station",
+      "directionId": "0",
+      "name": "Friary Bus Station",
+      "representativeTripId": "VJ03c54d324a424a8cc802e048af53b93655b9c1b5",
+      "stopCount": 28,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985S",
+          "naptanCode": "surawjpw",
+          "name": "Friary Bus Station",
+          "lat": 51.2374252,
+          "lon": -0.5756837,
+          "arrivalTime": "05:45:00",
+          "departureTime": "05:45:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407326C",
+          "naptanCode": "suratatm",
+          "name": "Library",
+          "lat": 51.2371094,
+          "lon": -0.5719117,
+          "arrivalTime": "05:46:00",
+          "departureTime": "05:46:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407325B",
+          "naptanCode": "suratatd",
+          "name": "Jenner Road",
+          "lat": 51.2377328,
+          "lon": -0.5655321,
+          "arrivalTime": "05:47:00",
+          "departureTime": "05:47:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407324A",
+          "naptanCode": "suratapt",
+          "name": "Waterden Road",
+          "lat": 51.2379442,
+          "lon": -0.560039,
+          "arrivalTime": "05:48:00",
+          "departureTime": "05:48:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407323A",
+          "naptanCode": "suratapj",
+          "name": "Albury Road North",
+          "lat": 51.2384623,
+          "lon": -0.5568426,
+          "arrivalTime": "05:49:00",
+          "departureTime": "05:49:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407322A",
+          "naptanCode": "suratapd",
+          "name": "St Omer Road",
+          "lat": 51.2395109,
+          "lon": -0.5529132,
+          "arrivalTime": "05:50:00",
+          "departureTime": "05:50:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407321A",
+          "naptanCode": "suratamw",
+          "name": "Gateways",
+          "lat": 51.2406098,
+          "lon": -0.5494262,
+          "arrivalTime": "05:50:00",
+          "departureTime": "05:50:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407320B",
+          "naptanCode": "suratamt",
+          "name": "Boxgrove Road",
+          "lat": 51.242061,
+          "lon": -0.543865,
+          "arrivalTime": "05:51:00",
+          "departureTime": "05:51:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407319B",
+          "naptanCode": "suratamj",
+          "name": "High Path Road",
+          "lat": 51.2434454,
+          "lon": -0.5381047,
+          "arrivalTime": "05:52:00",
+          "departureTime": "05:52:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407318B",
+          "naptanCode": "suratamd",
+          "name": "Levylsdene",
+          "lat": 51.2453558,
+          "lon": -0.531955,
+          "arrivalTime": "05:53:00",
+          "departureTime": "05:53:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407334A",
+          "naptanCode": "suratawm",
+          "name": "Wykeham Road",
+          "lat": 51.2463879,
+          "lon": -0.5317932,
+          "arrivalTime": "05:54:00",
+          "departureTime": "05:54:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407272A",
+          "naptanCode": "suraptwg",
+          "name": "Sheeplands Avenue",
+          "lat": 51.2475697,
+          "lon": -0.5342487,
+          "arrivalTime": "05:54:00",
+          "departureTime": "05:54:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407268A",
+          "naptanCode": "suraptpt",
+          "name": "Finches Rise",
+          "lat": 51.2488386,
+          "lon": -0.5386358,
+          "arrivalTime": "05:55:00",
+          "departureTime": "05:55:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004407269A",
+          "naptanCode": "suraptpw",
+          "name": "Great Goodwin Drive",
+          "lat": 51.2504803,
+          "lon": -0.541206,
+          "arrivalTime": "05:55:00",
+          "departureTime": "05:55:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004407270A",
+          "naptanCode": "suraptwa",
+          "name": "Community Centre",
+          "lat": 51.2517398,
+          "lon": -0.5390884,
+          "arrivalTime": "05:56:00",
+          "departureTime": "05:56:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004407271A",
+          "naptanCode": "suraptwd",
+          "name": "Bushy Hill Drive",
+          "lat": 51.249471,
+          "lon": -0.53747,
+          "arrivalTime": "05:57:00",
+          "departureTime": "05:57:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004407272B",
+          "naptanCode": "suraptwj",
+          "name": "Sheeplands Avenue",
+          "lat": 51.247788,
+          "lon": -0.5344423,
+          "arrivalTime": "05:58:00",
+          "departureTime": "05:58:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004407273A",
+          "naptanCode": "suraptwm",
+          "name": "Wykeham Road",
+          "lat": 51.2461564,
+          "lon": -0.5312561,
+          "arrivalTime": "05:59:00",
+          "departureTime": "05:59:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004407318A",
+          "naptanCode": "suratama",
+          "name": "Levylsdene",
+          "lat": 51.2444139,
+          "lon": -0.5335753,
+          "arrivalTime": "05:59:00",
+          "departureTime": "05:59:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407319A",
+          "naptanCode": "suratamg",
+          "name": "High Path Road",
+          "lat": 51.243066,
+          "lon": -0.539363,
+          "arrivalTime": "06:00:00",
+          "departureTime": "06:00:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004407320A",
+          "naptanCode": "suratamp",
+          "name": "Boxgrove Road",
+          "lat": 51.2417868,
+          "lon": -0.5442747,
+          "arrivalTime": "06:01:00",
+          "departureTime": "06:01:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004407321B",
+          "naptanCode": "suratapa",
+          "name": "Gateways",
+          "lat": 51.2406282,
+          "lon": -0.548738,
+          "arrivalTime": "06:02:00",
+          "departureTime": "06:02:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004407322B",
+          "naptanCode": "suratapg",
+          "name": "St Omer Road",
+          "lat": 51.2393926,
+          "lon": -0.5528023,
+          "arrivalTime": "06:03:00",
+          "departureTime": "06:03:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004407323B",
+          "naptanCode": "suratapm",
+          "name": "Albury Road North",
+          "lat": 51.2384672,
+          "lon": -0.5557824,
+          "arrivalTime": "06:04:00",
+          "departureTime": "06:04:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004407324B",
+          "naptanCode": "suratapw",
+          "name": "Waterden Road",
+          "lat": 51.2378638,
+          "lon": -0.5593539,
+          "arrivalTime": "06:05:00",
+          "departureTime": "06:05:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004407325A",
+          "naptanCode": "suratata",
+          "name": "Jenner Road",
+          "lat": 51.2376137,
+          "lon": -0.5660801,
+          "arrivalTime": "06:06:00",
+          "departureTime": "06:06:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004407326A",
+          "naptanCode": "suratatg",
+          "name": "Library",
+          "lat": 51.2369214,
+          "lon": -0.5719748,
+          "arrivalTime": "06:08:00",
+          "departureTime": "06:08:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004407985X",
+          "naptanCode": "surgwgdw",
+          "name": "Friary Bus Station",
+          "lat": 51.236681,
+          "lon": -0.575666,
+          "arrivalTime": "06:10:00",
+          "departureTime": "06:10:00"
+        }
+      ]
+    },
+    {
+      "id": "7-0-merrow-community-centre",
+      "directionId": "0",
+      "name": "Merrow Community Centre",
+      "representativeTripId": "VJ53e0facd9ae3659309b573771886873498425e9b",
+      "stopCount": 15,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985S",
+          "naptanCode": "surawjpw",
+          "name": "Friary Bus Station",
+          "lat": 51.2374252,
+          "lon": -0.5756837,
+          "arrivalTime": "23:30:00",
+          "departureTime": "23:30:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407326C",
+          "naptanCode": "suratatm",
+          "name": "Library",
+          "lat": 51.2371094,
+          "lon": -0.5719117,
+          "arrivalTime": "23:31:00",
+          "departureTime": "23:31:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407325B",
+          "naptanCode": "suratatd",
+          "name": "Jenner Road",
+          "lat": 51.2377328,
+          "lon": -0.5655321,
+          "arrivalTime": "23:32:00",
+          "departureTime": "23:32:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407324A",
+          "naptanCode": "suratapt",
+          "name": "Waterden Road",
+          "lat": 51.2379442,
+          "lon": -0.560039,
+          "arrivalTime": "23:34:00",
+          "departureTime": "23:34:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407323A",
+          "naptanCode": "suratapj",
+          "name": "Albury Road North",
+          "lat": 51.2384623,
+          "lon": -0.5568426,
+          "arrivalTime": "23:34:00",
+          "departureTime": "23:34:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407322A",
+          "naptanCode": "suratapd",
+          "name": "St Omer Road",
+          "lat": 51.2395109,
+          "lon": -0.5529132,
+          "arrivalTime": "23:35:00",
+          "departureTime": "23:35:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407321A",
+          "naptanCode": "suratamw",
+          "name": "Gateways",
+          "lat": 51.2406098,
+          "lon": -0.5494262,
+          "arrivalTime": "23:36:00",
+          "departureTime": "23:36:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407320B",
+          "naptanCode": "suratamt",
+          "name": "Boxgrove Road",
+          "lat": 51.242061,
+          "lon": -0.543865,
+          "arrivalTime": "23:37:00",
+          "departureTime": "23:37:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407319B",
+          "naptanCode": "suratamj",
+          "name": "High Path Road",
+          "lat": 51.2434454,
+          "lon": -0.5381047,
+          "arrivalTime": "23:38:00",
+          "departureTime": "23:38:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407318B",
+          "naptanCode": "suratamd",
+          "name": "Levylsdene",
+          "lat": 51.2453558,
+          "lon": -0.531955,
+          "arrivalTime": "23:39:00",
+          "departureTime": "23:39:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407334A",
+          "naptanCode": "suratawm",
+          "name": "Wykeham Road",
+          "lat": 51.2463879,
+          "lon": -0.5317932,
+          "arrivalTime": "23:39:00",
+          "departureTime": "23:39:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407272A",
+          "naptanCode": "suraptwg",
+          "name": "Sheeplands Avenue",
+          "lat": 51.2475697,
+          "lon": -0.5342487,
+          "arrivalTime": "23:40:00",
+          "departureTime": "23:40:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407268A",
+          "naptanCode": "suraptpt",
+          "name": "Finches Rise",
+          "lat": 51.2488386,
+          "lon": -0.5386358,
+          "arrivalTime": "23:40:00",
+          "departureTime": "23:40:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004407269A",
+          "naptanCode": "suraptpw",
+          "name": "Great Goodwin Drive",
+          "lat": 51.2504803,
+          "lon": -0.541206,
+          "arrivalTime": "23:41:00",
+          "departureTime": "23:41:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004407270A",
+          "naptanCode": "suraptwa",
+          "name": "Community Centre",
+          "lat": 51.2517398,
+          "lon": -0.5390884,
+          "arrivalTime": "23:42:00",
+          "departureTime": "23:42:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "40004407985S",
+      "naptanCode": "surawjpw",
+      "name": "Friary Bus Station",
+      "lat": 51.2374252,
+      "lon": -0.5756837
+    },
+    {
+      "atcoCode": "40004407326C",
+      "naptanCode": "suratatm",
+      "name": "Library",
+      "lat": 51.2371094,
+      "lon": -0.5719117
+    },
+    {
+      "atcoCode": "40004407325B",
+      "naptanCode": "suratatd",
+      "name": "Jenner Road",
+      "lat": 51.2377328,
+      "lon": -0.5655321
+    },
+    {
+      "atcoCode": "40004407324A",
+      "naptanCode": "suratapt",
+      "name": "Waterden Road",
+      "lat": 51.2379442,
+      "lon": -0.560039
+    },
+    {
+      "atcoCode": "40004407323A",
+      "naptanCode": "suratapj",
+      "name": "Albury Road North",
+      "lat": 51.2384623,
+      "lon": -0.5568426
+    },
+    {
+      "atcoCode": "40004407322A",
+      "naptanCode": "suratapd",
+      "name": "St Omer Road",
+      "lat": 51.2395109,
+      "lon": -0.5529132
+    },
+    {
+      "atcoCode": "40004407321A",
+      "naptanCode": "suratamw",
+      "name": "Gateways",
+      "lat": 51.2406098,
+      "lon": -0.5494262
+    },
+    {
+      "atcoCode": "40004407320B",
+      "naptanCode": "suratamt",
+      "name": "Boxgrove Road",
+      "lat": 51.242061,
+      "lon": -0.543865
+    },
+    {
+      "atcoCode": "40004407319B",
+      "naptanCode": "suratamj",
+      "name": "High Path Road",
+      "lat": 51.2434454,
+      "lon": -0.5381047
+    },
+    {
+      "atcoCode": "40004407318B",
+      "naptanCode": "suratamd",
+      "name": "Levylsdene",
+      "lat": 51.2453558,
+      "lon": -0.531955
+    },
+    {
+      "atcoCode": "40004407334A",
+      "naptanCode": "suratawm",
+      "name": "Wykeham Road",
+      "lat": 51.2463879,
+      "lon": -0.5317932
+    },
+    {
+      "atcoCode": "40004407272A",
+      "naptanCode": "suraptwg",
+      "name": "Sheeplands Avenue",
+      "lat": 51.2475697,
+      "lon": -0.5342487
+    },
+    {
+      "atcoCode": "40004407268A",
+      "naptanCode": "suraptpt",
+      "name": "Finches Rise",
+      "lat": 51.2488386,
+      "lon": -0.5386358
+    },
+    {
+      "atcoCode": "40004407269A",
+      "naptanCode": "suraptpw",
+      "name": "Great Goodwin Drive",
+      "lat": 51.2504803,
+      "lon": -0.541206
+    },
+    {
+      "atcoCode": "40004407270A",
+      "naptanCode": "suraptwa",
+      "name": "Community Centre",
+      "lat": 51.2517398,
+      "lon": -0.5390884
+    },
+    {
+      "atcoCode": "40004407271A",
+      "naptanCode": "suraptwd",
+      "name": "Bushy Hill Drive",
+      "lat": 51.249471,
+      "lon": -0.53747
+    },
+    {
+      "atcoCode": "40004407272B",
+      "naptanCode": "suraptwj",
+      "name": "Sheeplands Avenue",
+      "lat": 51.247788,
+      "lon": -0.5344423
+    },
+    {
+      "atcoCode": "40004407273A",
+      "naptanCode": "suraptwm",
+      "name": "Wykeham Road",
+      "lat": 51.2461564,
+      "lon": -0.5312561
+    },
+    {
+      "atcoCode": "40004407318A",
+      "naptanCode": "suratama",
+      "name": "Levylsdene",
+      "lat": 51.2444139,
+      "lon": -0.5335753
+    },
+    {
+      "atcoCode": "40004407319A",
+      "naptanCode": "suratamg",
+      "name": "High Path Road",
+      "lat": 51.243066,
+      "lon": -0.539363
+    },
+    {
+      "atcoCode": "40004407320A",
+      "naptanCode": "suratamp",
+      "name": "Boxgrove Road",
+      "lat": 51.2417868,
+      "lon": -0.5442747
+    },
+    {
+      "atcoCode": "40004407321B",
+      "naptanCode": "suratapa",
+      "name": "Gateways",
+      "lat": 51.2406282,
+      "lon": -0.548738
+    },
+    {
+      "atcoCode": "40004407322B",
+      "naptanCode": "suratapg",
+      "name": "St Omer Road",
+      "lat": 51.2393926,
+      "lon": -0.5528023
+    },
+    {
+      "atcoCode": "40004407323B",
+      "naptanCode": "suratapm",
+      "name": "Albury Road North",
+      "lat": 51.2384672,
+      "lon": -0.5557824
+    },
+    {
+      "atcoCode": "40004407324B",
+      "naptanCode": "suratapw",
+      "name": "Waterden Road",
+      "lat": 51.2378638,
+      "lon": -0.5593539
+    },
+    {
+      "atcoCode": "40004407325A",
+      "naptanCode": "suratata",
+      "name": "Jenner Road",
+      "lat": 51.2376137,
+      "lon": -0.5660801
+    },
+    {
+      "atcoCode": "40004407326A",
+      "naptanCode": "suratatg",
+      "name": "Library",
+      "lat": 51.2369214,
+      "lon": -0.5719748
+    },
+    {
+      "atcoCode": "40004407985X",
+      "naptanCode": "surgwgdw",
+      "name": "Friary Bus Station",
+      "lat": 51.236681,
+      "lon": -0.575666
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-7.geojson"
+  },
+  "updatedAt": "2026-07-01T19:21:57.005Z"
+}

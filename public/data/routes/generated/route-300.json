@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "route": "300",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Merrow Park and Ride / Guildford",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 16,
+  "notes": "Discovered in the live Stagecoach feed. Park and Ride route useful for town-centre travel.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-300.geojson"
+  },
+  "gtfs": {
+    "routeId": "1334145",
+    "candidateRouteCount": 6,
+    "selectedTripCount": 90,
+    "extractedDirectionCount": 2
+  },
+  "directions": [
+    {
+      "id": "300-0-friary-bus-station",
+      "directionId": "0",
+      "name": "Friary Bus Station",
+      "representativeTripId": "VJ027a0073b2de3580c255ddaf5fcdb8bddc6a33ff",
+      "stopCount": 9,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985W",
+          "naptanCode": "surgpwtg",
+          "name": "Friary Bus Station",
+          "lat": 51.236792,
+          "lon": -0.575686,
+          "arrivalTime": "08:00:00",
+          "departureTime": "08:00:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407326B",
+          "naptanCode": "suratatj",
+          "name": "Library",
+          "lat": 51.2369904,
+          "lon": -0.5724741,
+          "arrivalTime": "08:02:00",
+          "departureTime": "08:02:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407325B",
+          "naptanCode": "suratatd",
+          "name": "Jenner Road",
+          "lat": 51.2377328,
+          "lon": -0.5655321,
+          "arrivalTime": "08:03:00",
+          "departureTime": "08:03:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407317B",
+          "naptanCode": "suratajw",
+          "name": "Church",
+          "lat": 51.2462774,
+          "lon": -0.5287162,
+          "arrivalTime": "08:15:00",
+          "departureTime": "08:15:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407618A",
+          "naptanCode": "surgpaga",
+          "name": "Merrow Park and Ride",
+          "lat": 51.2460148,
+          "lon": -0.5207298,
+          "arrivalTime": "08:20:00",
+          "departureTime": "08:25:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407317A",
+          "naptanCode": "suratajt",
+          "name": "Church",
+          "lat": 51.2460988,
+          "lon": -0.5288222,
+          "arrivalTime": "08:29:00",
+          "departureTime": "08:29:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407325A",
+          "naptanCode": "suratata",
+          "name": "Jenner Road",
+          "lat": 51.2376137,
+          "lon": -0.5660801,
+          "arrivalTime": "08:41:00",
+          "departureTime": "08:41:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407326A",
+          "naptanCode": "suratatg",
+          "name": "Library",
+          "lat": 51.2369214,
+          "lon": -0.5719748,
+          "arrivalTime": "08:44:00",
+          "departureTime": "08:44:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407985X",
+          "naptanCode": "surgwgdw",
+          "name": "Friary Bus Station",
+          "lat": 51.236681,
+          "lon": -0.575666,
+          "arrivalTime": "08:45:00",
+          "departureTime": "08:45:00"
+        }
+      ]
+    },
+    {
+      "id": "300-0-merrow-park-and-ride",
+      "directionId": "0",
+      "name": "Merrow Park and Ride",
+      "representativeTripId": "VJ176b8af1ce9e6b0c3126da494070438a19dbdfa2",
+      "stopCount": 5,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985W",
+          "naptanCode": "surgpwtg",
+          "name": "Friary Bus Station",
+          "lat": 51.236792,
+          "lon": -0.575686,
+          "arrivalTime": "18:15:00",
+          "departureTime": "18:15:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407326B",
+          "naptanCode": "suratatj",
+          "name": "Library",
+          "lat": 51.2369904,
+          "lon": -0.5724741,
+          "arrivalTime": "18:16:00",
+          "departureTime": "18:16:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407325B",
+          "naptanCode": "suratatd",
+          "name": "Jenner Road",
+          "lat": 51.2377328,
+          "lon": -0.5655321,
+          "arrivalTime": "18:18:00",
+          "departureTime": "18:18:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407317B",
+          "naptanCode": "suratajw",
+          "name": "Church",
+          "lat": 51.2462774,
+          "lon": -0.5287162,
+          "arrivalTime": "18:27:00",
+          "departureTime": "18:27:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407618A",
+          "naptanCode": "surgpaga",
+          "name": "Merrow Park and Ride",
+          "lat": 51.2460148,
+          "lon": -0.5207298,
+          "arrivalTime": "18:30:00",
+          "departureTime": "18:30:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "40004407985W",
+      "naptanCode": "surgpwtg",
+      "name": "Friary Bus Station",
+      "lat": 51.236792,
+      "lon": -0.575686
+    },
+    {
+      "atcoCode": "40004407326B",
+      "naptanCode": "suratatj",
+      "name": "Library",
+      "lat": 51.2369904,
+      "lon": -0.5724741
+    },
+    {
+      "atcoCode": "40004407325B",
+      "naptanCode": "suratatd",
+      "name": "Jenner Road",
+      "lat": 51.2377328,
+      "lon": -0.5655321
+    },
+    {
+      "atcoCode": "40004407317B",
+      "naptanCode": "suratajw",
+      "name": "Church",
+      "lat": 51.2462774,
+      "lon": -0.5287162
+    },
+    {
+      "atcoCode": "40004407618A",
+      "naptanCode": "surgpaga",
+      "name": "Merrow Park and Ride",
+      "lat": 51.2460148,
+      "lon": -0.5207298
+    },
+    {
+      "atcoCode": "40004407317A",
+      "naptanCode": "suratajt",
+      "name": "Church",
+      "lat": 51.2460988,
+      "lon": -0.5288222
+    },
+    {
+      "atcoCode": "40004407325A",
+      "naptanCode": "suratata",
+      "name": "Jenner Road",
+      "lat": 51.2376137,
+      "lon": -0.5660801
+    },
+    {
+      "atcoCode": "40004407326A",
+      "naptanCode": "suratatg",
+      "name": "Library",
+      "lat": 51.2369214,
+      "lon": -0.5719748
+    },
+    {
+      "atcoCode": "40004407985X",
+      "naptanCode": "surgwgdw",
+      "name": "Friary Bus Station",
+      "lat": 51.236681,
+      "lon": -0.575666
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-300.geojson"
+  },
+  "updatedAt": "2026-07-01T13:28:26.535Z"
+}

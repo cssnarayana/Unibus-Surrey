@@ -1,0 +1,1352 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 5 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.154191,
+            51.1174341
+          ],
+          [
+            -0.1511258,
+            51.1161896
+          ],
+          [
+            -0.1487788,
+            51.1155679
+          ],
+          [
+            -0.1450939,
+            51.1162469
+          ],
+          [
+            -0.1422461,
+            51.1177845
+          ],
+          [
+            -0.145106,
+            51.1198713
+          ],
+          [
+            -0.147538,
+            51.1208721
+          ],
+          [
+            -0.1482979,
+            51.1215227
+          ],
+          [
+            -0.1478204,
+            51.1259577
+          ],
+          [
+            -0.1478419,
+            51.1297081
+          ],
+          [
+            -0.1461523,
+            51.1304997
+          ],
+          [
+            -0.1435312,
+            51.1295678
+          ],
+          [
+            -0.1431651,
+            51.126936
+          ],
+          [
+            -0.145287,
+            51.125342
+          ],
+          [
+            -0.146775,
+            51.126714
+          ],
+          [
+            -0.1480679,
+            51.1283447
+          ],
+          [
+            -0.151743,
+            51.128662
+          ],
+          [
+            -0.1546221,
+            51.1270544
+          ],
+          [
+            -0.155767,
+            51.123799
+          ],
+          [
+            -0.1592811,
+            51.1234587
+          ],
+          [
+            -0.1592666,
+            51.1195106
+          ],
+          [
+            -0.1623824,
+            51.1180487
+          ],
+          [
+            -0.1701069,
+            51.1138532
+          ],
+          [
+            -0.1751212,
+            51.1142284
+          ],
+          [
+            -0.1871165,
+            51.1132908
+          ],
+          [
+            -0.188266,
+            51.116042
+          ],
+          [
+            -0.1890677,
+            51.118564
+          ],
+          [
+            -0.1884274,
+            51.1217826
+          ],
+          [
+            -0.1893619,
+            51.1260238
+          ],
+          [
+            -0.1958968,
+            51.1266554
+          ],
+          [
+            -0.1977631,
+            51.1279072
+          ],
+          [
+            -0.1950636,
+            51.1297001
+          ],
+          [
+            -0.1915473,
+            51.1311746
+          ],
+          [
+            -0.1874377,
+            51.131003
+          ],
+          [
+            -0.186196,
+            51.13294
+          ],
+          [
+            -0.1861458,
+            51.1362529
+          ],
+          [
+            -0.1853807,
+            51.1393616
+          ],
+          [
+            -0.1817342,
+            51.1444849
+          ],
+          [
+            -0.162531,
+            51.1578721
+          ],
+          [
+            -0.164366,
+            51.158841
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Pound Hill Parade",
+        "atcoCode": "4400CY0180",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.154191,
+          51.1174341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Burleys Road",
+        "atcoCode": "4400CY0179",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1511258,
+          51.1161896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Hillcrest Close",
+        "atcoCode": "4400CY0177",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1487788,
+          51.1155679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Ashurst Drive",
+        "atcoCode": "4400CY0169",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1450939,
+          51.1162469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Kelso Close",
+        "atcoCode": "4400CY0172",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1422461,
+          51.1177845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Sedgefield Close",
+        "atcoCode": "4400CY0174",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.145106,
+          51.1198713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Wentworth Drive",
+        "atcoCode": "4400CY0176",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.147538,
+          51.1208721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Greyhound Slip",
+        "atcoCode": "4400CY0556",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1482979,
+          51.1215227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Heathfield",
+        "atcoCode": "4400CY0444",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1478204,
+          51.1259577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Orde Close",
+        "atcoCode": "4400CY0537",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1478419,
+          51.1297081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Haywards",
+        "atcoCode": "4400CY0188",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1461523,
+          51.1304997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Halifax Close",
+        "atcoCode": "4400CY0187",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1435312,
+          51.1295678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Binney Court",
+        "atcoCode": "4400CY0186",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1431651,
+          51.126936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Walton Heath",
+        "atcoCode": "4400CY0185",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.145287,
+          51.125342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Blindley Road",
+        "atcoCode": "4400CY0184",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.146775,
+          51.126714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Worth Park",
+        "atcoCode": "4400CY0190",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1480679,
+          51.1283447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Balliol Close",
+        "atcoCode": "4400CY0192",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.151743,
+          51.128662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Peterhouse Parade",
+        "atcoCode": "4400CY0195",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1546221,
+          51.1270544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Burns Road",
+        "atcoCode": "4400CY0197",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.155767,
+          51.123799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Tennyson Close",
+        "atcoCode": "4400CY0199",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1592811,
+          51.1234587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Park Way",
+        "atcoCode": "4400CY0201",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1592666,
+          51.1195106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Three Bridges Station",
+        "atcoCode": "4400CY0203",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1623824,
+          51.1180487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Squareabout",
+        "atcoCode": "4400CY0242",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1701069,
+          51.1138532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Haslett Avenue East",
+        "atcoCode": "4400CY0240",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1751212,
+          51.1142284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0297",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1871165,
+          51.1132908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0302",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.188266,
+          51.116042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Multiplex",
+        "atcoCode": "4400CY0327",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1890677,
+          51.118564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "London Road South",
+        "atcoCode": "4400CY0289",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1884274,
+          51.1217826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Crowne Plaza Hotel",
+        "atcoCode": "4400CY0286",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1893619,
+          51.1260238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Swallow Road",
+        "atcoCode": "4400CY0283",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1958968,
+          51.1266554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Langley Parade",
+        "atcoCode": "4400CY0565",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1977631,
+          51.1279072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Medlar Close",
+        "atcoCode": "4400CY0317",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1950636,
+          51.1297001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Beckett Lane",
+        "atcoCode": "4400CY0320",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1915473,
+          51.1311746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Langley Green Hospital",
+        "atcoCode": "4400CY0321",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1874377,
+          51.131003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "London Road County Oak",
+        "atcoCode": "4400CY0612",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.186196,
+          51.13294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Betts Way",
+        "atcoCode": "4400CY0312",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1861458,
+          51.1362529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Gatwick Manor Hotel",
+        "atcoCode": "4400CY0313",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1853807,
+          51.1393616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Lowfield Heath Roundabout",
+        "atcoCode": "4400CY0314",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1817342,
+          51.1444849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Gatwick South Terminal",
+        "atcoCode": "4400CY0342",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.162531,
+          51.1578721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Gatwick South, Atlantic House",
+        "kind": "stop",
+        "name": "Atlantic House",
+        "atcoCode": "4400CY0602",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.164366,
+          51.158841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.164366,
+            51.158841
+          ],
+          [
+            -0.1619861,
+            51.1575488
+          ],
+          [
+            -0.1831318,
+            51.1434814
+          ],
+          [
+            -0.1850274,
+            51.1392572
+          ],
+          [
+            -0.1858004,
+            51.1355821
+          ],
+          [
+            -0.1869064,
+            51.1328923
+          ],
+          [
+            -0.1870051,
+            51.1307355
+          ],
+          [
+            -0.1923947,
+            51.1307021
+          ],
+          [
+            -0.195276,
+            51.129371
+          ],
+          [
+            -0.1981394,
+            51.1277871
+          ],
+          [
+            -0.1949127,
+            51.1266042
+          ],
+          [
+            -0.1891601,
+            51.1260656
+          ],
+          [
+            -0.1881022,
+            51.122425
+          ],
+          [
+            -0.1882736,
+            51.119505
+          ],
+          [
+            -0.1880547,
+            51.1159673
+          ],
+          [
+            -0.1867477,
+            51.1132222
+          ],
+          [
+            -0.1766912,
+            51.1142708
+          ],
+          [
+            -0.1710126,
+            51.114434
+          ],
+          [
+            -0.1622982,
+            51.1183712
+          ],
+          [
+            -0.154191,
+            51.1174341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Atlantic House",
+        "atcoCode": "4400CY0602",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.164366,
+          51.158841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Gatwick South Terminal",
+        "atcoCode": "4400CY0343",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1619861,
+          51.1575488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Lowfield Heath Roundabout",
+        "atcoCode": "4400CY0309",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1831318,
+          51.1434814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Gatwick Manor Hotel",
+        "atcoCode": "4400CY0310",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1850274,
+          51.1392572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Betts Way",
+        "atcoCode": "4400CY0311",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1858004,
+          51.1355821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Retail Park",
+        "atcoCode": "4400CY0524",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1869064,
+          51.1328923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Langley Green Hospital",
+        "atcoCode": "4400CY0322",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1870051,
+          51.1307355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Beckett Lane",
+        "atcoCode": "4400CY0319",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1923947,
+          51.1307021
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Medlar Close",
+        "atcoCode": "4400CY0318",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.195276,
+          51.129371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Langley Parade",
+        "atcoCode": "4400CY0281",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1981394,
+          51.1277871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Swallow Road",
+        "atcoCode": "4400CY0284",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1949127,
+          51.1266042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Crowne Plaza Hotel",
+        "atcoCode": "4400CY0285",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1891601,
+          51.1260656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "London Road South",
+        "atcoCode": "4400CY0288",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1881022,
+          51.122425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Multiplex",
+        "atcoCode": "4400CY0290",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1882736,
+          51.119505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Broadway",
+        "atcoCode": "4400CY0305",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1880547,
+          51.1159673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Bus Station",
+        "atcoCode": "4400CY0293",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1867477,
+          51.1132222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Haslett Avenue East",
+        "atcoCode": "4400CY0239",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1766912,
+          51.1142708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Squareabout",
+        "atcoCode": "4400CY0241",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1710126,
+          51.114434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Three Bridges Station",
+        "atcoCode": "4400CY0205",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1622982,
+          51.1183712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "5",
+        "direction": "Pound Hill, Worth Rd Parade",
+        "kind": "stop",
+        "name": "Pound Hill Parade",
+        "atcoCode": "4400CY0180",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.154191,
+          51.1174341
+        ]
+      }
+    }
+  ]
+}

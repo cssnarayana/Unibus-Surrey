@@ -1,0 +1,36 @@
+{
+  "route": "46",
+  "generatedAt": "2026-07-01T14:31:29.083Z",
+  "routeId": "1517354",
+  "directions": [
+    {
+      "id": "46-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 52,
+      "firstStop": "Union Road",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "46-0-farnham-union-road",
+      "name": "Farnham Union Road",
+      "stopCount": 51,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Union Road"
+    },
+    {
+      "id": "46-0-farnham-weydon-lane",
+      "name": "Farnham Weydon Lane",
+      "stopCount": 48,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Weydon Lane"
+    },
+    {
+      "id": "46-0-elstead-cockhill",
+      "name": "Elstead Cockhill",
+      "stopCount": 39,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Cockhill"
+    }
+  ],
+  "uniqueStopCount": 94
+}

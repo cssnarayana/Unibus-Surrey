@@ -1,0 +1,22 @@
+{
+  "route": "7",
+  "generatedAt": "2026-07-01T19:21:57.006Z",
+  "routeId": "132918",
+  "directions": [
+    {
+      "id": "7-0-friary-bus-station",
+      "name": "Friary Bus Station",
+      "stopCount": 28,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "7-0-merrow-community-centre",
+      "name": "Merrow Community Centre",
+      "stopCount": 15,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Community Centre"
+    }
+  ],
+  "uniqueStopCount": 28
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-09-02T22:41:12.750Z",
+  "attempted": 18,
+  "observed": {
+    "journeyId": "SCSO::SCSO-19342|P629|VJ778b242d12c4e1dce3dd7ac2f7089a4825750b61|20260902",
+    "tripId": "VJ778b242d12c4e1dce3dd7ac2f7089a4825750b61",
+    "serviceDate": "20260902",
+    "method": "B1 current-delay persistence",
+    "operator": "SCSO",
+    "atco": "40004407137A",
+    "confidence": "high",
+    "ageSeconds": 8,
+    "estimatedAt": "2026-09-02T23:10:05.000Z",
+    "catchCandidateCount": 1,
+    "reminderStatus": "Device location reminder"
+  },
+  "scope": "Real public bus observations; synthetic passenger coordinates for contract testing only. No physical catch or on-board reminder certification."
+}

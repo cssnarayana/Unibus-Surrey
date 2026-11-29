@@ -1,0 +1,340 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 300 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.575686,
+            51.236792
+          ],
+          [
+            -0.5724741,
+            51.2369904
+          ],
+          [
+            -0.5655321,
+            51.2377328
+          ],
+          [
+            -0.5287162,
+            51.2462774
+          ],
+          [
+            -0.5207298,
+            51.2460148
+          ],
+          [
+            -0.5288222,
+            51.2460988
+          ],
+          [
+            -0.5660801,
+            51.2376137
+          ],
+          [
+            -0.5719748,
+            51.2369214
+          ],
+          [
+            -0.575666,
+            51.236681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985W",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575686,
+          51.236792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724741,
+          51.2369904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Jenner Road",
+        "atcoCode": "40004407325B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5655321,
+          51.2377328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407317B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5287162,
+          51.2462774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Merrow Park and Ride",
+        "atcoCode": "40004407618A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5207298,
+          51.2460148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407317A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5288222,
+          51.2460988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Jenner Road",
+        "atcoCode": "40004407325A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5660801,
+          51.2376137
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5719748,
+          51.2369214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985X",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575666,
+          51.236681
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.575686,
+            51.236792
+          ],
+          [
+            -0.5724741,
+            51.2369904
+          ],
+          [
+            -0.5655321,
+            51.2377328
+          ],
+          [
+            -0.5287162,
+            51.2462774
+          ],
+          [
+            -0.5207298,
+            51.2460148
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985W",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575686,
+          51.236792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724741,
+          51.2369904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "stop",
+        "name": "Jenner Road",
+        "atcoCode": "40004407325B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5655321,
+          51.2377328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407317B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5287162,
+          51.2462774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "300",
+        "direction": "Merrow Park and Ride",
+        "kind": "stop",
+        "name": "Merrow Park and Ride",
+        "atcoCode": "40004407618A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5207298,
+          51.2460148
+        ]
+      }
+    }
+  ]
+}

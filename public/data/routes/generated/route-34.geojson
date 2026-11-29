@@ -1,0 +1,5096 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 34 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.745469,
+            51.33659
+          ],
+          [
+            -0.7434323,
+            51.3386746
+          ],
+          [
+            -0.737654,
+            51.342048
+          ],
+          [
+            -0.7330699,
+            51.3432569
+          ],
+          [
+            -0.7262279,
+            51.345089
+          ],
+          [
+            -0.720394,
+            51.346815
+          ],
+          [
+            -0.7154078,
+            51.3484689
+          ],
+          [
+            -0.707721,
+            51.351694
+          ],
+          [
+            -0.6988362,
+            51.3566128
+          ],
+          [
+            -0.6932304,
+            51.3613163
+          ],
+          [
+            -0.6863888,
+            51.3604754
+          ],
+          [
+            -0.6738028,
+            51.3536434
+          ],
+          [
+            -0.670274,
+            51.3530099
+          ],
+          [
+            -0.6642755,
+            51.3508825
+          ],
+          [
+            -0.658085,
+            51.3474846
+          ],
+          [
+            -0.649085,
+            51.3434696
+          ],
+          [
+            -0.644099,
+            51.340211
+          ],
+          [
+            -0.6394026,
+            51.3363705
+          ],
+          [
+            -0.638784,
+            51.330096
+          ],
+          [
+            -0.638919,
+            51.327489
+          ],
+          [
+            -0.6369318,
+            51.3248047
+          ],
+          [
+            -0.6343071,
+            51.3232994
+          ],
+          [
+            -0.630672,
+            51.321045
+          ],
+          [
+            -0.6277381,
+            51.3159479
+          ],
+          [
+            -0.6270432,
+            51.3142312
+          ],
+          [
+            -0.6265373,
+            51.3119502
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6221229,
+            51.3132292
+          ],
+          [
+            -0.6227747,
+            51.3144598
+          ],
+          [
+            -0.6197708,
+            51.3160611
+          ],
+          [
+            -0.6166395,
+            51.318551
+          ],
+          [
+            -0.6138328,
+            51.3169261
+          ],
+          [
+            -0.613391,
+            51.3139714
+          ],
+          [
+            -0.6125524,
+            51.3118033
+          ],
+          [
+            -0.6088726,
+            51.3124971
+          ],
+          [
+            -0.6047937,
+            51.3126284
+          ],
+          [
+            -0.6025584,
+            51.3125298
+          ],
+          [
+            -0.5990209,
+            51.3123167
+          ],
+          [
+            -0.5958034,
+            51.312431
+          ],
+          [
+            -0.5876386,
+            51.3138526
+          ],
+          [
+            -0.5804496,
+            51.313397
+          ],
+          [
+            -0.5746917,
+            51.3139925
+          ],
+          [
+            -0.5720138,
+            51.3165946
+          ],
+          [
+            -0.5690337,
+            51.3173675
+          ],
+          [
+            -0.562726,
+            51.317998
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5555549,
+            51.3193333
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5597547,
+            51.3149068
+          ],
+          [
+            -0.56107,
+            51.310031
+          ],
+          [
+            -0.5580656,
+            51.3079079
+          ],
+          [
+            -0.5544364,
+            51.3060647
+          ],
+          [
+            -0.5540373,
+            51.3027866
+          ],
+          [
+            -0.5578222,
+            51.3024016
+          ],
+          [
+            -0.5614534,
+            51.2991281
+          ],
+          [
+            -0.5640277,
+            51.2961562
+          ],
+          [
+            -0.5742741,
+            51.2885749
+          ],
+          [
+            -0.5727,
+            51.279195
+          ],
+          [
+            -0.575782,
+            51.267623
+          ],
+          [
+            -0.5736759,
+            51.2648277
+          ],
+          [
+            -0.5727284,
+            51.2611742
+          ],
+          [
+            -0.5686714,
+            51.2584359
+          ],
+          [
+            -0.5731116,
+            51.2566647
+          ],
+          [
+            -0.5720251,
+            51.2533422
+          ],
+          [
+            -0.5714459,
+            51.2521481
+          ],
+          [
+            -0.5715919,
+            51.2455854
+          ],
+          [
+            -0.571326,
+            51.242624
+          ],
+          [
+            -0.5719748,
+            51.2369214
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Pembroke Broadway",
+        "atcoCode": "40004403100C",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.745469,
+          51.33659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Knoll Road",
+        "atcoCode": "40004403101B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7434323,
+          51.3386746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Portesbery Hill Drive",
+        "atcoCode": "40004403064B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.737654,
+          51.342048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Knightsbridge Road",
+        "atcoCode": "40004403063B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7330699,
+          51.3432569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Middleton Road",
+        "atcoCode": "40004403062B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7262279,
+          51.345089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Fire Station",
+        "atcoCode": "40004403061B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.720394,
+          51.346815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Little Paddock",
+        "atcoCode": "40004403060A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7154078,
+          51.3484689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Pennyhill Park",
+        "atcoCode": "40004403059A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.707721,
+          51.351694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Waterers Way",
+        "atcoCode": "40004403058A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6988362,
+          51.3566128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bagshot Square",
+        "atcoCode": "40004403057A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6932304,
+          51.3613163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bagshot Green",
+        "atcoCode": "40004403056A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6863888,
+          51.3604754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Avenue",
+        "atcoCode": "40004403052A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6738028,
+          51.3536434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lovells Close",
+        "atcoCode": "40004403051A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.670274,
+          51.3530099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "War Memorial",
+        "atcoCode": "40004403050A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6642755,
+          51.3508825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Blackstroud Lane West",
+        "atcoCode": "40004403049A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.658085,
+          51.3474846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Gordon's School",
+        "atcoCode": "40004403048A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.649085,
+          51.3434696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Inn",
+        "atcoCode": "40004403047A",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.644099,
+          51.340211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Fellow Green",
+        "atcoCode": "40004403045A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6394026,
+          51.3363705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004403043B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.638784,
+          51.330096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hen and Chickens",
+        "atcoCode": "40004403042A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.638919,
+          51.327489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Arethusa Way",
+        "atcoCode": "40004403041B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6369318,
+          51.3248047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queens Road",
+        "atcoCode": "40004403040B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6343071,
+          51.3232994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Foxleigh Grange",
+        "atcoCode": "40004403039B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.630672,
+          51.321045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Limecroft Road",
+        "atcoCode": "40004404090A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6277381,
+          51.3159479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chobham Road",
+        "atcoCode": "40004404599A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6270432,
+          51.3142312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Oak Tree Road",
+        "atcoCode": "40004404088B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6265373,
+          51.3119502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6221229,
+          51.3132292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6227747,
+          51.3144598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6197708,
+          51.3160611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6166395,
+          51.318551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004404911B",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6138328,
+          51.3169261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Northwood Avenue",
+        "atcoCode": "40004404910B",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.613391,
+          51.3139714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queenswood Road",
+        "atcoCode": "40004404123B",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6125524,
+          51.3118033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Surrey",
+        "atcoCode": "40004404597A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088726,
+          51.3124971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Raglan Road",
+        "atcoCode": "40004404125B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6047937,
+          51.3126284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Crematorium",
+        "atcoCode": "40004404126B",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6025584,
+          51.3125298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Health Centre",
+        "atcoCode": "40004404161B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5990209,
+          51.3123167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Co-op",
+        "atcoCode": "40004404127B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958034,
+          51.312431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "St James Close",
+        "atcoCode": "40004404132B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5876386,
+          51.3138526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "St John's Rise",
+        "atcoCode": "40004404133B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5804496,
+          51.313397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Triangle",
+        "atcoCode": "40004404134A",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5746917,
+          51.3139925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bridge Barn Lane",
+        "atcoCode": "40004404135A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5720138,
+          51.3165946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Kingsway",
+        "atcoCode": "40004404136A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5690337,
+          51.3173675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church Street West",
+        "atcoCode": "40004412078A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.562726,
+          51.317998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140D",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5555549,
+          51.3193333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "York Road",
+        "atcoCode": "40004404081A",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5597547,
+          51.3149068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Claremont Avenue",
+        "atcoCode": "40004404080A",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.56107,
+          51.310031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Leisure Centre",
+        "atcoCode": "40004404069A",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5580656,
+          51.3079079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Kingfield Green",
+        "atcoCode": "40004404067A",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5544364,
+          51.3060647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Vicarage Road",
+        "atcoCode": "40004404158A",
+        "sequence": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5540373,
+          51.3027866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Apers Avenue",
+        "atcoCode": "40004404066A",
+        "sequence": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5578222,
+          51.3024016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Westfield Common",
+        "atcoCode": "40004404065A",
+        "sequence": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5614534,
+          51.2991281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cricket Pitch",
+        "atcoCode": "40004404064A",
+        "sequence": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5640277,
+          51.2961562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Maybourne Rise",
+        "atcoCode": "40004404071B",
+        "sequence": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5742741,
+          51.2885749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Whitmoor Lane",
+        "atcoCode": "40004404070B",
+        "sequence": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5727,
+          51.279195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stringer's Avenue",
+        "atcoCode": "40004407197B",
+        "sequence": 59
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575782,
+          51.267623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "White House Lane",
+        "atcoCode": "40004407198B",
+        "sequence": 60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5736759,
+          51.2648277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woodlands Road",
+        "atcoCode": "40004407202A",
+        "sequence": 61
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5727284,
+          51.2611742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Parrot Court",
+        "atcoCode": "40004407210B",
+        "sequence": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5686714,
+          51.2584359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Old Farm Road",
+        "atcoCode": "40004407211B",
+        "sequence": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5731116,
+          51.2566647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004407149A",
+        "sequence": 64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5720251,
+          51.2533422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213B",
+        "sequence": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5714459,
+          51.2521481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214B",
+        "sequence": 66
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5715919,
+          51.2455854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215B",
+        "sequence": 67
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571326,
+          51.242624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326A",
+        "sequence": 68
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5719748,
+          51.2369214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 69
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760384,
+            51.2375374
+          ],
+          [
+            -0.5713778,
+            51.2418599
+          ],
+          [
+            -0.5717538,
+            51.2449849
+          ],
+          [
+            -0.571633,
+            51.252088
+          ],
+          [
+            -0.5724267,
+            51.2533291
+          ],
+          [
+            -0.5724145,
+            51.2569619
+          ],
+          [
+            -0.568545,
+            51.2588121
+          ],
+          [
+            -0.5728326,
+            51.2610496
+          ],
+          [
+            -0.5760896,
+            51.2683551
+          ],
+          [
+            -0.5729796,
+            51.2794409
+          ],
+          [
+            -0.573951,
+            51.2892814
+          ],
+          [
+            -0.5638281,
+            51.2965764
+          ],
+          [
+            -0.5614551,
+            51.2995328
+          ],
+          [
+            -0.5580482,
+            51.3025123
+          ],
+          [
+            -0.552896,
+            51.30295
+          ],
+          [
+            -0.5545542,
+            51.3059673
+          ],
+          [
+            -0.558432,
+            51.3076607
+          ],
+          [
+            -0.5635515,
+            51.3100346
+          ],
+          [
+            -0.560142,
+            51.314453
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5559911,
+            51.3191498
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5679621,
+            51.3172196
+          ],
+          [
+            -0.572949,
+            51.316049
+          ],
+          [
+            -0.5744158,
+            51.314097
+          ],
+          [
+            -0.580267,
+            51.3132689
+          ],
+          [
+            -0.5884333,
+            51.3136733
+          ],
+          [
+            -0.5957509,
+            51.3122685
+          ],
+          [
+            -0.5991541,
+            51.3121834
+          ],
+          [
+            -0.6056281,
+            51.3125574
+          ],
+          [
+            -0.6088911,
+            51.3123624
+          ],
+          [
+            -0.6130465,
+            51.3115934
+          ],
+          [
+            -0.6135926,
+            51.3139468
+          ],
+          [
+            -0.6142764,
+            51.317444
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6267408,
+            51.3118627
+          ],
+          [
+            -0.6272998,
+            51.3142881
+          ],
+          [
+            -0.6281691,
+            51.3164115
+          ],
+          [
+            -0.630803,
+            51.320948
+          ],
+          [
+            -0.634835,
+            51.323405
+          ],
+          [
+            -0.6374837,
+            51.3250719
+          ],
+          [
+            -0.6391165,
+            51.3276087
+          ],
+          [
+            -0.6389793,
+            51.3303048
+          ],
+          [
+            -0.641029,
+            51.337702
+          ],
+          [
+            -0.644794,
+            51.340488
+          ],
+          [
+            -0.6517233,
+            51.34457
+          ],
+          [
+            -0.6581177,
+            51.3473501
+          ],
+          [
+            -0.6649375,
+            51.3513307
+          ],
+          [
+            -0.6695206,
+            51.3527406
+          ],
+          [
+            -0.6753082,
+            51.3537324
+          ],
+          [
+            -0.6878872,
+            51.3608159
+          ],
+          [
+            -0.6927251,
+            51.3614095
+          ],
+          [
+            -0.7001188,
+            51.35544
+          ],
+          [
+            -0.7060682,
+            51.3522507
+          ],
+          [
+            -0.7164854,
+            51.3479322
+          ],
+          [
+            -0.7206458,
+            51.3465209
+          ],
+          [
+            -0.7270868,
+            51.3446668
+          ],
+          [
+            -0.7334934,
+            51.3430007
+          ],
+          [
+            -0.7379478,
+            51.3418258
+          ],
+          [
+            -0.7431734,
+            51.3386898
+          ],
+          [
+            -0.7445669,
+            51.3365556
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985G",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760384,
+          51.2375374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5713778,
+          51.2418599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5717538,
+          51.2449849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571633,
+          51.252088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004407526A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724267,
+          51.2533291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Old Farm Road",
+        "atcoCode": "40004407211A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724145,
+          51.2569619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Parrot Court",
+        "atcoCode": "40004407210A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.568545,
+          51.2588121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Woodlands Road",
+        "atcoCode": "40004407202B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5728326,
+          51.2610496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Stringer's Avenue",
+        "atcoCode": "40004407197A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760896,
+          51.2683551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Whitmoor Lane",
+        "atcoCode": "40004404070A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5729796,
+          51.2794409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Maybourne Rise",
+        "atcoCode": "40004404071A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.573951,
+          51.2892814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Cricket Pitch",
+        "atcoCode": "40004404064B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5638281,
+          51.2965764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Westfield Common",
+        "atcoCode": "40004404065B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5614551,
+          51.2995328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Apers Avenue",
+        "atcoCode": "40004404066B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5580482,
+          51.3025123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Vicarage Road",
+        "atcoCode": "40004404158B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.552896,
+          51.30295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Kingfield Green",
+        "atcoCode": "40004404067B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5545542,
+          51.3059673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Leisure Centre",
+        "atcoCode": "40004404069B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.558432,
+          51.3076607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Midhope Road",
+        "atcoCode": "40004404141A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5635515,
+          51.3100346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "York Road",
+        "atcoCode": "40004404081B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.560142,
+          51.314453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5559911,
+          51.3191498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Kingsway",
+        "atcoCode": "40004404136B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5679621,
+          51.3172196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Bridge Barn Lane",
+        "atcoCode": "40004404135B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.572949,
+          51.316049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "The Triangle",
+        "atcoCode": "40004404134B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5744158,
+          51.314097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "St John's Rise",
+        "atcoCode": "40004404133A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.580267,
+          51.3132689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "St James Close",
+        "atcoCode": "40004404132A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5884333,
+          51.3136733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Co-op",
+        "atcoCode": "40004404127A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5957509,
+          51.3122685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Health Centre",
+        "atcoCode": "40004404161A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5991541,
+          51.3121834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Raglan Road",
+        "atcoCode": "40004404125A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6056281,
+          51.3125574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "The Surrey",
+        "atcoCode": "40004404124A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088911,
+          51.3123624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Queenswood Road",
+        "atcoCode": "40004404123A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6130465,
+          51.3115934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Northwood Avenue",
+        "atcoCode": "40004404910A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135926,
+          51.3139468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004404911A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6142764,
+          51.317444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Oak Tree Road",
+        "atcoCode": "40004404088A",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6267408,
+          51.3118627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Chobham Road",
+        "atcoCode": "40004404599B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6272998,
+          51.3142881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Limecroft Road",
+        "atcoCode": "40004404090B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6281691,
+          51.3164115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Foxleigh Grange",
+        "atcoCode": "40004403039A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.630803,
+          51.320948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Queens Road",
+        "atcoCode": "40004403040A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.634835,
+          51.323405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Arethusa Way",
+        "atcoCode": "40004403041A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6374837,
+          51.3250719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Hen and Chickens",
+        "atcoCode": "40004403042B",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6391165,
+          51.3276087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004403043A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6389793,
+          51.3303048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Fellow Green",
+        "atcoCode": "40004403045B",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641029,
+          51.337702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "The Inn",
+        "atcoCode": "40004403047B",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.644794,
+          51.340488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Gordon's School",
+        "atcoCode": "40004403048B",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6517233,
+          51.34457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Blackstroud Lane West",
+        "atcoCode": "40004403049B",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6581177,
+          51.3473501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "War Memorial",
+        "atcoCode": "40004403050B",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6649375,
+          51.3513307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Lovells Close",
+        "atcoCode": "40004403051B",
+        "sequence": 53
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6695206,
+          51.3527406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "The Avenue",
+        "atcoCode": "40004403052B",
+        "sequence": 54
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6753082,
+          51.3537324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Bagshot Green",
+        "atcoCode": "40004403056B",
+        "sequence": 55
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6878872,
+          51.3608159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Bagshot Square",
+        "atcoCode": "40004403057B",
+        "sequence": 56
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6927251,
+          51.3614095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Waterers Way",
+        "atcoCode": "40004403058B",
+        "sequence": 57
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7001188,
+          51.35544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Pennyhill Park",
+        "atcoCode": "40004403059B",
+        "sequence": 58
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7060682,
+          51.3522507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Little Paddock",
+        "atcoCode": "40004403060G",
+        "sequence": 59
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7164854,
+          51.3479322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Fire Station",
+        "atcoCode": "40004403061A",
+        "sequence": 60
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7206458,
+          51.3465209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Middleton Road",
+        "atcoCode": "40004403062A",
+        "sequence": 61
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7270868,
+          51.3446668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Knightsbridge Road",
+        "atcoCode": "40004403063A",
+        "sequence": 62
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7334934,
+          51.3430007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Portesbery Hill Drive",
+        "atcoCode": "40004403064A",
+        "sequence": 63
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7379478,
+          51.3418258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Knoll Road",
+        "atcoCode": "40004403101A",
+        "sequence": 64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7431734,
+          51.3386898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Camberley Station",
+        "kind": "stop",
+        "name": "Pembroke Broadway",
+        "atcoCode": "40004403100D",
+        "sequence": 65
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7445669,
+          51.3365556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760384,
+            51.2375374
+          ],
+          [
+            -0.5713778,
+            51.2418599
+          ],
+          [
+            -0.5717538,
+            51.2449849
+          ],
+          [
+            -0.571633,
+            51.252088
+          ],
+          [
+            -0.5724267,
+            51.2533291
+          ],
+          [
+            -0.5724145,
+            51.2569619
+          ],
+          [
+            -0.568545,
+            51.2588121
+          ],
+          [
+            -0.5728326,
+            51.2610496
+          ],
+          [
+            -0.5760896,
+            51.2683551
+          ],
+          [
+            -0.5729796,
+            51.2794409
+          ],
+          [
+            -0.573951,
+            51.2892814
+          ],
+          [
+            -0.5638281,
+            51.2965764
+          ],
+          [
+            -0.5614551,
+            51.2995328
+          ],
+          [
+            -0.5580482,
+            51.3025123
+          ],
+          [
+            -0.552896,
+            51.30295
+          ],
+          [
+            -0.5545542,
+            51.3059673
+          ],
+          [
+            -0.558432,
+            51.3076607
+          ],
+          [
+            -0.5635515,
+            51.3100346
+          ],
+          [
+            -0.560142,
+            51.314453
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5559911,
+            51.3191498
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5679621,
+            51.3172196
+          ],
+          [
+            -0.572949,
+            51.316049
+          ],
+          [
+            -0.5744158,
+            51.314097
+          ],
+          [
+            -0.580267,
+            51.3132689
+          ],
+          [
+            -0.5884333,
+            51.3136733
+          ],
+          [
+            -0.5957509,
+            51.3122685
+          ],
+          [
+            -0.5991541,
+            51.3121834
+          ],
+          [
+            -0.6056281,
+            51.3125574
+          ],
+          [
+            -0.6088911,
+            51.3123624
+          ],
+          [
+            -0.6130465,
+            51.3115934
+          ],
+          [
+            -0.6135926,
+            51.3139468
+          ],
+          [
+            -0.6142764,
+            51.317444
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ],
+          [
+            -0.6267408,
+            51.3118627
+          ],
+          [
+            -0.6272998,
+            51.3142881
+          ],
+          [
+            -0.6281691,
+            51.3164115
+          ],
+          [
+            -0.630803,
+            51.320948
+          ],
+          [
+            -0.634835,
+            51.323405
+          ],
+          [
+            -0.6374837,
+            51.3250719
+          ],
+          [
+            -0.6391165,
+            51.3276087
+          ],
+          [
+            -0.6389793,
+            51.3303048
+          ],
+          [
+            -0.641029,
+            51.337702
+          ],
+          [
+            -0.644794,
+            51.340488
+          ],
+          [
+            -0.6517233,
+            51.34457
+          ],
+          [
+            -0.6581177,
+            51.3473501
+          ],
+          [
+            -0.6649375,
+            51.3513307
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985G",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760384,
+          51.2375374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5713778,
+          51.2418599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5717538,
+          51.2449849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571633,
+          51.252088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004407526A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724267,
+          51.2533291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Old Farm Road",
+        "atcoCode": "40004407211A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724145,
+          51.2569619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Parrot Court",
+        "atcoCode": "40004407210A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.568545,
+          51.2588121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Woodlands Road",
+        "atcoCode": "40004407202B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5728326,
+          51.2610496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Stringer's Avenue",
+        "atcoCode": "40004407197A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760896,
+          51.2683551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Whitmoor Lane",
+        "atcoCode": "40004404070A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5729796,
+          51.2794409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Maybourne Rise",
+        "atcoCode": "40004404071A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.573951,
+          51.2892814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Cricket Pitch",
+        "atcoCode": "40004404064B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5638281,
+          51.2965764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Westfield Common",
+        "atcoCode": "40004404065B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5614551,
+          51.2995328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Apers Avenue",
+        "atcoCode": "40004404066B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5580482,
+          51.3025123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Vicarage Road",
+        "atcoCode": "40004404158B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.552896,
+          51.30295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Kingfield Green",
+        "atcoCode": "40004404067B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5545542,
+          51.3059673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Leisure Centre",
+        "atcoCode": "40004404069B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.558432,
+          51.3076607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Midhope Road",
+        "atcoCode": "40004404141A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5635515,
+          51.3100346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "York Road",
+        "atcoCode": "40004404081B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.560142,
+          51.314453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5559911,
+          51.3191498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Kingsway",
+        "atcoCode": "40004404136B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5679621,
+          51.3172196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Bridge Barn Lane",
+        "atcoCode": "40004404135B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.572949,
+          51.316049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "The Triangle",
+        "atcoCode": "40004404134B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5744158,
+          51.314097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "St John's Rise",
+        "atcoCode": "40004404133A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.580267,
+          51.3132689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "St James Close",
+        "atcoCode": "40004404132A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5884333,
+          51.3136733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Co-op",
+        "atcoCode": "40004404127A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5957509,
+          51.3122685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Health Centre",
+        "atcoCode": "40004404161A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5991541,
+          51.3121834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Raglan Road",
+        "atcoCode": "40004404125A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6056281,
+          51.3125574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "The Surrey",
+        "atcoCode": "40004404124A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088911,
+          51.3123624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Queenswood Road",
+        "atcoCode": "40004404123A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6130465,
+          51.3115934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Northwood Avenue",
+        "atcoCode": "40004404910A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135926,
+          51.3139468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004404911A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6142764,
+          51.317444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Oak Tree Road",
+        "atcoCode": "40004404088A",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6267408,
+          51.3118627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Chobham Road",
+        "atcoCode": "40004404599B",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6272998,
+          51.3142881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Limecroft Road",
+        "atcoCode": "40004404090B",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6281691,
+          51.3164115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Foxleigh Grange",
+        "atcoCode": "40004403039A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.630803,
+          51.320948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Queens Road",
+        "atcoCode": "40004403040A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.634835,
+          51.323405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Arethusa Way",
+        "atcoCode": "40004403041A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6374837,
+          51.3250719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Hen and Chickens",
+        "atcoCode": "40004403042B",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6391165,
+          51.3276087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004403043A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6389793,
+          51.3303048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Fellow Green",
+        "atcoCode": "40004403045B",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.641029,
+          51.337702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "The Inn",
+        "atcoCode": "40004403047B",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.644794,
+          51.340488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Gordon's School",
+        "atcoCode": "40004403048B",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6517233,
+          51.34457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "Blackstroud Lane West",
+        "atcoCode": "40004403049B",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6581177,
+          51.3473501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Lightwater War Memorial",
+        "kind": "stop",
+        "name": "War Memorial",
+        "atcoCode": "40004403050B",
+        "sequence": 52
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6649375,
+          51.3513307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760384,
+            51.2375374
+          ],
+          [
+            -0.5713778,
+            51.2418599
+          ],
+          [
+            -0.5717538,
+            51.2449849
+          ],
+          [
+            -0.571633,
+            51.252088
+          ],
+          [
+            -0.5724267,
+            51.2533291
+          ],
+          [
+            -0.5724145,
+            51.2569619
+          ],
+          [
+            -0.568545,
+            51.2588121
+          ],
+          [
+            -0.5728326,
+            51.2610496
+          ],
+          [
+            -0.5760896,
+            51.2683551
+          ],
+          [
+            -0.5729796,
+            51.2794409
+          ],
+          [
+            -0.573951,
+            51.2892814
+          ],
+          [
+            -0.5638281,
+            51.2965764
+          ],
+          [
+            -0.5614551,
+            51.2995328
+          ],
+          [
+            -0.5580482,
+            51.3025123
+          ],
+          [
+            -0.552896,
+            51.30295
+          ],
+          [
+            -0.5545542,
+            51.3059673
+          ],
+          [
+            -0.558432,
+            51.3076607
+          ],
+          [
+            -0.5635515,
+            51.3100346
+          ],
+          [
+            -0.560142,
+            51.314453
+          ],
+          [
+            -0.5601039,
+            51.3211698
+          ],
+          [
+            -0.5538344,
+            51.3224774
+          ],
+          [
+            -0.5559911,
+            51.3191498
+          ],
+          [
+            -0.5601284,
+            51.3176361
+          ],
+          [
+            -0.5679621,
+            51.3172196
+          ],
+          [
+            -0.572949,
+            51.316049
+          ],
+          [
+            -0.5744158,
+            51.314097
+          ],
+          [
+            -0.580267,
+            51.3132689
+          ],
+          [
+            -0.5884333,
+            51.3136733
+          ],
+          [
+            -0.5957509,
+            51.3122685
+          ],
+          [
+            -0.5991541,
+            51.3121834
+          ],
+          [
+            -0.6056281,
+            51.3125574
+          ],
+          [
+            -0.6088911,
+            51.3123624
+          ],
+          [
+            -0.6130465,
+            51.3115934
+          ],
+          [
+            -0.6135926,
+            51.3139468
+          ],
+          [
+            -0.6142764,
+            51.317444
+          ],
+          [
+            -0.6160167,
+            51.3187414
+          ],
+          [
+            -0.6190661,
+            51.3165923
+          ],
+          [
+            -0.6228527,
+            51.3142539
+          ],
+          [
+            -0.621849,
+            51.313289
+          ],
+          [
+            -0.6242909,
+            51.311744
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985G",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760384,
+          51.2375374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004407215A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5713778,
+          51.2418599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Guildford College",
+        "atcoCode": "40004407214A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5717538,
+          51.2449849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Stoke Bridges",
+        "atcoCode": "40004407213A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.571633,
+          51.252088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "School Close",
+        "atcoCode": "40004407526A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724267,
+          51.2533291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Old Farm Road",
+        "atcoCode": "40004407211A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724145,
+          51.2569619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Parrot Court",
+        "atcoCode": "40004407210A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.568545,
+          51.2588121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Woodlands Road",
+        "atcoCode": "40004407202B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5728326,
+          51.2610496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Stringer's Avenue",
+        "atcoCode": "40004407197A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760896,
+          51.2683551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Whitmoor Lane",
+        "atcoCode": "40004404070A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5729796,
+          51.2794409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Maybourne Rise",
+        "atcoCode": "40004404071A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.573951,
+          51.2892814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Cricket Pitch",
+        "atcoCode": "40004404064B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5638281,
+          51.2965764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Westfield Common",
+        "atcoCode": "40004404065B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5614551,
+          51.2995328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Apers Avenue",
+        "atcoCode": "40004404066B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5580482,
+          51.3025123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Vicarage Road",
+        "atcoCode": "40004404158B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.552896,
+          51.30295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Kingfield Green",
+        "atcoCode": "40004404067B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5545542,
+          51.3059673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Leisure Centre",
+        "atcoCode": "40004404069B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.558432,
+          51.3076607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Midhope Road",
+        "atcoCode": "40004404141A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5635515,
+          51.3100346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "York Road",
+        "atcoCode": "40004404081B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.560142,
+          51.314453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Town Quay",
+        "atcoCode": "40004406994B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601039,
+          51.3211698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Board School Road",
+        "atcoCode": "40004404138A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5538344,
+          51.3224774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Woking Railway Station",
+        "atcoCode": "40004404140B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5559911,
+          51.3191498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "High Street Link Road",
+        "atcoCode": "40004406977A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5601284,
+          51.3176361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Kingsway",
+        "atcoCode": "40004404136B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5679621,
+          51.3172196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Bridge Barn Lane",
+        "atcoCode": "40004404135B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.572949,
+          51.316049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "The Triangle",
+        "atcoCode": "40004404134B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5744158,
+          51.314097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "St John's Rise",
+        "atcoCode": "40004404133A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.580267,
+          51.3132689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "St James Close",
+        "atcoCode": "40004404132A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5884333,
+          51.3136733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Co-op",
+        "atcoCode": "40004404127A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5957509,
+          51.3122685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Health Centre",
+        "atcoCode": "40004404161A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5991541,
+          51.3121834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Raglan Road",
+        "atcoCode": "40004404125A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6056281,
+          51.3125574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "The Surrey",
+        "atcoCode": "40004404124A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6088911,
+          51.3123624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Queenswood Road",
+        "atcoCode": "40004404123A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6130465,
+          51.3115934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Northwood Avenue",
+        "atcoCode": "40004404910A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6135926,
+          51.3139468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Queen's Road",
+        "atcoCode": "40004404911A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6142764,
+          51.317444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Shops",
+        "atcoCode": "40004404093B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6160167,
+          51.3187414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "The Vyne Health Centre",
+        "atcoCode": "40004404002A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6190661,
+          51.3165923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Alexandra Place",
+        "atcoCode": "40004404254A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228527,
+          51.3142539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Cavell Way",
+        "atcoCode": "40004404598B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.621849,
+          51.313289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "34",
+        "direction": "Knaphill Sainsburys",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004404223A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6242909,
+          51.311744
+        ]
+      }
+    }
+  ]
+}

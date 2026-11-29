@@ -1,0 +1,22 @@
+{
+  "route": "35",
+  "generatedAt": "2026-07-01T19:22:20.576Z",
+  "routeId": "66742",
+  "directions": [
+    {
+      "id": "35-0-woking-station",
+      "name": "Woking Station",
+      "stopCount": 31,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Woking Railway Station"
+    },
+    {
+      "id": "35-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 30,
+      "firstStop": "Woking Railway Station",
+      "lastStop": "Friary Bus Station"
+    }
+  ],
+  "uniqueStopCount": 60
+}

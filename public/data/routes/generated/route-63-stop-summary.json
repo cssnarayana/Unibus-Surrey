@@ -1,0 +1,22 @@
+{
+  "route": "63",
+  "generatedAt": "2026-07-01T19:22:31.922Z",
+  "routeId": "132925",
+  "directions": [
+    {
+      "id": "63-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 58,
+      "firstStop": "Bus Station",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "63-0-horsham-bus-station",
+      "name": "Horsham Bus Station",
+      "stopCount": 56,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Bus Station"
+    }
+  ],
+  "uniqueStopCount": 104
+}

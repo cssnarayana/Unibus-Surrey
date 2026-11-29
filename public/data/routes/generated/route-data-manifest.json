@@ -1,0 +1,82 @@
+﻿{
+    "schemaVersion":  1,
+    "product":  "UniBus UK",
+    "phase":  "Surrey multi-route pilot",
+    "generatedAt":  "2026-06-30T22:38:12.3786786Z",
+    "sourceIndex":  "/data/routes/surrey-routes-index.json",
+    "note":  "Generated route scaffold. Official stops, ATCO codes, coordinates and timetable data will be added in later extraction steps.",
+    "routes":  [
+                   {
+                       "route":  "1",
+                       "nightRoute":  "N1",
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford",
+                       "status":  "active-mvp",
+                       "dataStatus":  "seeded-from-current-mvp",
+                       "file":  "/data/routes/generated/route-1.json"
+                   },
+                   {
+                       "route":  "2",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford",
+                       "status":  "planned",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-2.json"
+                   },
+                   {
+                       "route":  "6",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford",
+                       "status":  "planned",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-6.json"
+                   },
+                   {
+                       "route":  "7",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford",
+                       "status":  "planned",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-7.json"
+                   },
+                   {
+                       "route":  "34",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford / Woking / Camberley",
+                       "status":  "planned",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-34.json"
+                   },
+                   {
+                       "route":  "35",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford / Woking",
+                       "status":  "planned",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-35.json"
+                   },
+                   {
+                       "route":  "20",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Guildford / Aldershot",
+                       "status":  "future",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-20.json"
+                   },
+                   {
+                       "route":  "46",
+                       "nightRoute":  null,
+                       "operator":  "Stagecoach South",
+                       "area":  "Farnham / Godalming / Guildford",
+                       "status":  "future",
+                       "dataStatus":  "awaiting-official-extraction",
+                       "file":  "/data/routes/generated/route-46.json"
+                   }
+               ]
+}

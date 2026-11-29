@@ -1,0 +1,2626 @@
+{
+  "schemaVersion": 1,
+  "route": "46",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Farnham / Godalming / Guildford",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 9,
+  "notes": "Discovered in the live Stagecoach feed. Useful south-west Surrey expansion route.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-46.geojson"
+  },
+  "gtfs": {
+    "routeId": "1517354",
+    "candidateRouteCount": 7,
+    "selectedTripCount": 68,
+    "extractedDirectionCount": 4
+  },
+  "directions": [
+    {
+      "id": "46-1-guildford-bus-station",
+      "directionId": "1",
+      "name": "Guildford Bus Station",
+      "representativeTripId": "VJ11dc95aaf6e2b2feb70295afba6c8d20d7b22a71",
+      "stopCount": 52,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004411356A",
+          "naptanCode": "surgjdmt",
+          "name": "Union Road",
+          "lat": 51.2133709,
+          "lon": -0.7968414,
+          "arrivalTime": "09:35:00",
+          "departureTime": "09:35:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004411337B",
+          "naptanCode": "surdwmpd",
+          "name": "Alfred Road",
+          "lat": 51.208756,
+          "lon": -0.7957878,
+          "arrivalTime": "09:36:00",
+          "departureTime": "09:36:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004411336B",
+          "naptanCode": "surdwmjw",
+          "name": "Sheephouse",
+          "lat": 51.206229,
+          "lon": -0.793978,
+          "arrivalTime": "09:37:00",
+          "departureTime": "09:37:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004411804I",
+          "naptanCode": "surgjwgm",
+          "name": "Great Austins",
+          "lat": 51.2058091,
+          "lon": -0.789065,
+          "arrivalTime": "09:39:00",
+          "departureTime": "09:39:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004411924A",
+          "naptanCode": "surgmpjp",
+          "name": "Waverley Lane",
+          "lat": 51.210815,
+          "lon": -0.7844527,
+          "arrivalTime": "09:40:00",
+          "departureTime": "09:40:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004411499B",
+          "naptanCode": "surgjpmt",
+          "name": "Abbot's Ride Turn",
+          "lat": 51.2093642,
+          "lon": -0.7772613,
+          "arrivalTime": "09:41:00",
+          "departureTime": "09:41:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004411278A",
+          "naptanCode": "surdwgtp",
+          "name": "Waverley Abbey",
+          "lat": 51.2027348,
+          "lon": -0.7548924,
+          "arrivalTime": "09:44:00",
+          "departureTime": "09:44:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004411811B",
+          "naptanCode": "surgmajm",
+          "name": "Charles Hill",
+          "lat": 51.1940704,
+          "lon": -0.7376661,
+          "arrivalTime": "09:47:00",
+          "departureTime": "09:47:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004411202A",
+          "naptanCode": "surdwagt",
+          "name": "Elstead Green",
+          "lat": 51.1848162,
+          "lon": -0.7038505,
+          "arrivalTime": "09:52:00",
+          "departureTime": "09:52:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004411201A",
+          "naptanCode": "surdwagm",
+          "name": "Church",
+          "lat": 51.1823464,
+          "lon": -0.7081978,
+          "arrivalTime": "09:53:00",
+          "departureTime": "09:53:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004411200A",
+          "naptanCode": "surgpdwd",
+          "name": "Post Office",
+          "lat": 51.1793292,
+          "lon": -0.709398,
+          "arrivalTime": "09:53:00",
+          "departureTime": "09:53:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004411199A",
+          "naptanCode": "surgpdtw",
+          "name": "Beacon View Road",
+          "lat": 51.1777071,
+          "lon": -0.7107166,
+          "arrivalTime": "09:54:00",
+          "departureTime": "09:54:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004411086A",
+          "naptanCode": "surdtmap",
+          "name": "Cockhill",
+          "lat": 51.1715296,
+          "lon": -0.7140072,
+          "arrivalTime": "09:55:00",
+          "departureTime": "09:55:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004411199B",
+          "naptanCode": "surdwagd",
+          "name": "Beacon View Road",
+          "lat": 51.1775052,
+          "lon": -0.7111657,
+          "arrivalTime": "09:57:00",
+          "departureTime": "09:57:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004411200B",
+          "naptanCode": "surdwagj",
+          "name": "Post Office",
+          "lat": 51.1793317,
+          "lon": -0.7096269,
+          "arrivalTime": "09:57:00",
+          "departureTime": "09:57:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004411201B",
+          "naptanCode": "surdwagp",
+          "name": "Church",
+          "lat": 51.182822,
+          "lon": -0.708056,
+          "arrivalTime": "09:59:00",
+          "departureTime": "09:59:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004411203B",
+          "naptanCode": "surdwaja",
+          "name": "Elstead Green",
+          "lat": 51.1850802,
+          "lon": -0.7025124,
+          "arrivalTime": "10:00:00",
+          "departureTime": "10:00:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004411204B",
+          "naptanCode": "surdwajm",
+          "name": "Hookley Lane",
+          "lat": 51.1840189,
+          "lon": -0.6968332,
+          "arrivalTime": "10:01:00",
+          "departureTime": "10:01:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004407001A",
+          "naptanCode": "suramgjw",
+          "name": "Post Office",
+          "lat": 51.1998368,
+          "lon": -0.6633666,
+          "arrivalTime": "10:10:00",
+          "departureTime": "10:10:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407004B",
+          "naptanCode": "suramgmd",
+          "name": "Quarry Road",
+          "lat": 51.1991196,
+          "lon": -0.6416889,
+          "arrivalTime": "10:15:00",
+          "departureTime": "10:15:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004411264B",
+          "naptanCode": "surdwgja",
+          "name": "Stag Hill Motors",
+          "lat": 51.2007829,
+          "lon": -0.6308619,
+          "arrivalTime": "10:18:00",
+          "departureTime": "10:18:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004411521A",
+          "naptanCode": "surgjtag",
+          "name": "Charterhouse School",
+          "lat": 51.198877,
+          "lon": -0.621958,
+          "arrivalTime": "10:20:00",
+          "departureTime": "10:20:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004411261B",
+          "naptanCode": "surdwgdm",
+          "name": "Chapel Fields",
+          "lat": 51.197599,
+          "lon": -0.61948,
+          "arrivalTime": "10:21:00",
+          "departureTime": "10:21:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004411260A",
+          "naptanCode": "surdwgda",
+          "name": "Peperharow Road",
+          "lat": 51.1922663,
+          "lon": -0.6162739,
+          "arrivalTime": "10:23:00",
+          "departureTime": "10:23:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004411557B",
+          "naptanCode": "surgjtja",
+          "name": "Borough Road",
+          "lat": 51.1874383,
+          "lon": -0.6163613,
+          "arrivalTime": "10:25:00",
+          "departureTime": "10:25:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004411472B",
+          "naptanCode": "surgjpda",
+          "name": "Godalming Railway Station",
+          "lat": 51.186097,
+          "lon": -0.6170024,
+          "arrivalTime": "10:26:00",
+          "departureTime": "10:26:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004411414A",
+          "naptanCode": "surgjmjm",
+          "name": "Flambard Way",
+          "lat": 51.1845231,
+          "lon": -0.6162196,
+          "arrivalTime": "10:27:00",
+          "departureTime": "10:27:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004411009A",
+          "naptanCode": "surdtdwg",
+          "name": "Bridge Street",
+          "lat": 51.185963,
+          "lon": -0.610403,
+          "arrivalTime": "10:29:00",
+          "departureTime": "10:29:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004411246A",
+          "naptanCode": "surdwdpg",
+          "name": "Borough Hall",
+          "lat": 51.1869567,
+          "lon": -0.6091066,
+          "arrivalTime": "10:29:00",
+          "departureTime": "10:29:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004411010B",
+          "naptanCode": "surdtdwm",
+          "name": "Old Station Way",
+          "lat": 51.190017,
+          "lon": -0.6078,
+          "arrivalTime": "10:30:00",
+          "departureTime": "10:30:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004411252A",
+          "naptanCode": "surgpdmt",
+          "name": "Filmer Grove",
+          "lat": 51.191123,
+          "lon": -0.609486,
+          "arrivalTime": "10:31:00",
+          "departureTime": "10:31:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004411253A",
+          "naptanCode": "surdwdwd",
+          "name": "Nightingale Road",
+          "lat": 51.195892,
+          "lon": -0.608036,
+          "arrivalTime": "10:33:00",
+          "departureTime": "10:33:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004411254B",
+          "naptanCode": "surdwdwm",
+          "name": "Farncombe Hill",
+          "lat": 51.1975079,
+          "lon": -0.61012,
+          "arrivalTime": "10:34:00",
+          "departureTime": "10:34:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004411255B",
+          "naptanCode": "surgpapa",
+          "name": "Shops",
+          "lat": 51.2001035,
+          "lon": -0.6128759,
+          "arrivalTime": "10:35:00",
+          "departureTime": "10:35:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004411256B",
+          "naptanCode": "surdwgad",
+          "name": "Oak Mead",
+          "lat": 51.2014727,
+          "lon": -0.6138368,
+          "arrivalTime": "10:35:00",
+          "departureTime": "10:35:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004411257A",
+          "naptanCode": "surdwgag",
+          "name": "Loseley Road",
+          "lat": 51.2020304,
+          "lon": -0.6108141,
+          "arrivalTime": "10:36:00",
+          "departureTime": "10:36:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004411546A",
+          "naptanCode": "surgjtdw",
+          "name": "Spring Grove",
+          "lat": 51.202816,
+          "lon": -0.608057,
+          "arrivalTime": "10:37:00",
+          "departureTime": "10:37:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004411259B",
+          "naptanCode": "surdwgaw",
+          "name": "Loseley Fields School",
+          "lat": 51.206262,
+          "lon": -0.6120038,
+          "arrivalTime": "10:38:00",
+          "departureTime": "10:38:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "40004407029B",
+          "naptanCode": "suramjdw",
+          "name": "Withies Lane",
+          "lat": 51.2104513,
+          "lon": -0.6217992,
+          "arrivalTime": "10:40:00",
+          "departureTime": "10:40:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "40004407030B",
+          "naptanCode": "suramjgd",
+          "name": "Polsted Lane",
+          "lat": 51.2121292,
+          "lon": -0.6260729,
+          "arrivalTime": "10:41:00",
+          "departureTime": "10:41:00"
+        },
+        {
+          "sequence": 40,
+          "atcoCode": "40004407031B",
+          "naptanCode": "suramjgm",
+          "name": "Village Hall",
+          "lat": 51.2129358,
+          "lon": -0.6304443,
+          "arrivalTime": "10:42:00",
+          "departureTime": "10:42:00"
+        },
+        {
+          "sequence": 41,
+          "atcoCode": "40004407032B",
+          "naptanCode": "suramjgt",
+          "name": "Church",
+          "lat": 51.2145784,
+          "lon": -0.6340323,
+          "arrivalTime": "10:43:00",
+          "departureTime": "10:43:00"
+        },
+        {
+          "sequence": 42,
+          "atcoCode": "40004407033B",
+          "naptanCode": "suramjma",
+          "name": "Down Lane",
+          "lat": 51.2178824,
+          "lon": -0.635123,
+          "arrivalTime": "10:44:00",
+          "departureTime": "10:44:00"
+        },
+        {
+          "sequence": 43,
+          "atcoCode": "40004406953A",
+          "naptanCode": "surgtgtj",
+          "name": "Watts Gallery",
+          "lat": 51.2210622,
+          "lon": -0.6302032,
+          "arrivalTime": "10:46:00",
+          "departureTime": "10:46:00"
+        },
+        {
+          "sequence": 44,
+          "atcoCode": "40004407344A",
+          "naptanCode": "suratdgt",
+          "name": "Down Lane",
+          "lat": 51.228539,
+          "lon": -0.616834,
+          "arrivalTime": "10:49:00",
+          "departureTime": "10:49:00"
+        },
+        {
+          "sequence": 45,
+          "atcoCode": "40004407047A",
+          "naptanCode": "suramjwp",
+          "name": "High View Road",
+          "lat": 51.2301248,
+          "lon": -0.6056859,
+          "arrivalTime": "10:51:00",
+          "departureTime": "10:51:00"
+        },
+        {
+          "sequence": 46,
+          "atcoCode": "40004407048A",
+          "naptanCode": "surampad",
+          "name": "The Drive",
+          "lat": 51.2323754,
+          "lon": -0.5953624,
+          "arrivalTime": "10:53:00",
+          "departureTime": "10:53:00"
+        },
+        {
+          "sequence": 47,
+          "atcoCode": "40004407049A",
+          "naptanCode": "surampaj",
+          "name": "Friar's Gate",
+          "lat": 51.233149,
+          "lon": -0.592403,
+          "arrivalTime": "10:53:00",
+          "departureTime": "10:53:00"
+        },
+        {
+          "sequence": 48,
+          "atcoCode": "40004407050A",
+          "naptanCode": "surampap",
+          "name": "Wodeland Avenue top",
+          "lat": 51.2339118,
+          "lon": -0.5892709,
+          "arrivalTime": "10:54:00",
+          "departureTime": "10:54:00"
+        },
+        {
+          "sequence": 49,
+          "atcoCode": "40004407051A",
+          "naptanCode": "surampaw",
+          "name": "Farnham Road Hospital",
+          "lat": 51.2346377,
+          "lon": -0.5860831,
+          "arrivalTime": "10:55:00",
+          "departureTime": "10:55:00"
+        },
+        {
+          "sequence": 50,
+          "atcoCode": "40004407139A",
+          "naptanCode": "surapapt",
+          "name": "Guildford Railway Station",
+          "lat": 51.2359542,
+          "lon": -0.5804419,
+          "arrivalTime": "10:56:00",
+          "departureTime": "10:56:00"
+        },
+        {
+          "sequence": 51,
+          "atcoCode": "40004407400B",
+          "naptanCode": "surgmwjm",
+          "name": "Friary Bus Station",
+          "lat": 51.236789,
+          "lon": -0.5758753,
+          "arrivalTime": "10:57:00",
+          "departureTime": "10:57:00"
+        }
+      ]
+    },
+    {
+      "id": "46-0-farnham-union-road",
+      "directionId": "0",
+      "name": "Farnham Union Road",
+      "representativeTripId": "VJ4e0c00ff3175b553dbb7ced39925d98ac9687918",
+      "stopCount": 51,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985F",
+          "naptanCode": "surawjgw",
+          "name": "Friary Bus Station",
+          "lat": 51.2374833,
+          "lon": -0.5760257,
+          "arrivalTime": "12:05:00",
+          "departureTime": "12:05:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407139B",
+          "naptanCode": "surapapw",
+          "name": "Guildford Railway Station",
+          "lat": 51.2356448,
+          "lon": -0.5808812,
+          "arrivalTime": "12:07:00",
+          "departureTime": "12:07:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407051B",
+          "naptanCode": "surampdg",
+          "name": "Farnham Road Hospital",
+          "lat": 51.2346882,
+          "lon": -0.5850502,
+          "arrivalTime": "12:07:00",
+          "departureTime": "12:07:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407050B",
+          "naptanCode": "surampat",
+          "name": "Wodeland Avenue top",
+          "lat": 51.2336905,
+          "lon": -0.5895642,
+          "arrivalTime": "12:08:00",
+          "departureTime": "12:08:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407049B",
+          "naptanCode": "surampam",
+          "name": "Friar's Gate",
+          "lat": 51.2326687,
+          "lon": -0.5935773,
+          "arrivalTime": "12:09:00",
+          "departureTime": "12:09:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407048B",
+          "naptanCode": "surampag",
+          "name": "The Drive",
+          "lat": 51.231886,
+          "lon": -0.596538,
+          "arrivalTime": "12:09:00",
+          "departureTime": "12:09:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407047B",
+          "naptanCode": "suramjwt",
+          "name": "High View Road",
+          "lat": 51.2299517,
+          "lon": -0.6070088,
+          "arrivalTime": "12:11:00",
+          "departureTime": "12:11:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407542A",
+          "naptanCode": "suratmtm",
+          "name": "Down Lane",
+          "lat": 51.2284128,
+          "lon": -0.6167657,
+          "arrivalTime": "12:12:00",
+          "departureTime": "12:12:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004406953B",
+          "naptanCode": "surgtgtm",
+          "name": "Watts Gallery",
+          "lat": 51.2209878,
+          "lon": -0.6299906,
+          "arrivalTime": "12:15:00",
+          "departureTime": "12:15:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407032A",
+          "naptanCode": "suramjgp",
+          "name": "Church",
+          "lat": 51.2149655,
+          "lon": -0.6340638,
+          "arrivalTime": "12:17:00",
+          "departureTime": "12:17:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407031A",
+          "naptanCode": "suramjgj",
+          "name": "Village Hall",
+          "lat": 51.2130798,
+          "lon": -0.6304543,
+          "arrivalTime": "12:18:00",
+          "departureTime": "12:18:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407030A",
+          "naptanCode": "suramjga",
+          "name": "Polsted Lane",
+          "lat": 51.2121335,
+          "lon": -0.6256719,
+          "arrivalTime": "12:19:00",
+          "departureTime": "12:19:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407029A",
+          "naptanCode": "surgdwtm",
+          "name": "Withies Lane",
+          "lat": 51.210586,
+          "lon": -0.6217809,
+          "arrivalTime": "12:19:00",
+          "departureTime": "12:19:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004411259A",
+          "naptanCode": "surdwgat",
+          "name": "Loseley Fields School",
+          "lat": 51.2060662,
+          "lon": -0.6114228,
+          "arrivalTime": "12:21:00",
+          "departureTime": "12:21:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004411258A",
+          "naptanCode": "surdwgam",
+          "name": "Broad Acres",
+          "lat": 51.2039949,
+          "lon": -0.6088941,
+          "arrivalTime": "12:22:00",
+          "departureTime": "12:22:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004411007A",
+          "naptanCode": "surdtdwa",
+          "name": "Barnes Road",
+          "lat": 51.202871,
+          "lon": -0.6104166,
+          "arrivalTime": "12:23:00",
+          "departureTime": "12:23:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004411257B",
+          "naptanCode": "surdwgaj",
+          "name": "Loseley Road",
+          "lat": 51.2019634,
+          "lon": -0.6119899,
+          "arrivalTime": "12:24:00",
+          "departureTime": "12:24:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004411256A",
+          "naptanCode": "surdwdwt",
+          "name": "Oak Mead",
+          "lat": 51.2014159,
+          "lon": -0.6135951,
+          "arrivalTime": "12:24:00",
+          "departureTime": "12:24:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004411255A",
+          "naptanCode": "surdwdwp",
+          "name": "Shops",
+          "lat": 51.2000641,
+          "lon": -0.6125908,
+          "arrivalTime": "12:25:00",
+          "departureTime": "12:25:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004411254A",
+          "naptanCode": "surdwdwj",
+          "name": "Farncombe Hill",
+          "lat": 51.1973147,
+          "lon": -0.6097537,
+          "arrivalTime": "12:27:00",
+          "departureTime": "12:27:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004411253B",
+          "naptanCode": "surdwdwg",
+          "name": "Nightingale Road",
+          "lat": 51.1960597,
+          "lon": -0.6078164,
+          "arrivalTime": "12:28:00",
+          "departureTime": "12:28:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004411252B",
+          "naptanCode": "surdwdwa",
+          "name": "Filmer Grove",
+          "lat": 51.191052,
+          "lon": -0.609352,
+          "arrivalTime": "12:30:00",
+          "departureTime": "12:30:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004411010A",
+          "naptanCode": "surdtdwj",
+          "name": "Old Station Way",
+          "lat": 51.1900396,
+          "lon": -0.6074683,
+          "arrivalTime": "12:31:00",
+          "departureTime": "12:31:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004411245A",
+          "naptanCode": "surdwdpd",
+          "name": "Homebase",
+          "lat": 51.1871842,
+          "lon": -0.6078262,
+          "arrivalTime": "12:33:00",
+          "departureTime": "12:33:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004411244A",
+          "naptanCode": "surdwdmw",
+          "name": "The Square",
+          "lat": 51.1856831,
+          "lon": -0.6109049,
+          "arrivalTime": "12:35:00",
+          "departureTime": "12:35:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004411244C",
+          "naptanCode": "surdwdpa",
+          "name": "Pepperpot",
+          "lat": 51.1852994,
+          "lon": -0.6157099,
+          "arrivalTime": "12:36:00",
+          "departureTime": "12:36:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004411472C",
+          "naptanCode": "surgtdpt",
+          "name": "Godalming Railway Station",
+          "lat": 51.1860997,
+          "lon": -0.6172313,
+          "arrivalTime": "12:36:00",
+          "departureTime": "12:36:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004411557A",
+          "naptanCode": "surgjtgw",
+          "name": "Borough Road",
+          "lat": 51.1875309,
+          "lon": -0.6165874,
+          "arrivalTime": "12:37:00",
+          "departureTime": "12:37:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004411260B",
+          "naptanCode": "surdwgdg",
+          "name": "Peperharow Road",
+          "lat": 51.1923674,
+          "lon": -0.6164569,
+          "arrivalTime": "12:38:00",
+          "departureTime": "12:38:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004411261A",
+          "naptanCode": "surdwgdj",
+          "name": "Chapel Fields",
+          "lat": 51.1962312,
+          "lon": -0.618488,
+          "arrivalTime": "12:40:00",
+          "departureTime": "12:40:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004411263A",
+          "naptanCode": "surdwgdt",
+          "name": "Charterhouse School",
+          "lat": 51.198769,
+          "lon": -0.621955,
+          "arrivalTime": "12:41:00",
+          "departureTime": "12:41:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004411264A",
+          "naptanCode": "surdwgdw",
+          "name": "Stag Hill Motors",
+          "lat": 51.200677,
+          "lon": -0.63108,
+          "arrivalTime": "12:42:00",
+          "departureTime": "12:42:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407004A",
+          "naptanCode": "suramgma",
+          "name": "Quarry Road",
+          "lat": 51.1990363,
+          "lon": -0.641491,
+          "arrivalTime": "12:45:00",
+          "departureTime": "12:45:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004407001A",
+          "naptanCode": "suramgjw",
+          "name": "Post Office",
+          "lat": 51.1998368,
+          "lon": -0.6633666,
+          "arrivalTime": "12:50:00",
+          "departureTime": "12:50:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004411204A",
+          "naptanCode": "surdwajd",
+          "name": "Hookley Lane",
+          "lat": 51.1838547,
+          "lon": -0.6966232,
+          "arrivalTime": "12:59:00",
+          "departureTime": "12:59:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004411202A",
+          "naptanCode": "surdwagt",
+          "name": "Elstead Green",
+          "lat": 51.1848162,
+          "lon": -0.7038505,
+          "arrivalTime": "13:01:00",
+          "departureTime": "13:01:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004411201A",
+          "naptanCode": "surdwagm",
+          "name": "Church",
+          "lat": 51.1823464,
+          "lon": -0.7081978,
+          "arrivalTime": "13:02:00",
+          "departureTime": "13:02:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004411200A",
+          "naptanCode": "surgpdwd",
+          "name": "Post Office",
+          "lat": 51.1793292,
+          "lon": -0.709398,
+          "arrivalTime": "13:03:00",
+          "departureTime": "13:03:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "40004411199A",
+          "naptanCode": "surgpdtw",
+          "name": "Beacon View Road",
+          "lat": 51.1777071,
+          "lon": -0.7107166,
+          "arrivalTime": "13:03:00",
+          "departureTime": "13:03:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "40004411086A",
+          "naptanCode": "surdtmap",
+          "name": "Cockhill",
+          "lat": 51.1715296,
+          "lon": -0.7140072,
+          "arrivalTime": "13:05:00",
+          "departureTime": "13:05:00"
+        },
+        {
+          "sequence": 40,
+          "atcoCode": "40004411199B",
+          "naptanCode": "surdwagd",
+          "name": "Beacon View Road",
+          "lat": 51.1775052,
+          "lon": -0.7111657,
+          "arrivalTime": "13:06:00",
+          "departureTime": "13:06:00"
+        },
+        {
+          "sequence": 41,
+          "atcoCode": "40004411200B",
+          "naptanCode": "surdwagj",
+          "name": "Post Office",
+          "lat": 51.1793317,
+          "lon": -0.7096269,
+          "arrivalTime": "13:07:00",
+          "departureTime": "13:07:00"
+        },
+        {
+          "sequence": 42,
+          "atcoCode": "40004411201B",
+          "naptanCode": "surdwagp",
+          "name": "Church",
+          "lat": 51.182822,
+          "lon": -0.708056,
+          "arrivalTime": "13:07:00",
+          "departureTime": "13:07:00"
+        },
+        {
+          "sequence": 43,
+          "atcoCode": "40004411202B",
+          "naptanCode": "surdwagw",
+          "name": "Elstead Green",
+          "lat": 51.1852941,
+          "lon": -0.7039659,
+          "arrivalTime": "13:08:00",
+          "departureTime": "13:08:00"
+        },
+        {
+          "sequence": 44,
+          "atcoCode": "40004411811M",
+          "naptanCode": "surgmapa",
+          "name": "Charles Hill",
+          "lat": 51.1939363,
+          "lon": -0.7377414,
+          "arrivalTime": "13:12:00",
+          "departureTime": "13:12:00"
+        },
+        {
+          "sequence": 45,
+          "atcoCode": "40004411279A",
+          "naptanCode": "surdwgwa",
+          "name": "Waverley Abbey",
+          "lat": 51.2025003,
+          "lon": -0.7556717,
+          "arrivalTime": "13:15:00",
+          "departureTime": "13:15:00"
+        },
+        {
+          "sequence": 46,
+          "atcoCode": "40004411499A",
+          "naptanCode": "surgjpmp",
+          "name": "Abbot's Ride Turn",
+          "lat": 51.2093223,
+          "lon": -0.7775488,
+          "arrivalTime": "13:18:00",
+          "departureTime": "13:18:00"
+        },
+        {
+          "sequence": 47,
+          "atcoCode": "40004411344A",
+          "naptanCode": "surdwmwg",
+          "name": "Waverley Lane",
+          "lat": 51.210068,
+          "lon": -0.7852598,
+          "arrivalTime": "13:19:00",
+          "departureTime": "13:19:00"
+        },
+        {
+          "sequence": 48,
+          "atcoCode": "40004411299B",
+          "naptanCode": "surdwjdp",
+          "name": "Morley Road",
+          "lat": 51.2094631,
+          "lon": -0.7893701,
+          "arrivalTime": "13:23:00",
+          "departureTime": "13:23:00"
+        },
+        {
+          "sequence": 49,
+          "atcoCode": "40004411419A",
+          "naptanCode": "surgjmpa",
+          "name": "Farnham Railway Station",
+          "lat": 51.2117453,
+          "lon": -0.7918013,
+          "arrivalTime": "13:26:00",
+          "departureTime": "13:26:00"
+        },
+        {
+          "sequence": 50,
+          "atcoCode": "40004411356A",
+          "naptanCode": "surgjdmt",
+          "name": "Union Road",
+          "lat": 51.2133709,
+          "lon": -0.7968414,
+          "arrivalTime": "13:30:00",
+          "departureTime": "13:30:00"
+        }
+      ]
+    },
+    {
+      "id": "46-0-farnham-weydon-lane",
+      "directionId": "0",
+      "name": "Farnham Weydon Lane",
+      "representativeTripId": "VJ0240f7113776fc0929c860e4c4080d1fbd989ccf",
+      "stopCount": 48,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985F",
+          "naptanCode": "surawjgw",
+          "name": "Friary Bus Station",
+          "lat": 51.2374833,
+          "lon": -0.5760257,
+          "arrivalTime": "06:55:00",
+          "departureTime": "06:55:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407139B",
+          "naptanCode": "surapapw",
+          "name": "Guildford Railway Station",
+          "lat": 51.2356448,
+          "lon": -0.5808812,
+          "arrivalTime": "06:57:00",
+          "departureTime": "06:57:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407051B",
+          "naptanCode": "surampdg",
+          "name": "Farnham Road Hospital",
+          "lat": 51.2346882,
+          "lon": -0.5850502,
+          "arrivalTime": "06:57:00",
+          "departureTime": "06:57:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407050B",
+          "naptanCode": "surampat",
+          "name": "Wodeland Avenue top",
+          "lat": 51.2336905,
+          "lon": -0.5895642,
+          "arrivalTime": "06:58:00",
+          "departureTime": "06:58:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407049B",
+          "naptanCode": "surampam",
+          "name": "Friar's Gate",
+          "lat": 51.2326687,
+          "lon": -0.5935773,
+          "arrivalTime": "06:59:00",
+          "departureTime": "06:59:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407048B",
+          "naptanCode": "surampag",
+          "name": "The Drive",
+          "lat": 51.231886,
+          "lon": -0.596538,
+          "arrivalTime": "06:59:00",
+          "departureTime": "06:59:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407047B",
+          "naptanCode": "suramjwt",
+          "name": "High View Road",
+          "lat": 51.2299517,
+          "lon": -0.6070088,
+          "arrivalTime": "07:01:00",
+          "departureTime": "07:01:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407542A",
+          "naptanCode": "suratmtm",
+          "name": "Down Lane",
+          "lat": 51.2284128,
+          "lon": -0.6167657,
+          "arrivalTime": "07:02:00",
+          "departureTime": "07:02:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004406953B",
+          "naptanCode": "surgtgtm",
+          "name": "Watts Gallery",
+          "lat": 51.2209878,
+          "lon": -0.6299906,
+          "arrivalTime": "07:05:00",
+          "departureTime": "07:05:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407032A",
+          "naptanCode": "suramjgp",
+          "name": "Church",
+          "lat": 51.2149655,
+          "lon": -0.6340638,
+          "arrivalTime": "07:07:00",
+          "departureTime": "07:07:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407031A",
+          "naptanCode": "suramjgj",
+          "name": "Village Hall",
+          "lat": 51.2130798,
+          "lon": -0.6304543,
+          "arrivalTime": "07:08:00",
+          "departureTime": "07:08:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407030A",
+          "naptanCode": "suramjga",
+          "name": "Polsted Lane",
+          "lat": 51.2121335,
+          "lon": -0.6256719,
+          "arrivalTime": "07:09:00",
+          "departureTime": "07:09:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407029A",
+          "naptanCode": "surgdwtm",
+          "name": "Withies Lane",
+          "lat": 51.210586,
+          "lon": -0.6217809,
+          "arrivalTime": "07:09:00",
+          "departureTime": "07:09:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004411259A",
+          "naptanCode": "surdwgat",
+          "name": "Loseley Fields School",
+          "lat": 51.2060662,
+          "lon": -0.6114228,
+          "arrivalTime": "07:11:00",
+          "departureTime": "07:11:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004411258A",
+          "naptanCode": "surdwgam",
+          "name": "Broad Acres",
+          "lat": 51.2039949,
+          "lon": -0.6088941,
+          "arrivalTime": "07:12:00",
+          "departureTime": "07:12:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004411007A",
+          "naptanCode": "surdtdwa",
+          "name": "Barnes Road",
+          "lat": 51.202871,
+          "lon": -0.6104166,
+          "arrivalTime": "07:13:00",
+          "departureTime": "07:13:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004411257B",
+          "naptanCode": "surdwgaj",
+          "name": "Loseley Road",
+          "lat": 51.2019634,
+          "lon": -0.6119899,
+          "arrivalTime": "07:14:00",
+          "departureTime": "07:14:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004411256A",
+          "naptanCode": "surdwdwt",
+          "name": "Oak Mead",
+          "lat": 51.2014159,
+          "lon": -0.6135951,
+          "arrivalTime": "07:14:00",
+          "departureTime": "07:14:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004411255A",
+          "naptanCode": "surdwdwp",
+          "name": "Shops",
+          "lat": 51.2000641,
+          "lon": -0.6125908,
+          "arrivalTime": "07:15:00",
+          "departureTime": "07:15:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004411254A",
+          "naptanCode": "surdwdwj",
+          "name": "Farncombe Hill",
+          "lat": 51.1973147,
+          "lon": -0.6097537,
+          "arrivalTime": "07:17:00",
+          "departureTime": "07:17:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004411253B",
+          "naptanCode": "surdwdwg",
+          "name": "Nightingale Road",
+          "lat": 51.1960597,
+          "lon": -0.6078164,
+          "arrivalTime": "07:18:00",
+          "departureTime": "07:18:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004411252B",
+          "naptanCode": "surdwdwa",
+          "name": "Filmer Grove",
+          "lat": 51.191052,
+          "lon": -0.609352,
+          "arrivalTime": "07:20:00",
+          "departureTime": "07:20:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004411010A",
+          "naptanCode": "surdtdwj",
+          "name": "Old Station Way",
+          "lat": 51.1900396,
+          "lon": -0.6074683,
+          "arrivalTime": "07:21:00",
+          "departureTime": "07:21:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004411245A",
+          "naptanCode": "surdwdpd",
+          "name": "Homebase",
+          "lat": 51.1871842,
+          "lon": -0.6078262,
+          "arrivalTime": "07:23:00",
+          "departureTime": "07:23:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004411244A",
+          "naptanCode": "surdwdmw",
+          "name": "The Square",
+          "lat": 51.1856831,
+          "lon": -0.6109049,
+          "arrivalTime": "07:25:00",
+          "departureTime": "07:25:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004411244C",
+          "naptanCode": "surdwdpa",
+          "name": "Pepperpot",
+          "lat": 51.1852994,
+          "lon": -0.6157099,
+          "arrivalTime": "07:26:00",
+          "departureTime": "07:26:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004411472C",
+          "naptanCode": "surgtdpt",
+          "name": "Godalming Railway Station",
+          "lat": 51.1860997,
+          "lon": -0.6172313,
+          "arrivalTime": "07:26:00",
+          "departureTime": "07:26:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004411557A",
+          "naptanCode": "surgjtgw",
+          "name": "Borough Road",
+          "lat": 51.1875309,
+          "lon": -0.6165874,
+          "arrivalTime": "07:27:00",
+          "departureTime": "07:27:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004411260B",
+          "naptanCode": "surdwgdg",
+          "name": "Peperharow Road",
+          "lat": 51.1923674,
+          "lon": -0.6164569,
+          "arrivalTime": "07:28:00",
+          "departureTime": "07:28:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004411261A",
+          "naptanCode": "surdwgdj",
+          "name": "Chapel Fields",
+          "lat": 51.1962312,
+          "lon": -0.618488,
+          "arrivalTime": "07:30:00",
+          "departureTime": "07:30:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004411263A",
+          "naptanCode": "surdwgdt",
+          "name": "Charterhouse School",
+          "lat": 51.198769,
+          "lon": -0.621955,
+          "arrivalTime": "07:31:00",
+          "departureTime": "07:31:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004411264A",
+          "naptanCode": "surdwgdw",
+          "name": "Stag Hill Motors",
+          "lat": 51.200677,
+          "lon": -0.63108,
+          "arrivalTime": "07:32:00",
+          "departureTime": "07:32:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407004A",
+          "naptanCode": "suramgma",
+          "name": "Quarry Road",
+          "lat": 51.1990363,
+          "lon": -0.641491,
+          "arrivalTime": "07:35:00",
+          "departureTime": "07:35:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004411204A",
+          "naptanCode": "surdwajd",
+          "name": "Hookley Lane",
+          "lat": 51.1838547,
+          "lon": -0.6966232,
+          "arrivalTime": "07:45:00",
+          "departureTime": "07:45:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004411202A",
+          "naptanCode": "surdwagt",
+          "name": "Elstead Green",
+          "lat": 51.1848162,
+          "lon": -0.7038505,
+          "arrivalTime": "07:46:00",
+          "departureTime": "07:46:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004411201A",
+          "naptanCode": "surdwagm",
+          "name": "Church",
+          "lat": 51.1823464,
+          "lon": -0.7081978,
+          "arrivalTime": "07:47:00",
+          "departureTime": "07:47:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004411200A",
+          "naptanCode": "surgpdwd",
+          "name": "Post Office",
+          "lat": 51.1793292,
+          "lon": -0.709398,
+          "arrivalTime": "07:48:00",
+          "departureTime": "07:48:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004411199A",
+          "naptanCode": "surgpdtw",
+          "name": "Beacon View Road",
+          "lat": 51.1777071,
+          "lon": -0.7107166,
+          "arrivalTime": "07:48:00",
+          "departureTime": "07:48:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "40004411086A",
+          "naptanCode": "surdtmap",
+          "name": "Cockhill",
+          "lat": 51.1715296,
+          "lon": -0.7140072,
+          "arrivalTime": "07:50:00",
+          "departureTime": "07:50:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "40004411199B",
+          "naptanCode": "surdwagd",
+          "name": "Beacon View Road",
+          "lat": 51.1775052,
+          "lon": -0.7111657,
+          "arrivalTime": "07:51:00",
+          "departureTime": "07:51:00"
+        },
+        {
+          "sequence": 40,
+          "atcoCode": "40004411200B",
+          "naptanCode": "surdwagj",
+          "name": "Post Office",
+          "lat": 51.1793317,
+          "lon": -0.7096269,
+          "arrivalTime": "07:52:00",
+          "departureTime": "07:52:00"
+        },
+        {
+          "sequence": 41,
+          "atcoCode": "40004411201B",
+          "naptanCode": "surdwagp",
+          "name": "Church",
+          "lat": 51.182822,
+          "lon": -0.708056,
+          "arrivalTime": "07:52:00",
+          "departureTime": "07:52:00"
+        },
+        {
+          "sequence": 42,
+          "atcoCode": "40004411202B",
+          "naptanCode": "surdwagw",
+          "name": "Elstead Green",
+          "lat": 51.1852941,
+          "lon": -0.7039659,
+          "arrivalTime": "07:53:00",
+          "departureTime": "07:53:00"
+        },
+        {
+          "sequence": 43,
+          "atcoCode": "40004411811M",
+          "naptanCode": "surgmapa",
+          "name": "Charles Hill",
+          "lat": 51.1939363,
+          "lon": -0.7377414,
+          "arrivalTime": "07:57:00",
+          "departureTime": "07:57:00"
+        },
+        {
+          "sequence": 44,
+          "atcoCode": "40004411279A",
+          "naptanCode": "surdwgwa",
+          "name": "Waverley Abbey",
+          "lat": 51.2025003,
+          "lon": -0.7556717,
+          "arrivalTime": "08:00:00",
+          "departureTime": "08:00:00"
+        },
+        {
+          "sequence": 45,
+          "atcoCode": "40004411499A",
+          "naptanCode": "surgjpmp",
+          "name": "Abbot's Ride Turn",
+          "lat": 51.2093223,
+          "lon": -0.7775488,
+          "arrivalTime": "08:03:00",
+          "departureTime": "08:03:00"
+        },
+        {
+          "sequence": 46,
+          "atcoCode": "40004411344A",
+          "naptanCode": "surdwmwg",
+          "name": "Waverley Lane",
+          "lat": 51.210068,
+          "lon": -0.7852598,
+          "arrivalTime": "08:04:00",
+          "departureTime": "08:04:00"
+        },
+        {
+          "sequence": 47,
+          "atcoCode": "40004411408A",
+          "naptanCode": "surgjmgp",
+          "name": "Weydon Lane",
+          "lat": 51.204061,
+          "lon": -0.809724,
+          "arrivalTime": "08:15:00",
+          "departureTime": "08:15:00"
+        }
+      ]
+    },
+    {
+      "id": "46-0-elstead-cockhill",
+      "directionId": "0",
+      "name": "Elstead Cockhill",
+      "representativeTripId": "VJ6e7245b6b26630b39ea017b2664dfb0e02a119af",
+      "stopCount": 39,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985F",
+          "naptanCode": "surawjgw",
+          "name": "Friary Bus Station",
+          "lat": 51.2374833,
+          "lon": -0.5760257,
+          "arrivalTime": "18:25:00",
+          "departureTime": "18:25:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407139B",
+          "naptanCode": "surapapw",
+          "name": "Guildford Railway Station",
+          "lat": 51.2356448,
+          "lon": -0.5808812,
+          "arrivalTime": "18:27:00",
+          "departureTime": "18:27:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407051B",
+          "naptanCode": "surampdg",
+          "name": "Farnham Road Hospital",
+          "lat": 51.2346882,
+          "lon": -0.5850502,
+          "arrivalTime": "18:27:00",
+          "departureTime": "18:27:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407050B",
+          "naptanCode": "surampat",
+          "name": "Wodeland Avenue top",
+          "lat": 51.2336905,
+          "lon": -0.5895642,
+          "arrivalTime": "18:28:00",
+          "departureTime": "18:28:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407049B",
+          "naptanCode": "surampam",
+          "name": "Friar's Gate",
+          "lat": 51.2326687,
+          "lon": -0.5935773,
+          "arrivalTime": "18:29:00",
+          "departureTime": "18:29:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407048B",
+          "naptanCode": "surampag",
+          "name": "The Drive",
+          "lat": 51.231886,
+          "lon": -0.596538,
+          "arrivalTime": "18:29:00",
+          "departureTime": "18:29:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407047B",
+          "naptanCode": "suramjwt",
+          "name": "High View Road",
+          "lat": 51.2299517,
+          "lon": -0.6070088,
+          "arrivalTime": "18:31:00",
+          "departureTime": "18:31:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407542A",
+          "naptanCode": "suratmtm",
+          "name": "Down Lane",
+          "lat": 51.2284128,
+          "lon": -0.6167657,
+          "arrivalTime": "18:32:00",
+          "departureTime": "18:32:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004406953B",
+          "naptanCode": "surgtgtm",
+          "name": "Watts Gallery",
+          "lat": 51.2209878,
+          "lon": -0.6299906,
+          "arrivalTime": "18:35:00",
+          "departureTime": "18:35:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407032A",
+          "naptanCode": "suramjgp",
+          "name": "Church",
+          "lat": 51.2149655,
+          "lon": -0.6340638,
+          "arrivalTime": "18:37:00",
+          "departureTime": "18:37:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407031A",
+          "naptanCode": "suramjgj",
+          "name": "Village Hall",
+          "lat": 51.2130798,
+          "lon": -0.6304543,
+          "arrivalTime": "18:38:00",
+          "departureTime": "18:38:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407030A",
+          "naptanCode": "suramjga",
+          "name": "Polsted Lane",
+          "lat": 51.2121335,
+          "lon": -0.6256719,
+          "arrivalTime": "18:39:00",
+          "departureTime": "18:39:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407029A",
+          "naptanCode": "surgdwtm",
+          "name": "Withies Lane",
+          "lat": 51.210586,
+          "lon": -0.6217809,
+          "arrivalTime": "18:39:00",
+          "departureTime": "18:39:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004411259A",
+          "naptanCode": "surdwgat",
+          "name": "Loseley Fields School",
+          "lat": 51.2060662,
+          "lon": -0.6114228,
+          "arrivalTime": "18:41:00",
+          "departureTime": "18:41:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004411258A",
+          "naptanCode": "surdwgam",
+          "name": "Broad Acres",
+          "lat": 51.2039949,
+          "lon": -0.6088941,
+          "arrivalTime": "18:42:00",
+          "departureTime": "18:42:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004411007A",
+          "naptanCode": "surdtdwa",
+          "name": "Barnes Road",
+          "lat": 51.202871,
+          "lon": -0.6104166,
+          "arrivalTime": "18:43:00",
+          "departureTime": "18:43:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004411257B",
+          "naptanCode": "surdwgaj",
+          "name": "Loseley Road",
+          "lat": 51.2019634,
+          "lon": -0.6119899,
+          "arrivalTime": "18:44:00",
+          "departureTime": "18:44:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004411256A",
+          "naptanCode": "surdwdwt",
+          "name": "Oak Mead",
+          "lat": 51.2014159,
+          "lon": -0.6135951,
+          "arrivalTime": "18:44:00",
+          "departureTime": "18:44:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004411255A",
+          "naptanCode": "surdwdwp",
+          "name": "Shops",
+          "lat": 51.2000641,
+          "lon": -0.6125908,
+          "arrivalTime": "18:45:00",
+          "departureTime": "18:45:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004411254A",
+          "naptanCode": "surdwdwj",
+          "name": "Farncombe Hill",
+          "lat": 51.1973147,
+          "lon": -0.6097537,
+          "arrivalTime": "18:47:00",
+          "departureTime": "18:47:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004411253B",
+          "naptanCode": "surdwdwg",
+          "name": "Nightingale Road",
+          "lat": 51.1960597,
+          "lon": -0.6078164,
+          "arrivalTime": "18:48:00",
+          "departureTime": "18:48:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004411252B",
+          "naptanCode": "surdwdwa",
+          "name": "Filmer Grove",
+          "lat": 51.191052,
+          "lon": -0.609352,
+          "arrivalTime": "18:50:00",
+          "departureTime": "18:50:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004411010A",
+          "naptanCode": "surdtdwj",
+          "name": "Old Station Way",
+          "lat": 51.1900396,
+          "lon": -0.6074683,
+          "arrivalTime": "18:51:00",
+          "departureTime": "18:51:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004411245A",
+          "naptanCode": "surdwdpd",
+          "name": "Homebase",
+          "lat": 51.1871842,
+          "lon": -0.6078262,
+          "arrivalTime": "18:53:00",
+          "departureTime": "18:53:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004411244A",
+          "naptanCode": "surdwdmw",
+          "name": "The Square",
+          "lat": 51.1856831,
+          "lon": -0.6109049,
+          "arrivalTime": "18:55:00",
+          "departureTime": "18:55:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004411244C",
+          "naptanCode": "surdwdpa",
+          "name": "Pepperpot",
+          "lat": 51.1852994,
+          "lon": -0.6157099,
+          "arrivalTime": "18:56:00",
+          "departureTime": "18:56:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004411472C",
+          "naptanCode": "surgtdpt",
+          "name": "Godalming Railway Station",
+          "lat": 51.1860997,
+          "lon": -0.6172313,
+          "arrivalTime": "18:56:00",
+          "departureTime": "18:56:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004411557A",
+          "naptanCode": "surgjtgw",
+          "name": "Borough Road",
+          "lat": 51.1875309,
+          "lon": -0.6165874,
+          "arrivalTime": "18:57:00",
+          "departureTime": "18:57:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004411260B",
+          "naptanCode": "surdwgdg",
+          "name": "Peperharow Road",
+          "lat": 51.1923674,
+          "lon": -0.6164569,
+          "arrivalTime": "18:58:00",
+          "departureTime": "18:58:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004411261A",
+          "naptanCode": "surdwgdj",
+          "name": "Chapel Fields",
+          "lat": 51.1962312,
+          "lon": -0.618488,
+          "arrivalTime": "19:00:00",
+          "departureTime": "19:00:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004411263A",
+          "naptanCode": "surdwgdt",
+          "name": "Charterhouse School",
+          "lat": 51.198769,
+          "lon": -0.621955,
+          "arrivalTime": "19:01:00",
+          "departureTime": "19:01:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004411264A",
+          "naptanCode": "surdwgdw",
+          "name": "Stag Hill Motors",
+          "lat": 51.200677,
+          "lon": -0.63108,
+          "arrivalTime": "19:02:00",
+          "departureTime": "19:02:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407004A",
+          "naptanCode": "suramgma",
+          "name": "Quarry Road",
+          "lat": 51.1990363,
+          "lon": -0.641491,
+          "arrivalTime": "19:05:00",
+          "departureTime": "19:05:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004411204A",
+          "naptanCode": "surdwajd",
+          "name": "Hookley Lane",
+          "lat": 51.1838547,
+          "lon": -0.6966232,
+          "arrivalTime": "19:14:00",
+          "departureTime": "19:14:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004411202A",
+          "naptanCode": "surdwagt",
+          "name": "Elstead Green",
+          "lat": 51.1848162,
+          "lon": -0.7038505,
+          "arrivalTime": "19:15:00",
+          "departureTime": "19:15:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004411201A",
+          "naptanCode": "surdwagm",
+          "name": "Church",
+          "lat": 51.1823464,
+          "lon": -0.7081978,
+          "arrivalTime": "19:16:00",
+          "departureTime": "19:16:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004411200A",
+          "naptanCode": "surgpdwd",
+          "name": "Post Office",
+          "lat": 51.1793292,
+          "lon": -0.709398,
+          "arrivalTime": "19:16:00",
+          "departureTime": "19:16:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004411199A",
+          "naptanCode": "surgpdtw",
+          "name": "Beacon View Road",
+          "lat": 51.1777071,
+          "lon": -0.7107166,
+          "arrivalTime": "19:17:00",
+          "departureTime": "19:17:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "40004411086A",
+          "naptanCode": "surdtmap",
+          "name": "Cockhill",
+          "lat": 51.1715296,
+          "lon": -0.7140072,
+          "arrivalTime": "19:18:00",
+          "departureTime": "19:18:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "40004411356A",
+      "naptanCode": "surgjdmt",
+      "name": "Union Road",
+      "lat": 51.2133709,
+      "lon": -0.7968414
+    },
+    {
+      "atcoCode": "40004411337B",
+      "naptanCode": "surdwmpd",
+      "name": "Alfred Road",
+      "lat": 51.208756,
+      "lon": -0.7957878
+    },
+    {
+      "atcoCode": "40004411336B",
+      "naptanCode": "surdwmjw",
+      "name": "Sheephouse",
+      "lat": 51.206229,
+      "lon": -0.793978
+    },
+    {
+      "atcoCode": "40004411804I",
+      "naptanCode": "surgjwgm",
+      "name": "Great Austins",
+      "lat": 51.2058091,
+      "lon": -0.789065
+    },
+    {
+      "atcoCode": "40004411924A",
+      "naptanCode": "surgmpjp",
+      "name": "Waverley Lane",
+      "lat": 51.210815,
+      "lon": -0.7844527
+    },
+    {
+      "atcoCode": "40004411499B",
+      "naptanCode": "surgjpmt",
+      "name": "Abbot's Ride Turn",
+      "lat": 51.2093642,
+      "lon": -0.7772613
+    },
+    {
+      "atcoCode": "40004411278A",
+      "naptanCode": "surdwgtp",
+      "name": "Waverley Abbey",
+      "lat": 51.2027348,
+      "lon": -0.7548924
+    },
+    {
+      "atcoCode": "40004411811B",
+      "naptanCode": "surgmajm",
+      "name": "Charles Hill",
+      "lat": 51.1940704,
+      "lon": -0.7376661
+    },
+    {
+      "atcoCode": "40004411202A",
+      "naptanCode": "surdwagt",
+      "name": "Elstead Green",
+      "lat": 51.1848162,
+      "lon": -0.7038505
+    },
+    {
+      "atcoCode": "40004411201A",
+      "naptanCode": "surdwagm",
+      "name": "Church",
+      "lat": 51.1823464,
+      "lon": -0.7081978
+    },
+    {
+      "atcoCode": "40004411200A",
+      "naptanCode": "surgpdwd",
+      "name": "Post Office",
+      "lat": 51.1793292,
+      "lon": -0.709398
+    },
+    {
+      "atcoCode": "40004411199A",
+      "naptanCode": "surgpdtw",
+      "name": "Beacon View Road",
+      "lat": 51.1777071,
+      "lon": -0.7107166
+    },
+    {
+      "atcoCode": "40004411086A",
+      "naptanCode": "surdtmap",
+      "name": "Cockhill",
+      "lat": 51.1715296,
+      "lon": -0.7140072
+    },
+    {
+      "atcoCode": "40004411199B",
+      "naptanCode": "surdwagd",
+      "name": "Beacon View Road",
+      "lat": 51.1775052,
+      "lon": -0.7111657
+    },
+    {
+      "atcoCode": "40004411200B",
+      "naptanCode": "surdwagj",
+      "name": "Post Office",
+      "lat": 51.1793317,
+      "lon": -0.7096269
+    },
+    {
+      "atcoCode": "40004411201B",
+      "naptanCode": "surdwagp",
+      "name": "Church",
+      "lat": 51.182822,
+      "lon": -0.708056
+    },
+    {
+      "atcoCode": "40004411203B",
+      "naptanCode": "surdwaja",
+      "name": "Elstead Green",
+      "lat": 51.1850802,
+      "lon": -0.7025124
+    },
+    {
+      "atcoCode": "40004411204B",
+      "naptanCode": "surdwajm",
+      "name": "Hookley Lane",
+      "lat": 51.1840189,
+      "lon": -0.6968332
+    },
+    {
+      "atcoCode": "40004407001A",
+      "naptanCode": "suramgjw",
+      "name": "Post Office",
+      "lat": 51.1998368,
+      "lon": -0.6633666
+    },
+    {
+      "atcoCode": "40004407004B",
+      "naptanCode": "suramgmd",
+      "name": "Quarry Road",
+      "lat": 51.1991196,
+      "lon": -0.6416889
+    },
+    {
+      "atcoCode": "40004411264B",
+      "naptanCode": "surdwgja",
+      "name": "Stag Hill Motors",
+      "lat": 51.2007829,
+      "lon": -0.6308619
+    },
+    {
+      "atcoCode": "40004411521A",
+      "naptanCode": "surgjtag",
+      "name": "Charterhouse School",
+      "lat": 51.198877,
+      "lon": -0.621958
+    },
+    {
+      "atcoCode": "40004411261B",
+      "naptanCode": "surdwgdm",
+      "name": "Chapel Fields",
+      "lat": 51.197599,
+      "lon": -0.61948
+    },
+    {
+      "atcoCode": "40004411260A",
+      "naptanCode": "surdwgda",
+      "name": "Peperharow Road",
+      "lat": 51.1922663,
+      "lon": -0.6162739
+    },
+    {
+      "atcoCode": "40004411557B",
+      "naptanCode": "surgjtja",
+      "name": "Borough Road",
+      "lat": 51.1874383,
+      "lon": -0.6163613
+    },
+    {
+      "atcoCode": "40004411472B",
+      "naptanCode": "surgjpda",
+      "name": "Godalming Railway Station",
+      "lat": 51.186097,
+      "lon": -0.6170024
+    },
+    {
+      "atcoCode": "40004411414A",
+      "naptanCode": "surgjmjm",
+      "name": "Flambard Way",
+      "lat": 51.1845231,
+      "lon": -0.6162196
+    },
+    {
+      "atcoCode": "40004411009A",
+      "naptanCode": "surdtdwg",
+      "name": "Bridge Street",
+      "lat": 51.185963,
+      "lon": -0.610403
+    },
+    {
+      "atcoCode": "40004411246A",
+      "naptanCode": "surdwdpg",
+      "name": "Borough Hall",
+      "lat": 51.1869567,
+      "lon": -0.6091066
+    },
+    {
+      "atcoCode": "40004411010B",
+      "naptanCode": "surdtdwm",
+      "name": "Old Station Way",
+      "lat": 51.190017,
+      "lon": -0.6078
+    },
+    {
+      "atcoCode": "40004411252A",
+      "naptanCode": "surgpdmt",
+      "name": "Filmer Grove",
+      "lat": 51.191123,
+      "lon": -0.609486
+    },
+    {
+      "atcoCode": "40004411253A",
+      "naptanCode": "surdwdwd",
+      "name": "Nightingale Road",
+      "lat": 51.195892,
+      "lon": -0.608036
+    },
+    {
+      "atcoCode": "40004411254B",
+      "naptanCode": "surdwdwm",
+      "name": "Farncombe Hill",
+      "lat": 51.1975079,
+      "lon": -0.61012
+    },
+    {
+      "atcoCode": "40004411255B",
+      "naptanCode": "surgpapa",
+      "name": "Shops",
+      "lat": 51.2001035,
+      "lon": -0.6128759
+    },
+    {
+      "atcoCode": "40004411256B",
+      "naptanCode": "surdwgad",
+      "name": "Oak Mead",
+      "lat": 51.2014727,
+      "lon": -0.6138368
+    },
+    {
+      "atcoCode": "40004411257A",
+      "naptanCode": "surdwgag",
+      "name": "Loseley Road",
+      "lat": 51.2020304,
+      "lon": -0.6108141
+    },
+    {
+      "atcoCode": "40004411546A",
+      "naptanCode": "surgjtdw",
+      "name": "Spring Grove",
+      "lat": 51.202816,
+      "lon": -0.608057
+    },
+    {
+      "atcoCode": "40004411259B",
+      "naptanCode": "surdwgaw",
+      "name": "Loseley Fields School",
+      "lat": 51.206262,
+      "lon": -0.6120038
+    },
+    {
+      "atcoCode": "40004407029B",
+      "naptanCode": "suramjdw",
+      "name": "Withies Lane",
+      "lat": 51.2104513,
+      "lon": -0.6217992
+    },
+    {
+      "atcoCode": "40004407030B",
+      "naptanCode": "suramjgd",
+      "name": "Polsted Lane",
+      "lat": 51.2121292,
+      "lon": -0.6260729
+    },
+    {
+      "atcoCode": "40004407031B",
+      "naptanCode": "suramjgm",
+      "name": "Village Hall",
+      "lat": 51.2129358,
+      "lon": -0.6304443
+    },
+    {
+      "atcoCode": "40004407032B",
+      "naptanCode": "suramjgt",
+      "name": "Church",
+      "lat": 51.2145784,
+      "lon": -0.6340323
+    },
+    {
+      "atcoCode": "40004407033B",
+      "naptanCode": "suramjma",
+      "name": "Down Lane",
+      "lat": 51.2178824,
+      "lon": -0.635123
+    },
+    {
+      "atcoCode": "40004406953A",
+      "naptanCode": "surgtgtj",
+      "name": "Watts Gallery",
+      "lat": 51.2210622,
+      "lon": -0.6302032
+    },
+    {
+      "atcoCode": "40004407344A",
+      "naptanCode": "suratdgt",
+      "name": "Down Lane",
+      "lat": 51.228539,
+      "lon": -0.616834
+    },
+    {
+      "atcoCode": "40004407047A",
+      "naptanCode": "suramjwp",
+      "name": "High View Road",
+      "lat": 51.2301248,
+      "lon": -0.6056859
+    },
+    {
+      "atcoCode": "40004407048A",
+      "naptanCode": "surampad",
+      "name": "The Drive",
+      "lat": 51.2323754,
+      "lon": -0.5953624
+    },
+    {
+      "atcoCode": "40004407049A",
+      "naptanCode": "surampaj",
+      "name": "Friar's Gate",
+      "lat": 51.233149,
+      "lon": -0.592403
+    },
+    {
+      "atcoCode": "40004407050A",
+      "naptanCode": "surampap",
+      "name": "Wodeland Avenue top",
+      "lat": 51.2339118,
+      "lon": -0.5892709
+    },
+    {
+      "atcoCode": "40004407051A",
+      "naptanCode": "surampaw",
+      "name": "Farnham Road Hospital",
+      "lat": 51.2346377,
+      "lon": -0.5860831
+    },
+    {
+      "atcoCode": "40004407139A",
+      "naptanCode": "surapapt",
+      "name": "Guildford Railway Station",
+      "lat": 51.2359542,
+      "lon": -0.5804419
+    },
+    {
+      "atcoCode": "40004407400B",
+      "naptanCode": "surgmwjm",
+      "name": "Friary Bus Station",
+      "lat": 51.236789,
+      "lon": -0.5758753
+    },
+    {
+      "atcoCode": "40004407985F",
+      "naptanCode": "surawjgw",
+      "name": "Friary Bus Station",
+      "lat": 51.2374833,
+      "lon": -0.5760257
+    },
+    {
+      "atcoCode": "40004407139B",
+      "naptanCode": "surapapw",
+      "name": "Guildford Railway Station",
+      "lat": 51.2356448,
+      "lon": -0.5808812
+    },
+    {
+      "atcoCode": "40004407051B",
+      "naptanCode": "surampdg",
+      "name": "Farnham Road Hospital",
+      "lat": 51.2346882,
+      "lon": -0.5850502
+    },
+    {
+      "atcoCode": "40004407050B",
+      "naptanCode": "surampat",
+      "name": "Wodeland Avenue top",
+      "lat": 51.2336905,
+      "lon": -0.5895642
+    },
+    {
+      "atcoCode": "40004407049B",
+      "naptanCode": "surampam",
+      "name": "Friar's Gate",
+      "lat": 51.2326687,
+      "lon": -0.5935773
+    },
+    {
+      "atcoCode": "40004407048B",
+      "naptanCode": "surampag",
+      "name": "The Drive",
+      "lat": 51.231886,
+      "lon": -0.596538
+    },
+    {
+      "atcoCode": "40004407047B",
+      "naptanCode": "suramjwt",
+      "name": "High View Road",
+      "lat": 51.2299517,
+      "lon": -0.6070088
+    },
+    {
+      "atcoCode": "40004407542A",
+      "naptanCode": "suratmtm",
+      "name": "Down Lane",
+      "lat": 51.2284128,
+      "lon": -0.6167657
+    },
+    {
+      "atcoCode": "40004406953B",
+      "naptanCode": "surgtgtm",
+      "name": "Watts Gallery",
+      "lat": 51.2209878,
+      "lon": -0.6299906
+    },
+    {
+      "atcoCode": "40004407032A",
+      "naptanCode": "suramjgp",
+      "name": "Church",
+      "lat": 51.2149655,
+      "lon": -0.6340638
+    },
+    {
+      "atcoCode": "40004407031A",
+      "naptanCode": "suramjgj",
+      "name": "Village Hall",
+      "lat": 51.2130798,
+      "lon": -0.6304543
+    },
+    {
+      "atcoCode": "40004407030A",
+      "naptanCode": "suramjga",
+      "name": "Polsted Lane",
+      "lat": 51.2121335,
+      "lon": -0.6256719
+    },
+    {
+      "atcoCode": "40004407029A",
+      "naptanCode": "surgdwtm",
+      "name": "Withies Lane",
+      "lat": 51.210586,
+      "lon": -0.6217809
+    },
+    {
+      "atcoCode": "40004411259A",
+      "naptanCode": "surdwgat",
+      "name": "Loseley Fields School",
+      "lat": 51.2060662,
+      "lon": -0.6114228
+    },
+    {
+      "atcoCode": "40004411258A",
+      "naptanCode": "surdwgam",
+      "name": "Broad Acres",
+      "lat": 51.2039949,
+      "lon": -0.6088941
+    },
+    {
+      "atcoCode": "40004411007A",
+      "naptanCode": "surdtdwa",
+      "name": "Barnes Road",
+      "lat": 51.202871,
+      "lon": -0.6104166
+    },
+    {
+      "atcoCode": "40004411257B",
+      "naptanCode": "surdwgaj",
+      "name": "Loseley Road",
+      "lat": 51.2019634,
+      "lon": -0.6119899
+    },
+    {
+      "atcoCode": "40004411256A",
+      "naptanCode": "surdwdwt",
+      "name": "Oak Mead",
+      "lat": 51.2014159,
+      "lon": -0.6135951
+    },
+    {
+      "atcoCode": "40004411255A",
+      "naptanCode": "surdwdwp",
+      "name": "Shops",
+      "lat": 51.2000641,
+      "lon": -0.6125908
+    },
+    {
+      "atcoCode": "40004411254A",
+      "naptanCode": "surdwdwj",
+      "name": "Farncombe Hill",
+      "lat": 51.1973147,
+      "lon": -0.6097537
+    },
+    {
+      "atcoCode": "40004411253B",
+      "naptanCode": "surdwdwg",
+      "name": "Nightingale Road",
+      "lat": 51.1960597,
+      "lon": -0.6078164
+    },
+    {
+      "atcoCode": "40004411252B",
+      "naptanCode": "surdwdwa",
+      "name": "Filmer Grove",
+      "lat": 51.191052,
+      "lon": -0.609352
+    },
+    {
+      "atcoCode": "40004411010A",
+      "naptanCode": "surdtdwj",
+      "name": "Old Station Way",
+      "lat": 51.1900396,
+      "lon": -0.6074683
+    },
+    {
+      "atcoCode": "40004411245A",
+      "naptanCode": "surdwdpd",
+      "name": "Homebase",
+      "lat": 51.1871842,
+      "lon": -0.6078262
+    },
+    {
+      "atcoCode": "40004411244A",
+      "naptanCode": "surdwdmw",
+      "name": "The Square",
+      "lat": 51.1856831,
+      "lon": -0.6109049
+    },
+    {
+      "atcoCode": "40004411244C",
+      "naptanCode": "surdwdpa",
+      "name": "Pepperpot",
+      "lat": 51.1852994,
+      "lon": -0.6157099
+    },
+    {
+      "atcoCode": "40004411472C",
+      "naptanCode": "surgtdpt",
+      "name": "Godalming Railway Station",
+      "lat": 51.1860997,
+      "lon": -0.6172313
+    },
+    {
+      "atcoCode": "40004411557A",
+      "naptanCode": "surgjtgw",
+      "name": "Borough Road",
+      "lat": 51.1875309,
+      "lon": -0.6165874
+    },
+    {
+      "atcoCode": "40004411260B",
+      "naptanCode": "surdwgdg",
+      "name": "Peperharow Road",
+      "lat": 51.1923674,
+      "lon": -0.6164569
+    },
+    {
+      "atcoCode": "40004411261A",
+      "naptanCode": "surdwgdj",
+      "name": "Chapel Fields",
+      "lat": 51.1962312,
+      "lon": -0.618488
+    },
+    {
+      "atcoCode": "40004411263A",
+      "naptanCode": "surdwgdt",
+      "name": "Charterhouse School",
+      "lat": 51.198769,
+      "lon": -0.621955
+    },
+    {
+      "atcoCode": "40004411264A",
+      "naptanCode": "surdwgdw",
+      "name": "Stag Hill Motors",
+      "lat": 51.200677,
+      "lon": -0.63108
+    },
+    {
+      "atcoCode": "40004407004A",
+      "naptanCode": "suramgma",
+      "name": "Quarry Road",
+      "lat": 51.1990363,
+      "lon": -0.641491
+    },
+    {
+      "atcoCode": "40004411204A",
+      "naptanCode": "surdwajd",
+      "name": "Hookley Lane",
+      "lat": 51.1838547,
+      "lon": -0.6966232
+    },
+    {
+      "atcoCode": "40004411202B",
+      "naptanCode": "surdwagw",
+      "name": "Elstead Green",
+      "lat": 51.1852941,
+      "lon": -0.7039659
+    },
+    {
+      "atcoCode": "40004411811M",
+      "naptanCode": "surgmapa",
+      "name": "Charles Hill",
+      "lat": 51.1939363,
+      "lon": -0.7377414
+    },
+    {
+      "atcoCode": "40004411279A",
+      "naptanCode": "surdwgwa",
+      "name": "Waverley Abbey",
+      "lat": 51.2025003,
+      "lon": -0.7556717
+    },
+    {
+      "atcoCode": "40004411499A",
+      "naptanCode": "surgjpmp",
+      "name": "Abbot's Ride Turn",
+      "lat": 51.2093223,
+      "lon": -0.7775488
+    },
+    {
+      "atcoCode": "40004411344A",
+      "naptanCode": "surdwmwg",
+      "name": "Waverley Lane",
+      "lat": 51.210068,
+      "lon": -0.7852598
+    },
+    {
+      "atcoCode": "40004411299B",
+      "naptanCode": "surdwjdp",
+      "name": "Morley Road",
+      "lat": 51.2094631,
+      "lon": -0.7893701
+    },
+    {
+      "atcoCode": "40004411419A",
+      "naptanCode": "surgjmpa",
+      "name": "Farnham Railway Station",
+      "lat": 51.2117453,
+      "lon": -0.7918013
+    },
+    {
+      "atcoCode": "40004411408A",
+      "naptanCode": "surgjmgp",
+      "name": "Weydon Lane",
+      "lat": 51.204061,
+      "lon": -0.809724
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-46.geojson"
+  },
+  "updatedAt": "2026-07-01T14:31:29.081Z"
+}

@@ -1,0 +1,22 @@
+{
+  "route": "300",
+  "generatedAt": "2026-07-01T13:28:26.536Z",
+  "routeId": "1334145",
+  "directions": [
+    {
+      "id": "300-0-friary-bus-station",
+      "name": "Friary Bus Station",
+      "stopCount": 9,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "300-0-merrow-park-and-ride",
+      "name": "Merrow Park and Ride",
+      "stopCount": 5,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Merrow Park and Ride"
+    }
+  ],
+  "uniqueStopCount": 9
+}

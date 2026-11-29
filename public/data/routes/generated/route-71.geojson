@@ -1,0 +1,4436 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 71 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.7498644,
+            51.0906711
+          ],
+          [
+            -0.743304,
+            51.0887932
+          ],
+          [
+            -0.7437844,
+            51.0863434
+          ],
+          [
+            -0.7409165,
+            51.0857461
+          ],
+          [
+            -0.7349208,
+            51.0878036
+          ],
+          [
+            -0.730367,
+            51.087954
+          ],
+          [
+            -0.7264332,
+            51.0880262
+          ],
+          [
+            -0.7187739,
+            51.0887608
+          ],
+          [
+            -0.7090044,
+            51.0873225
+          ],
+          [
+            -0.6961924,
+            51.0844286
+          ],
+          [
+            -0.68712,
+            51.0861615
+          ],
+          [
+            -0.6710119,
+            51.0827602
+          ],
+          [
+            -0.6554663,
+            51.083185
+          ],
+          [
+            -0.6296939,
+            51.1083798
+          ],
+          [
+            -0.6293562,
+            51.1101384
+          ],
+          [
+            -0.6272163,
+            51.1148614
+          ],
+          [
+            -0.623027,
+            51.1183373
+          ],
+          [
+            -0.63035,
+            51.1287108
+          ],
+          [
+            -0.6336206,
+            51.1316896
+          ],
+          [
+            -0.6456588,
+            51.1330077
+          ],
+          [
+            -0.6454328,
+            51.1397585
+          ],
+          [
+            -0.6469332,
+            51.1490651
+          ],
+          [
+            -0.6482755,
+            51.1564635
+          ],
+          [
+            -0.6488352,
+            51.1598242
+          ],
+          [
+            -0.6500457,
+            51.162446
+          ],
+          [
+            -0.6478928,
+            51.1690666
+          ],
+          [
+            -0.6420274,
+            51.1720201
+          ],
+          [
+            -0.6320807,
+            51.1741254
+          ],
+          [
+            -0.6285023,
+            51.1761248
+          ],
+          [
+            -0.626258,
+            51.1803969
+          ],
+          [
+            -0.6311879,
+            51.1830176
+          ],
+          [
+            -0.626049,
+            51.180795
+          ],
+          [
+            -0.6162196,
+            51.1845231
+          ],
+          [
+            -0.610403,
+            51.185963
+          ],
+          [
+            -0.6091066,
+            51.1869567
+          ],
+          [
+            -0.6065061,
+            51.190154
+          ],
+          [
+            -0.6036386,
+            51.1912799
+          ],
+          [
+            -0.6000154,
+            51.1927833
+          ],
+          [
+            -0.5962352,
+            51.1947343
+          ],
+          [
+            -0.5922031,
+            51.196961
+          ],
+          [
+            -0.5883161,
+            51.2014464
+          ],
+          [
+            -0.5877499,
+            51.2031122
+          ],
+          [
+            -0.5859379,
+            51.2057251
+          ],
+          [
+            -0.5838749,
+            51.2090454
+          ],
+          [
+            -0.5818862,
+            51.2150642
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5798216,
+            51.2207404
+          ],
+          [
+            -0.579739,
+            51.226675
+          ],
+          [
+            -0.5784438,
+            51.2282774
+          ],
+          [
+            -0.5790997,
+            51.231163
+          ],
+          [
+            -0.5784017,
+            51.2342929
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hatchetts Drive",
+        "atcoCode": "40004411118A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7498644,
+          51.0906711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Dolphin Close",
+        "atcoCode": "40004411120A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.743304,
+          51.0887932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Border Road",
+        "atcoCode": "40004411121B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7437844,
+          51.0863434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Manor Crescent",
+        "atcoCode": "40004411122A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7409165,
+          51.0857461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Hindhead Road",
+        "atcoCode": "40004411129B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7349208,
+          51.0878036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lion Green",
+        "atcoCode": "40004411130B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.730367,
+          51.087954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wey Hill",
+        "atcoCode": "40004411133B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7264332,
+          51.0880262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Haslemere Railway Station",
+        "atcoCode": "40004411134B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7187739,
+          51.0887608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Town Hall",
+        "atcoCode": "40004411135B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7090044,
+          51.0873225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Almshouse Common",
+        "atcoCode": "40004411145B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6961924,
+          51.0844286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Holdfast Lane",
+        "atcoCode": "40004411823E",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.68712,
+          51.0861615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Petworth Road",
+        "atcoCode": "40004411823F",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6710119,
+          51.0827602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Rodgate Lane",
+        "atcoCode": "40004411823G",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6554663,
+          51.083185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Turners Mead",
+        "atcoCode": "40004411152B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6296939,
+          51.1083798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Crown Inn",
+        "atcoCode": "40004411153B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6293562,
+          51.1101384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Woodside Road",
+        "atcoCode": "40004411154B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6272163,
+          51.1148614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Winterton Arms",
+        "atcoCode": "40004411155B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.623027,
+          51.1183373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Phillips Garage",
+        "atcoCode": "40004411157B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.63035,
+          51.1287108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lane End",
+        "atcoCode": "40004411158B",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6336206,
+          51.1316896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Station Approach",
+        "atcoCode": "40004406399A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6456588,
+          51.1330077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Gurdon's Lane",
+        "atcoCode": "40004411161A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6454328,
+          51.1397585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "War Memorial",
+        "atcoCode": "40004411163A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6469332,
+          51.1490651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Star",
+        "atcoCode": "40004411191B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6482755,
+          51.1564635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Witley SCC Depot",
+        "atcoCode": "40004411192A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6488352,
+          51.1598242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Rodborough School",
+        "atcoCode": "40004411193A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6500457,
+          51.162446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411194A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6478928,
+          51.1690666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Crossroads",
+        "atcoCode": "40004411210A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6420274,
+          51.1720201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Primrose Ridge",
+        "atcoCode": "40004411212A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6320807,
+          51.1741254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Cliffe Road",
+        "atcoCode": "40004411213A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6285023,
+          51.1761248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220C",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626258,
+          51.1803969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eashing Green",
+        "atcoCode": "40004411219A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6311879,
+          51.1830176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626049,
+          51.180795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Flambard Way",
+        "atcoCode": "40004411414A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6162196,
+          51.1845231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bridge Street",
+        "atcoCode": "40004411009A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.610403,
+          51.185963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Borough Hall",
+        "atcoCode": "40004411246A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6091066,
+          51.1869567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6065061,
+          51.190154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6036386,
+          51.1912799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6000154,
+          51.1927833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5962352,
+          51.1947343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5922031,
+          51.196961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5883161,
+          51.2014464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006C",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5877499,
+          51.2031122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5859379,
+          51.2057251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838749,
+          51.2090454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818862,
+          51.2150642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5798216,
+          51.2207404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.579739,
+          51.226675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012C",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5784438,
+          51.2282774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013B",
+        "sequence": 49
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5790997,
+          51.231163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600B",
+        "sequence": 50
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5784017,
+          51.2342929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 51
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760147,
+            51.2373752
+          ],
+          [
+            -0.5783668,
+            51.2340317
+          ],
+          [
+            -0.578954,
+            51.2317097
+          ],
+          [
+            -0.578136,
+            51.2285075
+          ],
+          [
+            -0.5795911,
+            51.2263669
+          ],
+          [
+            -0.5800033,
+            51.2204189
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5818331,
+            51.2144611
+          ],
+          [
+            -0.5838826,
+            51.2087937
+          ],
+          [
+            -0.5857062,
+            51.2058122
+          ],
+          [
+            -0.5870383,
+            51.2039129
+          ],
+          [
+            -0.588071,
+            51.2015064
+          ],
+          [
+            -0.592779,
+            51.196481
+          ],
+          [
+            -0.5958479,
+            51.1947657
+          ],
+          [
+            -0.5994396,
+            51.1928933
+          ],
+          [
+            -0.6035568,
+            51.191144
+          ],
+          [
+            -0.6066046,
+            51.1897326
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6234665,
+            51.1809306
+          ],
+          [
+            -0.6254729,
+            51.1808193
+          ],
+          [
+            -0.6311879,
+            51.1830176
+          ],
+          [
+            -0.626049,
+            51.180795
+          ],
+          [
+            -0.6284496,
+            51.1759713
+          ],
+          [
+            -0.632372,
+            51.173949
+          ],
+          [
+            -0.6405617,
+            51.1722459
+          ],
+          [
+            -0.6441237,
+            51.1702909
+          ],
+          [
+            -0.6476082,
+            51.1690183
+          ],
+          [
+            -0.6496247,
+            51.1621714
+          ],
+          [
+            -0.6485574,
+            51.1595422
+          ],
+          [
+            -0.647787,
+            51.1560532
+          ],
+          [
+            -0.6451279,
+            51.1394312
+          ],
+          [
+            -0.6441589,
+            51.1329813
+          ],
+          [
+            -0.6327332,
+            51.1317332
+          ],
+          [
+            -0.6301762,
+            51.1287897
+          ],
+          [
+            -0.6228604,
+            51.1181735
+          ],
+          [
+            -0.6271656,
+            51.114645
+          ],
+          [
+            -0.6290661,
+            51.1102879
+          ],
+          [
+            -0.6293782,
+            51.1084301
+          ],
+          [
+            -0.6551398,
+            51.0831183
+          ],
+          [
+            -0.6712543,
+            51.0827719
+          ],
+          [
+            -0.687667,
+            51.085988
+          ],
+          [
+            -0.6957237,
+            51.0843424
+          ],
+          [
+            -0.7109012,
+            51.0879189
+          ],
+          [
+            -0.7185643,
+            51.0885967
+          ],
+          [
+            -0.7256061,
+            51.0879902
+          ],
+          [
+            -0.7296218,
+            51.087863
+          ],
+          [
+            -0.7353522,
+            51.0876914
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760147,
+          51.2373752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5783668,
+          51.2340317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578954,
+          51.2317097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578136,
+          51.2285075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795911,
+          51.2263669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5800033,
+          51.2204189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818331,
+          51.2144611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838826,
+          51.2087937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5857062,
+          51.2058122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5870383,
+          51.2039129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588071,
+          51.2015064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592779,
+          51.196481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958479,
+          51.1947657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5994396,
+          51.1928933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6035568,
+          51.191144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6066046,
+          51.1897326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Inn On The Lake",
+        "atcoCode": "40004411242B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6234665,
+          51.1809306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220D",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254729,
+          51.1808193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Eashing Green",
+        "atcoCode": "40004411219A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6311879,
+          51.1830176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626049,
+          51.180795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Cliffe Road",
+        "atcoCode": "40004411213B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6284496,
+          51.1759713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Primrose Ridge",
+        "atcoCode": "40004411212B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.632372,
+          51.173949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Meadow Close",
+        "atcoCode": "40004411211B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6405617,
+          51.1722459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Ockfields",
+        "atcoCode": "40004411496C",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441237,
+          51.1702909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411194B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6476082,
+          51.1690183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Rodborough School",
+        "atcoCode": "40004411193B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6496247,
+          51.1621714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Witley SCC Depot",
+        "atcoCode": "40004411192B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6485574,
+          51.1595422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "The Star",
+        "atcoCode": "40004411191A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.647787,
+          51.1560532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Gurdon's Lane",
+        "atcoCode": "40004411161B",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6451279,
+          51.1394312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Witley Railway Station",
+        "atcoCode": "40004411159B",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441589,
+          51.1329813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Lane End",
+        "atcoCode": "40004411158A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6327332,
+          51.1317332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Phillips Garage",
+        "atcoCode": "40004411157A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6301762,
+          51.1287897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Winterton Arms",
+        "atcoCode": "40004411155A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228604,
+          51.1181735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Woodside Road",
+        "atcoCode": "40004411154A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6271656,
+          51.114645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Crown Inn",
+        "atcoCode": "40004411153A",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6290661,
+          51.1102879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Turners Mead",
+        "atcoCode": "40004411152A",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6293782,
+          51.1084301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Rodgate Lane",
+        "atcoCode": "40004411823B",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6551398,
+          51.0831183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Petworth Road",
+        "atcoCode": "40004411823C",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6712543,
+          51.0827719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Holdfast Lane",
+        "atcoCode": "40004411823D",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.687667,
+          51.085988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Almshouse Common",
+        "atcoCode": "40004411145A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6957237,
+          51.0843424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Town Hall",
+        "atcoCode": "40004411135A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7109012,
+          51.0879189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Haslemere Railway Station",
+        "atcoCode": "40004411134A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7185643,
+          51.0885967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Wey Hill",
+        "atcoCode": "40004411133A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7256061,
+          51.0879902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Lion Green",
+        "atcoCode": "40004411130A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7296218,
+          51.087863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Shottermill Hindhead Road",
+        "kind": "stop",
+        "name": "Hindhead Road",
+        "atcoCode": "40004411129A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7353522,
+          51.0876914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760147,
+            51.2373752
+          ],
+          [
+            -0.5783668,
+            51.2340317
+          ],
+          [
+            -0.578954,
+            51.2317097
+          ],
+          [
+            -0.578136,
+            51.2285075
+          ],
+          [
+            -0.5795911,
+            51.2263669
+          ],
+          [
+            -0.5800033,
+            51.2204189
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5818331,
+            51.2144611
+          ],
+          [
+            -0.5838826,
+            51.2087937
+          ],
+          [
+            -0.5857062,
+            51.2058122
+          ],
+          [
+            -0.5870383,
+            51.2039129
+          ],
+          [
+            -0.588071,
+            51.2015064
+          ],
+          [
+            -0.592779,
+            51.196481
+          ],
+          [
+            -0.5958479,
+            51.1947657
+          ],
+          [
+            -0.5994396,
+            51.1928933
+          ],
+          [
+            -0.6035568,
+            51.191144
+          ],
+          [
+            -0.6066046,
+            51.1897326
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6234665,
+            51.1809306
+          ],
+          [
+            -0.6254729,
+            51.1808193
+          ],
+          [
+            -0.6284496,
+            51.1759713
+          ],
+          [
+            -0.632372,
+            51.173949
+          ],
+          [
+            -0.6405617,
+            51.1722459
+          ],
+          [
+            -0.6441237,
+            51.1702909
+          ],
+          [
+            -0.6476082,
+            51.1690183
+          ],
+          [
+            -0.6496247,
+            51.1621714
+          ],
+          [
+            -0.6485574,
+            51.1595422
+          ],
+          [
+            -0.647787,
+            51.1560532
+          ],
+          [
+            -0.6451279,
+            51.1394312
+          ],
+          [
+            -0.6441589,
+            51.1329813
+          ],
+          [
+            -0.6327332,
+            51.1317332
+          ],
+          [
+            -0.6301762,
+            51.1287897
+          ],
+          [
+            -0.6228604,
+            51.1181735
+          ],
+          [
+            -0.6271656,
+            51.114645
+          ],
+          [
+            -0.6290661,
+            51.1102879
+          ],
+          [
+            -0.6293782,
+            51.1084301
+          ],
+          [
+            -0.6551398,
+            51.0831183
+          ],
+          [
+            -0.6712543,
+            51.0827719
+          ],
+          [
+            -0.687667,
+            51.085988
+          ],
+          [
+            -0.6957237,
+            51.0843424
+          ],
+          [
+            -0.7109012,
+            51.0879189
+          ],
+          [
+            -0.7185643,
+            51.0885967
+          ],
+          [
+            -0.7256061,
+            51.0879902
+          ],
+          [
+            -0.7296218,
+            51.087863
+          ],
+          [
+            -0.7353522,
+            51.0876914
+          ],
+          [
+            -0.7407542,
+            51.0896201
+          ],
+          [
+            -0.7498644,
+            51.0906711
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760147,
+          51.2373752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5783668,
+          51.2340317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578954,
+          51.2317097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578136,
+          51.2285075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795911,
+          51.2263669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5800033,
+          51.2204189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818331,
+          51.2144611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838826,
+          51.2087937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5857062,
+          51.2058122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5870383,
+          51.2039129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588071,
+          51.2015064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592779,
+          51.196481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958479,
+          51.1947657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5994396,
+          51.1928933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6035568,
+          51.191144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6066046,
+          51.1897326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Inn On The Lake",
+        "atcoCode": "40004411242B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6234665,
+          51.1809306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220D",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254729,
+          51.1808193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Cliffe Road",
+        "atcoCode": "40004411213B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6284496,
+          51.1759713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Primrose Ridge",
+        "atcoCode": "40004411212B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.632372,
+          51.173949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Meadow Close",
+        "atcoCode": "40004411211B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6405617,
+          51.1722459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Ockfields",
+        "atcoCode": "40004411496C",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441237,
+          51.1702909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411194B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6476082,
+          51.1690183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Rodborough School",
+        "atcoCode": "40004411193B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6496247,
+          51.1621714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Witley SCC Depot",
+        "atcoCode": "40004411192B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6485574,
+          51.1595422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "The Star",
+        "atcoCode": "40004411191A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.647787,
+          51.1560532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Gurdon's Lane",
+        "atcoCode": "40004411161B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6451279,
+          51.1394312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Witley Railway Station",
+        "atcoCode": "40004411159B",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441589,
+          51.1329813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Lane End",
+        "atcoCode": "40004411158A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6327332,
+          51.1317332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Phillips Garage",
+        "atcoCode": "40004411157A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6301762,
+          51.1287897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Winterton Arms",
+        "atcoCode": "40004411155A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228604,
+          51.1181735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Woodside Road",
+        "atcoCode": "40004411154A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6271656,
+          51.114645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Crown Inn",
+        "atcoCode": "40004411153A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6290661,
+          51.1102879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Turners Mead",
+        "atcoCode": "40004411152A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6293782,
+          51.1084301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Rodgate Lane",
+        "atcoCode": "40004411823B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6551398,
+          51.0831183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Petworth Road",
+        "atcoCode": "40004411823C",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6712543,
+          51.0827719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Holdfast Lane",
+        "atcoCode": "40004411823D",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.687667,
+          51.085988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Almshouse Common",
+        "atcoCode": "40004411145A",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6957237,
+          51.0843424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Town Hall",
+        "atcoCode": "40004411135A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7109012,
+          51.0879189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Haslemere Railway Station",
+        "atcoCode": "40004411134A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7185643,
+          51.0885967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Wey Hill",
+        "atcoCode": "40004411133A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7256061,
+          51.0879902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Lion Green",
+        "atcoCode": "40004411130A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7296218,
+          51.087863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Hindhead Road",
+        "atcoCode": "40004411129A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7353522,
+          51.0876914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Critchmere Hill",
+        "atcoCode": "40004411128A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7407542,
+          51.0896201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill (Hatchetts Drive)",
+        "kind": "stop",
+        "name": "Hatchetts Drive",
+        "atcoCode": "40004411118A",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7498644,
+          51.0906711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760147,
+            51.2373752
+          ],
+          [
+            -0.5783668,
+            51.2340317
+          ],
+          [
+            -0.578954,
+            51.2317097
+          ],
+          [
+            -0.578136,
+            51.2285075
+          ],
+          [
+            -0.5795911,
+            51.2263669
+          ],
+          [
+            -0.5800033,
+            51.2204189
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5818331,
+            51.2144611
+          ],
+          [
+            -0.5838826,
+            51.2087937
+          ],
+          [
+            -0.5857062,
+            51.2058122
+          ],
+          [
+            -0.5870383,
+            51.2039129
+          ],
+          [
+            -0.588071,
+            51.2015064
+          ],
+          [
+            -0.592779,
+            51.196481
+          ],
+          [
+            -0.5958479,
+            51.1947657
+          ],
+          [
+            -0.5994396,
+            51.1928933
+          ],
+          [
+            -0.6035568,
+            51.191144
+          ],
+          [
+            -0.6066046,
+            51.1897326
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6234665,
+            51.1809306
+          ],
+          [
+            -0.6254729,
+            51.1808193
+          ],
+          [
+            -0.6284496,
+            51.1759713
+          ],
+          [
+            -0.632372,
+            51.173949
+          ],
+          [
+            -0.6405617,
+            51.1722459
+          ],
+          [
+            -0.6441237,
+            51.1702909
+          ],
+          [
+            -0.6476082,
+            51.1690183
+          ],
+          [
+            -0.6496247,
+            51.1621714
+          ],
+          [
+            -0.6485574,
+            51.1595422
+          ],
+          [
+            -0.647787,
+            51.1560532
+          ],
+          [
+            -0.6451279,
+            51.1394312
+          ],
+          [
+            -0.6441589,
+            51.1329813
+          ],
+          [
+            -0.6327332,
+            51.1317332
+          ],
+          [
+            -0.6301762,
+            51.1287897
+          ],
+          [
+            -0.6228604,
+            51.1181735
+          ],
+          [
+            -0.6271656,
+            51.114645
+          ],
+          [
+            -0.6290661,
+            51.1102879
+          ],
+          [
+            -0.6293782,
+            51.1084301
+          ],
+          [
+            -0.6551398,
+            51.0831183
+          ],
+          [
+            -0.6712543,
+            51.0827719
+          ],
+          [
+            -0.687667,
+            51.085988
+          ],
+          [
+            -0.6957237,
+            51.0843424
+          ],
+          [
+            -0.7109012,
+            51.0879189
+          ],
+          [
+            -0.7185643,
+            51.0885967
+          ],
+          [
+            -0.7256061,
+            51.0879902
+          ],
+          [
+            -0.7296218,
+            51.087863
+          ],
+          [
+            -0.7353522,
+            51.0876914
+          ],
+          [
+            -0.7407542,
+            51.0896201
+          ],
+          [
+            -0.7493257,
+            51.0926437
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760147,
+          51.2373752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5783668,
+          51.2340317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578954,
+          51.2317097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578136,
+          51.2285075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795911,
+          51.2263669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5800033,
+          51.2204189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818331,
+          51.2144611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838826,
+          51.2087937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5857062,
+          51.2058122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5870383,
+          51.2039129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588071,
+          51.2015064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592779,
+          51.196481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958479,
+          51.1947657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5994396,
+          51.1928933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6035568,
+          51.191144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6066046,
+          51.1897326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Inn On The Lake",
+        "atcoCode": "40004411242B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6234665,
+          51.1809306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220D",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254729,
+          51.1808193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Cliffe Road",
+        "atcoCode": "40004411213B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6284496,
+          51.1759713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Primrose Ridge",
+        "atcoCode": "40004411212B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.632372,
+          51.173949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Meadow Close",
+        "atcoCode": "40004411211B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6405617,
+          51.1722459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Ockfields",
+        "atcoCode": "40004411496C",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441237,
+          51.1702909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004411194B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6476082,
+          51.1690183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Rodborough School",
+        "atcoCode": "40004411193B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6496247,
+          51.1621714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Witley SCC Depot",
+        "atcoCode": "40004411192B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6485574,
+          51.1595422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "The Star",
+        "atcoCode": "40004411191A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.647787,
+          51.1560532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Gurdon's Lane",
+        "atcoCode": "40004411161B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6451279,
+          51.1394312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Witley Railway Station",
+        "atcoCode": "40004411159B",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6441589,
+          51.1329813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Lane End",
+        "atcoCode": "40004411158A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6327332,
+          51.1317332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Phillips Garage",
+        "atcoCode": "40004411157A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6301762,
+          51.1287897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Winterton Arms",
+        "atcoCode": "40004411155A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6228604,
+          51.1181735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Woodside Road",
+        "atcoCode": "40004411154A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6271656,
+          51.114645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Crown Inn",
+        "atcoCode": "40004411153A",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6290661,
+          51.1102879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Turners Mead",
+        "atcoCode": "40004411152A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6293782,
+          51.1084301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Rodgate Lane",
+        "atcoCode": "40004411823B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6551398,
+          51.0831183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Petworth Road",
+        "atcoCode": "40004411823C",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6712543,
+          51.0827719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Holdfast Lane",
+        "atcoCode": "40004411823D",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.687667,
+          51.085988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Almshouse Common",
+        "atcoCode": "40004411145A",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6957237,
+          51.0843424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Town Hall",
+        "atcoCode": "40004411135A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7109012,
+          51.0879189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Haslemere Railway Station",
+        "atcoCode": "40004411134A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7185643,
+          51.0885967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Wey Hill",
+        "atcoCode": "40004411133A",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7256061,
+          51.0879902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Lion Green",
+        "atcoCode": "40004411130A",
+        "sequence": 45
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7296218,
+          51.087863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Hindhead Road",
+        "atcoCode": "40004411129A",
+        "sequence": 46
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7353522,
+          51.0876914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Critchmere Hill",
+        "atcoCode": "40004411128A",
+        "sequence": 47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7407542,
+          51.0896201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "71",
+        "direction": "Woolmer Hill School",
+        "kind": "stop",
+        "name": "Woolmer Hill School",
+        "atcoCode": "40004411955B",
+        "sequence": 48
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7493257,
+          51.0926437
+        ]
+      }
+    }
+  ]
+}

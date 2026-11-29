@@ -1,0 +1,36 @@
+{
+  "route": "91",
+  "generatedAt": "2026-07-01T14:55:29.139Z",
+  "routeId": "132932",
+  "directions": [
+    {
+      "id": "91-1-woking-station",
+      "name": "Woking Station",
+      "stopCount": 55,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Woking Railway Station"
+    },
+    {
+      "id": "91-0-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 53,
+      "firstStop": "Woking Railway Station",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "91-0-pirbright-white-hart",
+      "name": "Pirbright White Hart",
+      "stopCount": 24,
+      "firstStop": "Woking Railway Station",
+      "lastStop": "White Hart"
+    },
+    {
+      "id": "91-0-knaphill-sainsburys",
+      "name": "Knaphill Sainsburys",
+      "stopCount": 22,
+      "firstStop": "Woking Railway Station",
+      "lastStop": "Sainsbury's"
+    }
+  ],
+  "uniqueStopCount": 106
+}

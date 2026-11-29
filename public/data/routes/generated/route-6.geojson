@@ -1,0 +1,745 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 6 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5756896,
+            51.2372364
+          ],
+          [
+            -0.5724741,
+            51.2369904
+          ],
+          [
+            -0.5659777,
+            51.238143
+          ],
+          [
+            -0.5638509,
+            51.2411204
+          ],
+          [
+            -0.5615007,
+            51.2434385
+          ],
+          [
+            -0.5558208,
+            51.2468487
+          ],
+          [
+            -0.554722,
+            51.247627
+          ],
+          [
+            -0.5526762,
+            51.2511712
+          ],
+          [
+            -0.5491253,
+            51.2551828
+          ],
+          [
+            -0.5448079,
+            51.2593917
+          ],
+          [
+            -0.5399352,
+            51.2616511
+          ],
+          [
+            -0.5384232,
+            51.2605171
+          ],
+          [
+            -0.539394,
+            51.257913
+          ],
+          [
+            -0.5338319,
+            51.2561703
+          ],
+          [
+            -0.5363378,
+            51.2548798
+          ],
+          [
+            -0.5376954,
+            51.2527386
+          ],
+          [
+            -0.5339822,
+            51.2514422
+          ],
+          [
+            -0.5299914,
+            51.2516709
+          ],
+          [
+            -0.534049,
+            51.256119
+          ],
+          [
+            -0.5397442,
+            51.257728
+          ],
+          [
+            -0.5387544,
+            51.2604673
+          ],
+          [
+            -0.5408189,
+            51.261806
+          ],
+          [
+            -0.544442,
+            51.260556
+          ],
+          [
+            -0.5459171,
+            51.2578498
+          ],
+          [
+            -0.5477799,
+            51.2560384
+          ],
+          [
+            -0.5517644,
+            51.2519153
+          ],
+          [
+            -0.5540328,
+            51.2481215
+          ],
+          [
+            -0.5571567,
+            51.245822
+          ],
+          [
+            -0.5610492,
+            51.2436758
+          ],
+          [
+            -0.5641091,
+            51.2401883
+          ],
+          [
+            -0.565882,
+            51.2379979
+          ],
+          [
+            -0.5719748,
+            51.2369214
+          ],
+          [
+            -0.575666,
+            51.236681
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985T",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5756896,
+          51.2372364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5724741,
+          51.2369904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "G Live",
+        "atcoCode": "40004407251A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5659777,
+          51.238143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "London Road Railway Station",
+        "atcoCode": "40004407250A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5638509,
+          51.2411204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Ennismore Avenue",
+        "atcoCode": "40004407249A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5615007,
+          51.2434385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Avonmore Avenue",
+        "atcoCode": "40004407248A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5558208,
+          51.2468487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Elgin Gardens",
+        "atcoCode": "40004407247A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.554722,
+          51.247627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Ganghill",
+        "atcoCode": "40004407246A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5526762,
+          51.2511712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Highclere",
+        "atcoCode": "40004407245A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5491253,
+          51.2551828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Burpham Shops",
+        "atcoCode": "40004407244A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5448079,
+          51.2593917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Winterhill Way",
+        "atcoCode": "40004407284A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5399352,
+          51.2616511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Glendale Drive",
+        "atcoCode": "40004407242B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5384232,
+          51.2605171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "New Inn Lane",
+        "atcoCode": "40004407285A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.539394,
+          51.257913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Merrow Lane",
+        "atcoCode": "40004407265A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5338319,
+          51.2561703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Fitzjohn Close",
+        "atcoCode": "40004407287A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5363378,
+          51.2548798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Greenhill Gardens",
+        "atcoCode": "40004407402A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5376954,
+          51.2527386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Baldwin Crescent",
+        "atcoCode": "40004407401A",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5339822,
+          51.2514422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Kingfisher Drive Shops",
+        "atcoCode": "40004407266B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5299914,
+          51.2516709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Merrow Lane",
+        "atcoCode": "40004407286A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.534049,
+          51.256119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "New Inn Lane",
+        "atcoCode": "40004407241A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5397442,
+          51.257728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Glendale Drive",
+        "atcoCode": "40004407242A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5387544,
+          51.2604673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Winterhill Way",
+        "atcoCode": "40004407243A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5408189,
+          51.261806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Sainsbury's",
+        "atcoCode": "40004407458A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.544442,
+          51.260556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Burpham Shops",
+        "atcoCode": "40004407244B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5459171,
+          51.2578498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Woodruff Avenue",
+        "atcoCode": "40004407245B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5477799,
+          51.2560384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Ganghill",
+        "atcoCode": "40004407246B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5517644,
+          51.2519153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Elgin Gardens",
+        "atcoCode": "40004407247B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5540328,
+          51.2481215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Avonmore Avenue",
+        "atcoCode": "40004407248B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5571567,
+          51.245822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Ennismore Avenue",
+        "atcoCode": "40004407249B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5610492,
+          51.2436758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "London Road Railway Station",
+        "atcoCode": "40004407250B",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5641091,
+          51.2401883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "G Live",
+        "atcoCode": "40004407251B",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.565882,
+          51.2379979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407326A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5719748,
+          51.2369214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "6",
+        "direction": "Friary Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985X",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.575666,
+          51.236681
+        ]
+      }
+    }
+  ]
+}

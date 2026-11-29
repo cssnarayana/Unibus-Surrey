@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 1,
+  "route": "2",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford local",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 2,
+  "notes": "Discovered in the live Stagecoach feed. Planned Guildford local expansion route.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-2.geojson"
+  },
+  "gtfs": {
+    "routeId": "4148",
+    "candidateRouteCount": 22,
+    "selectedTripCount": 492,
+    "extractedDirectionCount": 4
+  },
+  "directions": [
+    {
+      "id": "2-1-k2-leisure-centre",
+      "directionId": "1",
+      "name": "K2 Leisure Centre",
+      "representativeTripId": "VJ01ade215b9aa62baee60420440f5b1242f1d1b8e",
+      "stopCount": 30,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0010",
+          "naptanCode": "wsxajmap",
+          "name": "Yewlands Walk",
+          "lat": 51.1091587,
+          "lon": -0.2320498,
+          "arrivalTime": "09:38:00",
+          "departureTime": "09:38:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0011",
+          "naptanCode": "wsxajmat",
+          "name": "Stoneycroft Walk",
+          "lat": 51.1097518,
+          "lon": -0.2349986,
+          "arrivalTime": "09:38:00",
+          "departureTime": "09:38:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0144",
+          "naptanCode": "wsxajtma",
+          "name": "Tern Road",
+          "lat": 51.1106544,
+          "lon": -0.2328356,
+          "arrivalTime": "09:39:00",
+          "departureTime": "09:39:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0012",
+          "naptanCode": "wsxajmaw",
+          "name": "Dobbins Place",
+          "lat": 51.111182,
+          "lon": -0.22963,
+          "arrivalTime": "09:41:00",
+          "departureTime": "09:41:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0008",
+          "naptanCode": "wsxajmaj",
+          "name": "Capsey Road",
+          "lat": 51.1132973,
+          "lon": -0.2262342,
+          "arrivalTime": "09:42:00",
+          "departureTime": "09:42:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0007",
+          "naptanCode": "wsxajmag",
+          "name": "Ifield Mill",
+          "lat": 51.1153879,
+          "lon": -0.2223679,
+          "arrivalTime": "09:43:00",
+          "departureTime": "09:43:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0058",
+          "naptanCode": "wsxajpad",
+          "name": "Ifield Station",
+          "lat": 51.1169484,
+          "lon": -0.2155926,
+          "arrivalTime": "09:45:00",
+          "departureTime": "09:45:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0063",
+          "naptanCode": "wsxajpat",
+          "name": "Ifield Parade",
+          "lat": 51.1220253,
+          "lon": -0.2129677,
+          "arrivalTime": "09:47:00",
+          "departureTime": "09:47:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0065",
+          "naptanCode": "wsxajpda",
+          "name": "Ifield Green",
+          "lat": 51.1241,
+          "lon": -0.210473,
+          "arrivalTime": "09:47:00",
+          "departureTime": "09:47:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0145",
+          "naptanCode": "wsxajtmd",
+          "name": "Graffham Close",
+          "lat": 51.1259821,
+          "lon": -0.2076702,
+          "arrivalTime": "09:48:00",
+          "departureTime": "09:48:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0115",
+          "naptanCode": "wsxajtag",
+          "name": "Climping Road",
+          "lat": 51.1263298,
+          "lon": -0.2051273,
+          "arrivalTime": "09:49:00",
+          "departureTime": "09:49:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0118",
+          "naptanCode": "wsxajtap",
+          "name": "Ifield Drive",
+          "lat": 51.1231432,
+          "lon": -0.2002492,
+          "arrivalTime": "09:50:00",
+          "departureTime": "09:50:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0330",
+          "naptanCode": "wsxamgjp",
+          "name": "Ewhurst Road",
+          "lat": 51.1211346,
+          "lon": -0.1971264,
+          "arrivalTime": "09:51:00",
+          "departureTime": "09:51:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0334",
+          "naptanCode": "wsxamgmd",
+          "name": "The Apple Tree",
+          "lat": 51.1187956,
+          "lon": -0.1988178,
+          "arrivalTime": "09:52:00",
+          "departureTime": "09:52:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0336",
+          "naptanCode": "wsxamgmj",
+          "name": "Crawley Hospital",
+          "lat": 51.1176064,
+          "lon": -0.1963493,
+          "arrivalTime": "09:53:00",
+          "departureTime": "09:53:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0338",
+          "naptanCode": "wsxamgmt",
+          "name": "Smalls Mead",
+          "lat": 51.1158919,
+          "lon": -0.1936442,
+          "arrivalTime": "09:53:00",
+          "departureTime": "09:53:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0339",
+          "naptanCode": "wsxamgmw",
+          "name": "Orchard Street",
+          "lat": 51.1156789,
+          "lon": -0.1920809,
+          "arrivalTime": "09:54:00",
+          "departureTime": "09:54:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0306",
+          "naptanCode": "wsxamdwd",
+          "name": "Broadway",
+          "lat": 51.1158864,
+          "lon": -0.1880579,
+          "arrivalTime": "09:56:00",
+          "departureTime": "09:56:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0292",
+          "naptanCode": "wsxamdpd",
+          "name": "Bus Station",
+          "lat": 51.1135017,
+          "lon": -0.1867939,
+          "arrivalTime": "09:58:00",
+          "departureTime": "10:00:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0514",
+          "naptanCode": "wsxgdptw",
+          "name": "Arora Hotel",
+          "lat": 51.110737,
+          "lon": -0.182459,
+          "arrivalTime": "10:01:00",
+          "departureTime": "10:01:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "4400CY0268",
+          "naptanCode": "wsxamdat",
+          "name": "Southgate Avenue North",
+          "lat": 51.1085101,
+          "lon": -0.1821321,
+          "arrivalTime": "10:02:00",
+          "departureTime": "10:02:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "4400CY0245",
+          "naptanCode": "wsxamapj",
+          "name": "Loppets Road",
+          "lat": 51.10653,
+          "lon": -0.177439,
+          "arrivalTime": "10:04:00",
+          "departureTime": "10:04:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "4400CY0247",
+          "naptanCode": "wsxamapt",
+          "name": "Brantridge Road",
+          "lat": 51.1069249,
+          "lon": -0.1733232,
+          "arrivalTime": "10:04:00",
+          "departureTime": "10:04:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "4400CY0252",
+          "naptanCode": "wsxamatj",
+          "name": "The Charcoal Burner",
+          "lat": 51.1068719,
+          "lon": -0.1687827,
+          "arrivalTime": "10:06:00",
+          "departureTime": "10:06:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "4400CY0254",
+          "naptanCode": "wsxamatp",
+          "name": "Weirbrook",
+          "lat": 51.103287,
+          "lon": -0.1712955,
+          "arrivalTime": "10:07:00",
+          "departureTime": "10:07:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "4400CY0256",
+          "naptanCode": "wsxamawa",
+          "name": "Whistler Close",
+          "lat": 51.1021043,
+          "lon": -0.1779126,
+          "arrivalTime": "10:08:00",
+          "departureTime": "10:08:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "4400CY0258",
+          "naptanCode": "wsxamawg",
+          "name": "Nash Road",
+          "lat": 51.1008128,
+          "lon": -0.182177,
+          "arrivalTime": "10:09:00",
+          "departureTime": "10:09:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "4400CY0259",
+          "naptanCode": "wsxamawj",
+          "name": "Canterbury Road",
+          "lat": 51.099654,
+          "lon": -0.185708,
+          "arrivalTime": "10:09:00",
+          "departureTime": "10:09:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "4400CY0262",
+          "naptanCode": "wsxamawt",
+          "name": "Thomas Bennett School",
+          "lat": 51.1017185,
+          "lon": -0.1901259,
+          "arrivalTime": "10:11:00",
+          "departureTime": "10:11:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "4400CY0534",
+          "naptanCode": "wsxgdtaj",
+          "name": "K2 Leisure Centre",
+          "lat": 51.0977387,
+          "lon": -0.192138,
+          "arrivalTime": "10:13:00",
+          "departureTime": "10:13:00"
+        }
+      ]
+    },
+    {
+      "id": "2-0-ifield-west-yewlands-walk",
+      "directionId": "0",
+      "name": "Ifield West, Yewlands Walk",
+      "representativeTripId": "VJ02bf93434208bce76c3ae66d864083e5bc5b6f03",
+      "stopCount": 30,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0534",
+          "naptanCode": "wsxgdtaj",
+          "name": "K2 Leisure Centre",
+          "lat": 51.0977387,
+          "lon": -0.192138,
+          "arrivalTime": "14:43:00",
+          "departureTime": "14:43:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0341",
+          "naptanCode": "wsxamgpd",
+          "name": "Broadfield Park",
+          "lat": 51.0976249,
+          "lon": -0.1934993,
+          "arrivalTime": "14:43:00",
+          "departureTime": "14:43:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0261",
+          "naptanCode": "wsxamawp",
+          "name": "Thomas Bennett School",
+          "lat": 51.1017509,
+          "lon": -0.1898961,
+          "arrivalTime": "14:46:00",
+          "departureTime": "14:46:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0260",
+          "naptanCode": "wsxamawm",
+          "name": "Canterbury Road",
+          "lat": 51.099783,
+          "lon": -0.185902,
+          "arrivalTime": "14:47:00",
+          "departureTime": "14:47:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0257",
+          "naptanCode": "wsxamawd",
+          "name": "Nash Road",
+          "lat": 51.1008613,
+          "lon": -0.1824036,
+          "arrivalTime": "14:47:00",
+          "departureTime": "14:47:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0255",
+          "naptanCode": "wsxamatw",
+          "name": "Whistler Close",
+          "lat": 51.1022626,
+          "lon": -0.1776779,
+          "arrivalTime": "14:49:00",
+          "departureTime": "14:49:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0253",
+          "naptanCode": "wsxamatm",
+          "name": "Weirbrook",
+          "lat": 51.103554,
+          "lon": -0.1711135,
+          "arrivalTime": "14:50:00",
+          "departureTime": "14:50:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0248",
+          "naptanCode": "wsxamapw",
+          "name": "The Charcoal Burner",
+          "lat": 51.1071527,
+          "lon": -0.1694858,
+          "arrivalTime": "14:52:00",
+          "departureTime": "14:52:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0246",
+          "naptanCode": "wsxamapm",
+          "name": "Brantridge Road",
+          "lat": 51.1066833,
+          "lon": -0.1739756,
+          "arrivalTime": "14:52:00",
+          "departureTime": "14:52:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0244",
+          "naptanCode": "wsxamapg",
+          "name": "Loppets Road",
+          "lat": 51.1065751,
+          "lon": -0.177994,
+          "arrivalTime": "14:53:00",
+          "departureTime": "14:53:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0267",
+          "naptanCode": "wsxamdap",
+          "name": "Southgate Avenue North",
+          "lat": 51.10866,
+          "lon": -0.182483,
+          "arrivalTime": "14:55:00",
+          "departureTime": "14:55:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0420",
+          "naptanCode": "wsxgdptg",
+          "name": "Town Centre South",
+          "lat": 51.1124256,
+          "lon": -0.1829357,
+          "arrivalTime": "14:56:00",
+          "departureTime": "14:56:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0298",
+          "naptanCode": "wsxamdta",
+          "name": "Bus Station",
+          "lat": 51.1134441,
+          "lon": -0.187139,
+          "arrivalTime": "14:58:00",
+          "departureTime": "15:01:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0301",
+          "naptanCode": "wsxamdtj",
+          "name": "Broadway",
+          "lat": 51.1161504,
+          "lon": -0.1882619,
+          "arrivalTime": "15:02:00",
+          "departureTime": "15:02:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0340",
+          "naptanCode": "wsxamgpa",
+          "name": "Orchard Street",
+          "lat": 51.1154763,
+          "lon": -0.1917745,
+          "arrivalTime": "15:04:00",
+          "departureTime": "15:04:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0337",
+          "naptanCode": "wsxamgmp",
+          "name": "Crawley Hospital",
+          "lat": 51.117116,
+          "lon": -0.196025,
+          "arrivalTime": "15:06:00",
+          "departureTime": "15:06:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0335",
+          "naptanCode": "wsxamgmg",
+          "name": "The Apple Tree",
+          "lat": 51.1185967,
+          "lon": -0.1987541,
+          "arrivalTime": "15:06:00",
+          "departureTime": "15:06:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0331",
+          "naptanCode": "wsxamgjt",
+          "name": "Ewhurst Road",
+          "lat": 51.1213188,
+          "lon": -0.1979909,
+          "arrivalTime": "15:08:00",
+          "departureTime": "15:08:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0117",
+          "naptanCode": "wsxajtam",
+          "name": "Ifield Drive",
+          "lat": 51.1233033,
+          "lon": -0.2007146,
+          "arrivalTime": "15:09:00",
+          "departureTime": "15:09:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0116",
+          "naptanCode": "wsxajtaj",
+          "name": "Climping Road",
+          "lat": 51.1259942,
+          "lon": -0.2049402,
+          "arrivalTime": "15:10:00",
+          "departureTime": "15:10:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "4400CY0114",
+          "naptanCode": "wsxajtad",
+          "name": "Graffham Close",
+          "lat": 51.1257322,
+          "lon": -0.2077942,
+          "arrivalTime": "15:11:00",
+          "departureTime": "15:11:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "4400CY0064",
+          "naptanCode": "wsxajpaw",
+          "name": "Ifield Green",
+          "lat": 51.1239902,
+          "lon": -0.2103196,
+          "arrivalTime": "15:12:00",
+          "departureTime": "15:12:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "4400CY0062",
+          "naptanCode": "wsxajpap",
+          "name": "Ifield Parade",
+          "lat": 51.1219159,
+          "lon": -0.2128719,
+          "arrivalTime": "15:14:00",
+          "departureTime": "15:14:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "4400CY0061",
+          "naptanCode": "wsxajpam",
+          "name": "Shipley Road",
+          "lat": 51.1192227,
+          "lon": -0.2161194,
+          "arrivalTime": "15:15:00",
+          "departureTime": "15:15:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "4400CY0059",
+          "naptanCode": "wsxajpag",
+          "name": "Ifield Station",
+          "lat": 51.1171617,
+          "lon": -0.2154272,
+          "arrivalTime": "15:15:00",
+          "departureTime": "15:15:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "4400CY0060",
+          "naptanCode": "wsxajpaj",
+          "name": "Tangmere Road",
+          "lat": 51.1168829,
+          "lon": -0.2171954,
+          "arrivalTime": "15:16:00",
+          "departureTime": "15:16:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "4400CY0014",
+          "naptanCode": "wsxajmdg",
+          "name": "Ifield Mill",
+          "lat": 51.1151093,
+          "lon": -0.2223786,
+          "arrivalTime": "15:17:00",
+          "departureTime": "15:17:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "4400CY0013",
+          "naptanCode": "wsxajmda",
+          "name": "Capsey Road",
+          "lat": 51.1133349,
+          "lon": -0.225747,
+          "arrivalTime": "15:18:00",
+          "departureTime": "15:18:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "4400CY0009",
+          "naptanCode": "wsxajmam",
+          "name": "Hanbury Road",
+          "lat": 51.111271,
+          "lon": -0.228383,
+          "arrivalTime": "15:18:00",
+          "departureTime": "15:18:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "4400CY0010",
+          "naptanCode": "wsxajmap",
+          "name": "Yewlands Walk",
+          "lat": 51.1091587,
+          "lon": -0.2320498,
+          "arrivalTime": "15:20:00",
+          "departureTime": "15:20:00"
+        }
+      ]
+    },
+    {
+      "id": "2-1-tilgate-thomas-bennett-sch",
+      "directionId": "1",
+      "name": "Tilgate, Thomas Bennett Sch",
+      "representativeTripId": "VJ0518b21d0f0a618398ca7d8431182e0e1f6698a6",
+      "stopCount": 29,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0010",
+          "naptanCode": "wsxajmap",
+          "name": "Yewlands Walk",
+          "lat": 51.1091587,
+          "lon": -0.2320498,
+          "arrivalTime": "22:10:00",
+          "departureTime": "22:10:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0011",
+          "naptanCode": "wsxajmat",
+          "name": "Stoneycroft Walk",
+          "lat": 51.1097518,
+          "lon": -0.2349986,
+          "arrivalTime": "22:10:00",
+          "departureTime": "22:10:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0144",
+          "naptanCode": "wsxajtma",
+          "name": "Tern Road",
+          "lat": 51.1106544,
+          "lon": -0.2328356,
+          "arrivalTime": "22:11:00",
+          "departureTime": "22:11:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0012",
+          "naptanCode": "wsxajmaw",
+          "name": "Dobbins Place",
+          "lat": 51.111182,
+          "lon": -0.22963,
+          "arrivalTime": "22:13:00",
+          "departureTime": "22:13:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0008",
+          "naptanCode": "wsxajmaj",
+          "name": "Capsey Road",
+          "lat": 51.1132973,
+          "lon": -0.2262342,
+          "arrivalTime": "22:13:00",
+          "departureTime": "22:13:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0007",
+          "naptanCode": "wsxajmag",
+          "name": "Ifield Mill",
+          "lat": 51.1153879,
+          "lon": -0.2223679,
+          "arrivalTime": "22:14:00",
+          "departureTime": "22:14:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0058",
+          "naptanCode": "wsxajpad",
+          "name": "Ifield Station",
+          "lat": 51.1169484,
+          "lon": -0.2155926,
+          "arrivalTime": "22:15:00",
+          "departureTime": "22:15:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0063",
+          "naptanCode": "wsxajpat",
+          "name": "Ifield Parade",
+          "lat": 51.1220253,
+          "lon": -0.2129677,
+          "arrivalTime": "22:17:00",
+          "departureTime": "22:17:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0065",
+          "naptanCode": "wsxajpda",
+          "name": "Ifield Green",
+          "lat": 51.1241,
+          "lon": -0.210473,
+          "arrivalTime": "22:17:00",
+          "departureTime": "22:17:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0145",
+          "naptanCode": "wsxajtmd",
+          "name": "Graffham Close",
+          "lat": 51.1259821,
+          "lon": -0.2076702,
+          "arrivalTime": "22:18:00",
+          "departureTime": "22:18:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0115",
+          "naptanCode": "wsxajtag",
+          "name": "Climping Road",
+          "lat": 51.1263298,
+          "lon": -0.2051273,
+          "arrivalTime": "22:18:00",
+          "departureTime": "22:18:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0118",
+          "naptanCode": "wsxajtap",
+          "name": "Ifield Drive",
+          "lat": 51.1231432,
+          "lon": -0.2002492,
+          "arrivalTime": "22:20:00",
+          "departureTime": "22:20:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0330",
+          "naptanCode": "wsxamgjp",
+          "name": "Ewhurst Road",
+          "lat": 51.1211346,
+          "lon": -0.1971264,
+          "arrivalTime": "22:20:00",
+          "departureTime": "22:20:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0334",
+          "naptanCode": "wsxamgmd",
+          "name": "The Apple Tree",
+          "lat": 51.1187956,
+          "lon": -0.1988178,
+          "arrivalTime": "22:21:00",
+          "departureTime": "22:21:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0336",
+          "naptanCode": "wsxamgmj",
+          "name": "Crawley Hospital",
+          "lat": 51.1176064,
+          "lon": -0.1963493,
+          "arrivalTime": "22:22:00",
+          "departureTime": "22:22:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0338",
+          "naptanCode": "wsxamgmt",
+          "name": "Smalls Mead",
+          "lat": 51.1158919,
+          "lon": -0.1936442,
+          "arrivalTime": "22:22:00",
+          "departureTime": "22:22:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0339",
+          "naptanCode": "wsxamgmw",
+          "name": "Orchard Street",
+          "lat": 51.1156789,
+          "lon": -0.1920809,
+          "arrivalTime": "22:22:00",
+          "departureTime": "22:22:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0306",
+          "naptanCode": "wsxamdwd",
+          "name": "Broadway",
+          "lat": 51.1158864,
+          "lon": -0.1880579,
+          "arrivalTime": "22:24:00",
+          "departureTime": "22:24:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0292",
+          "naptanCode": "wsxamdpd",
+          "name": "Bus Station",
+          "lat": 51.1135017,
+          "lon": -0.1867939,
+          "arrivalTime": "22:25:00",
+          "departureTime": "22:27:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0514",
+          "naptanCode": "wsxgdptw",
+          "name": "Arora Hotel",
+          "lat": 51.110737,
+          "lon": -0.182459,
+          "arrivalTime": "22:28:00",
+          "departureTime": "22:28:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "4400CY0268",
+          "naptanCode": "wsxamdat",
+          "name": "Southgate Avenue North",
+          "lat": 51.1085101,
+          "lon": -0.1821321,
+          "arrivalTime": "22:29:00",
+          "departureTime": "22:29:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "4400CY0245",
+          "naptanCode": "wsxamapj",
+          "name": "Loppets Road",
+          "lat": 51.10653,
+          "lon": -0.177439,
+          "arrivalTime": "22:30:00",
+          "departureTime": "22:30:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "4400CY0247",
+          "naptanCode": "wsxamapt",
+          "name": "Brantridge Road",
+          "lat": 51.1069249,
+          "lon": -0.1733232,
+          "arrivalTime": "22:31:00",
+          "departureTime": "22:31:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "4400CY0252",
+          "naptanCode": "wsxamatj",
+          "name": "The Charcoal Burner",
+          "lat": 51.1068719,
+          "lon": -0.1687827,
+          "arrivalTime": "22:32:00",
+          "departureTime": "22:32:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "4400CY0254",
+          "naptanCode": "wsxamatp",
+          "name": "Weirbrook",
+          "lat": 51.103287,
+          "lon": -0.1712955,
+          "arrivalTime": "22:32:00",
+          "departureTime": "22:32:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "4400CY0256",
+          "naptanCode": "wsxamawa",
+          "name": "Whistler Close",
+          "lat": 51.1021043,
+          "lon": -0.1779126,
+          "arrivalTime": "22:33:00",
+          "departureTime": "22:33:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "4400CY0258",
+          "naptanCode": "wsxamawg",
+          "name": "Nash Road",
+          "lat": 51.1008128,
+          "lon": -0.182177,
+          "arrivalTime": "22:34:00",
+          "departureTime": "22:34:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "4400CY0259",
+          "naptanCode": "wsxamawj",
+          "name": "Canterbury Road",
+          "lat": 51.099654,
+          "lon": -0.185708,
+          "arrivalTime": "22:35:00",
+          "departureTime": "22:35:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "4400CY0262",
+          "naptanCode": "wsxamawt",
+          "name": "Thomas Bennett School",
+          "lat": 51.1017185,
+          "lon": -0.1901259,
+          "arrivalTime": "22:36:00",
+          "departureTime": "22:36:00"
+        }
+      ]
+    },
+    {
+      "id": "2-1-hazelwick-school",
+      "directionId": "1",
+      "name": "Hazelwick School",
+      "representativeTripId": "VJ3f88c5e955cf3653814d20bd2fae29e6b139f25d",
+      "stopCount": 23,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "4400CY0010",
+          "naptanCode": "wsxajmap",
+          "name": "Yewlands Walk",
+          "lat": 51.1091587,
+          "lon": -0.2320498,
+          "arrivalTime": "07:42:00",
+          "departureTime": "07:42:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "4400CY0011",
+          "naptanCode": "wsxajmat",
+          "name": "Stoneycroft Walk",
+          "lat": 51.1097518,
+          "lon": -0.2349986,
+          "arrivalTime": "07:43:00",
+          "departureTime": "07:43:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "4400CY0144",
+          "naptanCode": "wsxajtma",
+          "name": "Tern Road",
+          "lat": 51.1106544,
+          "lon": -0.2328356,
+          "arrivalTime": "07:44:00",
+          "departureTime": "07:44:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "4400CY0012",
+          "naptanCode": "wsxajmaw",
+          "name": "Dobbins Place",
+          "lat": 51.111182,
+          "lon": -0.22963,
+          "arrivalTime": "07:46:00",
+          "departureTime": "07:46:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "4400CY0008",
+          "naptanCode": "wsxajmaj",
+          "name": "Capsey Road",
+          "lat": 51.1132973,
+          "lon": -0.2262342,
+          "arrivalTime": "07:47:00",
+          "departureTime": "07:47:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "4400CY0007",
+          "naptanCode": "wsxajmag",
+          "name": "Ifield Mill",
+          "lat": 51.1153879,
+          "lon": -0.2223679,
+          "arrivalTime": "07:48:00",
+          "departureTime": "07:48:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "4400CY0058",
+          "naptanCode": "wsxajpad",
+          "name": "Ifield Station",
+          "lat": 51.1169484,
+          "lon": -0.2155926,
+          "arrivalTime": "07:50:00",
+          "departureTime": "07:50:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "4400CY0063",
+          "naptanCode": "wsxajpat",
+          "name": "Ifield Parade",
+          "lat": 51.1220253,
+          "lon": -0.2129677,
+          "arrivalTime": "07:52:00",
+          "departureTime": "07:52:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "4400CY0065",
+          "naptanCode": "wsxajpda",
+          "name": "Ifield Green",
+          "lat": 51.1241,
+          "lon": -0.210473,
+          "arrivalTime": "07:53:00",
+          "departureTime": "07:53:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "4400CY0145",
+          "naptanCode": "wsxajtmd",
+          "name": "Graffham Close",
+          "lat": 51.1259821,
+          "lon": -0.2076702,
+          "arrivalTime": "07:54:00",
+          "departureTime": "07:54:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "4400CY0115",
+          "naptanCode": "wsxajtag",
+          "name": "Climping Road",
+          "lat": 51.1263298,
+          "lon": -0.2051273,
+          "arrivalTime": "07:55:00",
+          "departureTime": "07:55:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "4400CY0118",
+          "naptanCode": "wsxajtap",
+          "name": "Ifield Drive",
+          "lat": 51.1231432,
+          "lon": -0.2002492,
+          "arrivalTime": "07:56:00",
+          "departureTime": "07:56:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "4400CY0330",
+          "naptanCode": "wsxamgjp",
+          "name": "Ewhurst Road",
+          "lat": 51.1211346,
+          "lon": -0.1971264,
+          "arrivalTime": "07:58:00",
+          "departureTime": "07:58:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "4400CY0334",
+          "naptanCode": "wsxamgmd",
+          "name": "The Apple Tree",
+          "lat": 51.1187956,
+          "lon": -0.1988178,
+          "arrivalTime": "07:59:00",
+          "departureTime": "07:59:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "4400CY0336",
+          "naptanCode": "wsxamgmj",
+          "name": "Crawley Hospital",
+          "lat": 51.1176064,
+          "lon": -0.1963493,
+          "arrivalTime": "08:00:00",
+          "departureTime": "08:00:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "4400CY0338",
+          "naptanCode": "wsxamgmt",
+          "name": "Smalls Mead",
+          "lat": 51.1158919,
+          "lon": -0.1936442,
+          "arrivalTime": "08:00:00",
+          "departureTime": "08:00:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "4400CY0339",
+          "naptanCode": "wsxamgmw",
+          "name": "Orchard Street",
+          "lat": 51.1156789,
+          "lon": -0.1920809,
+          "arrivalTime": "08:01:00",
+          "departureTime": "08:01:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "4400CY0306",
+          "naptanCode": "wsxamdwd",
+          "name": "Broadway",
+          "lat": 51.1158864,
+          "lon": -0.1880579,
+          "arrivalTime": "08:03:00",
+          "departureTime": "08:03:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "4400CY0292",
+          "naptanCode": "wsxamdpd",
+          "name": "Bus Station",
+          "lat": 51.1135017,
+          "lon": -0.1867939,
+          "arrivalTime": "08:05:00",
+          "departureTime": "08:06:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "4400CY0574",
+          "naptanCode": "wsxgpdmg",
+          "name": "Northgate Avenue South",
+          "lat": 51.1175028,
+          "lon": -0.1803789,
+          "arrivalTime": "08:08:00",
+          "departureTime": "08:08:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "4400CY0572",
+          "naptanCode": "wsxgpdmd",
+          "name": "Northgate Avenue Central",
+          "lat": 51.1189252,
+          "lon": -0.1781654,
+          "arrivalTime": "08:08:00",
+          "departureTime": "08:08:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "4400CY0576",
+          "naptanCode": "wsxgpdjw",
+          "name": "Northgate Avenue North",
+          "lat": 51.1234154,
+          "lon": -0.1725728,
+          "arrivalTime": "08:10:00",
+          "departureTime": "08:10:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "4400CY0207",
+          "naptanCode": "wsxajwta",
+          "name": "Hazelwick School",
+          "lat": 51.1253611,
+          "lon": -0.1681802,
+          "arrivalTime": "08:12:00",
+          "departureTime": "08:12:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "4400CY0010",
+      "naptanCode": "wsxajmap",
+      "name": "Yewlands Walk",
+      "lat": 51.1091587,
+      "lon": -0.2320498
+    },
+    {
+      "atcoCode": "4400CY0011",
+      "naptanCode": "wsxajmat",
+      "name": "Stoneycroft Walk",
+      "lat": 51.1097518,
+      "lon": -0.2349986
+    },
+    {
+      "atcoCode": "4400CY0144",
+      "naptanCode": "wsxajtma",
+      "name": "Tern Road",
+      "lat": 51.1106544,
+      "lon": -0.2328356
+    },
+    {
+      "atcoCode": "4400CY0012",
+      "naptanCode": "wsxajmaw",
+      "name": "Dobbins Place",
+      "lat": 51.111182,
+      "lon": -0.22963
+    },
+    {
+      "atcoCode": "4400CY0008",
+      "naptanCode": "wsxajmaj",
+      "name": "Capsey Road",
+      "lat": 51.1132973,
+      "lon": -0.2262342
+    },
+    {
+      "atcoCode": "4400CY0007",
+      "naptanCode": "wsxajmag",
+      "name": "Ifield Mill",
+      "lat": 51.1153879,
+      "lon": -0.2223679
+    },
+    {
+      "atcoCode": "4400CY0058",
+      "naptanCode": "wsxajpad",
+      "name": "Ifield Station",
+      "lat": 51.1169484,
+      "lon": -0.2155926
+    },
+    {
+      "atcoCode": "4400CY0063",
+      "naptanCode": "wsxajpat",
+      "name": "Ifield Parade",
+      "lat": 51.1220253,
+      "lon": -0.2129677
+    },
+    {
+      "atcoCode": "4400CY0065",
+      "naptanCode": "wsxajpda",
+      "name": "Ifield Green",
+      "lat": 51.1241,
+      "lon": -0.210473
+    },
+    {
+      "atcoCode": "4400CY0145",
+      "naptanCode": "wsxajtmd",
+      "name": "Graffham Close",
+      "lat": 51.1259821,
+      "lon": -0.2076702
+    },
+    {
+      "atcoCode": "4400CY0115",
+      "naptanCode": "wsxajtag",
+      "name": "Climping Road",
+      "lat": 51.1263298,
+      "lon": -0.2051273
+    },
+    {
+      "atcoCode": "4400CY0118",
+      "naptanCode": "wsxajtap",
+      "name": "Ifield Drive",
+      "lat": 51.1231432,
+      "lon": -0.2002492
+    },
+    {
+      "atcoCode": "4400CY0330",
+      "naptanCode": "wsxamgjp",
+      "name": "Ewhurst Road",
+      "lat": 51.1211346,
+      "lon": -0.1971264
+    },
+    {
+      "atcoCode": "4400CY0334",
+      "naptanCode": "wsxamgmd",
+      "name": "The Apple Tree",
+      "lat": 51.1187956,
+      "lon": -0.1988178
+    },
+    {
+      "atcoCode": "4400CY0336",
+      "naptanCode": "wsxamgmj",
+      "name": "Crawley Hospital",
+      "lat": 51.1176064,
+      "lon": -0.1963493
+    },
+    {
+      "atcoCode": "4400CY0338",
+      "naptanCode": "wsxamgmt",
+      "name": "Smalls Mead",
+      "lat": 51.1158919,
+      "lon": -0.1936442
+    },
+    {
+      "atcoCode": "4400CY0339",
+      "naptanCode": "wsxamgmw",
+      "name": "Orchard Street",
+      "lat": 51.1156789,
+      "lon": -0.1920809
+    },
+    {
+      "atcoCode": "4400CY0306",
+      "naptanCode": "wsxamdwd",
+      "name": "Broadway",
+      "lat": 51.1158864,
+      "lon": -0.1880579
+    },
+    {
+      "atcoCode": "4400CY0292",
+      "naptanCode": "wsxamdpd",
+      "name": "Bus Station",
+      "lat": 51.1135017,
+      "lon": -0.1867939
+    },
+    {
+      "atcoCode": "4400CY0514",
+      "naptanCode": "wsxgdptw",
+      "name": "Arora Hotel",
+      "lat": 51.110737,
+      "lon": -0.182459
+    },
+    {
+      "atcoCode": "4400CY0268",
+      "naptanCode": "wsxamdat",
+      "name": "Southgate Avenue North",
+      "lat": 51.1085101,
+      "lon": -0.1821321
+    },
+    {
+      "atcoCode": "4400CY0245",
+      "naptanCode": "wsxamapj",
+      "name": "Loppets Road",
+      "lat": 51.10653,
+      "lon": -0.177439
+    },
+    {
+      "atcoCode": "4400CY0247",
+      "naptanCode": "wsxamapt",
+      "name": "Brantridge Road",
+      "lat": 51.1069249,
+      "lon": -0.1733232
+    },
+    {
+      "atcoCode": "4400CY0252",
+      "naptanCode": "wsxamatj",
+      "name": "The Charcoal Burner",
+      "lat": 51.1068719,
+      "lon": -0.1687827
+    },
+    {
+      "atcoCode": "4400CY0254",
+      "naptanCode": "wsxamatp",
+      "name": "Weirbrook",
+      "lat": 51.103287,
+      "lon": -0.1712955
+    },
+    {
+      "atcoCode": "4400CY0256",
+      "naptanCode": "wsxamawa",
+      "name": "Whistler Close",
+      "lat": 51.1021043,
+      "lon": -0.1779126
+    },
+    {
+      "atcoCode": "4400CY0258",
+      "naptanCode": "wsxamawg",
+      "name": "Nash Road",
+      "lat": 51.1008128,
+      "lon": -0.182177
+    },
+    {
+      "atcoCode": "4400CY0259",
+      "naptanCode": "wsxamawj",
+      "name": "Canterbury Road",
+      "lat": 51.099654,
+      "lon": -0.185708
+    },
+    {
+      "atcoCode": "4400CY0262",
+      "naptanCode": "wsxamawt",
+      "name": "Thomas Bennett School",
+      "lat": 51.1017185,
+      "lon": -0.1901259
+    },
+    {
+      "atcoCode": "4400CY0534",
+      "naptanCode": "wsxgdtaj",
+      "name": "K2 Leisure Centre",
+      "lat": 51.0977387,
+      "lon": -0.192138
+    },
+    {
+      "atcoCode": "4400CY0341",
+      "naptanCode": "wsxamgpd",
+      "name": "Broadfield Park",
+      "lat": 51.0976249,
+      "lon": -0.1934993
+    },
+    {
+      "atcoCode": "4400CY0261",
+      "naptanCode": "wsxamawp",
+      "name": "Thomas Bennett School",
+      "lat": 51.1017509,
+      "lon": -0.1898961
+    },
+    {
+      "atcoCode": "4400CY0260",
+      "naptanCode": "wsxamawm",
+      "name": "Canterbury Road",
+      "lat": 51.099783,
+      "lon": -0.185902
+    },
+    {
+      "atcoCode": "4400CY0257",
+      "naptanCode": "wsxamawd",
+      "name": "Nash Road",
+      "lat": 51.1008613,
+      "lon": -0.1824036
+    },
+    {
+      "atcoCode": "4400CY0255",
+      "naptanCode": "wsxamatw",
+      "name": "Whistler Close",
+      "lat": 51.1022626,
+      "lon": -0.1776779
+    },
+    {
+      "atcoCode": "4400CY0253",
+      "naptanCode": "wsxamatm",
+      "name": "Weirbrook",
+      "lat": 51.103554,
+      "lon": -0.1711135
+    },
+    {
+      "atcoCode": "4400CY0248",
+      "naptanCode": "wsxamapw",
+      "name": "The Charcoal Burner",
+      "lat": 51.1071527,
+      "lon": -0.1694858
+    },
+    {
+      "atcoCode": "4400CY0246",
+      "naptanCode": "wsxamapm",
+      "name": "Brantridge Road",
+      "lat": 51.1066833,
+      "lon": -0.1739756
+    },
+    {
+      "atcoCode": "4400CY0244",
+      "naptanCode": "wsxamapg",
+      "name": "Loppets Road",
+      "lat": 51.1065751,
+      "lon": -0.177994
+    },
+    {
+      "atcoCode": "4400CY0267",
+      "naptanCode": "wsxamdap",
+      "name": "Southgate Avenue North",
+      "lat": 51.10866,
+      "lon": -0.182483
+    },
+    {
+      "atcoCode": "4400CY0420",
+      "naptanCode": "wsxgdptg",
+      "name": "Town Centre South",
+      "lat": 51.1124256,
+      "lon": -0.1829357
+    },
+    {
+      "atcoCode": "4400CY0298",
+      "naptanCode": "wsxamdta",
+      "name": "Bus Station",
+      "lat": 51.1134441,
+      "lon": -0.187139
+    },
+    {
+      "atcoCode": "4400CY0301",
+      "naptanCode": "wsxamdtj",
+      "name": "Broadway",
+      "lat": 51.1161504,
+      "lon": -0.1882619
+    },
+    {
+      "atcoCode": "4400CY0340",
+      "naptanCode": "wsxamgpa",
+      "name": "Orchard Street",
+      "lat": 51.1154763,
+      "lon": -0.1917745
+    },
+    {
+      "atcoCode": "4400CY0337",
+      "naptanCode": "wsxamgmp",
+      "name": "Crawley Hospital",
+      "lat": 51.117116,
+      "lon": -0.196025
+    },
+    {
+      "atcoCode": "4400CY0335",
+      "naptanCode": "wsxamgmg",
+      "name": "The Apple Tree",
+      "lat": 51.1185967,
+      "lon": -0.1987541
+    },
+    {
+      "atcoCode": "4400CY0331",
+      "naptanCode": "wsxamgjt",
+      "name": "Ewhurst Road",
+      "lat": 51.1213188,
+      "lon": -0.1979909
+    },
+    {
+      "atcoCode": "4400CY0117",
+      "naptanCode": "wsxajtam",
+      "name": "Ifield Drive",
+      "lat": 51.1233033,
+      "lon": -0.2007146
+    },
+    {
+      "atcoCode": "4400CY0116",
+      "naptanCode": "wsxajtaj",
+      "name": "Climping Road",
+      "lat": 51.1259942,
+      "lon": -0.2049402
+    },
+    {
+      "atcoCode": "4400CY0114",
+      "naptanCode": "wsxajtad",
+      "name": "Graffham Close",
+      "lat": 51.1257322,
+      "lon": -0.2077942
+    },
+    {
+      "atcoCode": "4400CY0064",
+      "naptanCode": "wsxajpaw",
+      "name": "Ifield Green",
+      "lat": 51.1239902,
+      "lon": -0.2103196
+    },
+    {
+      "atcoCode": "4400CY0062",
+      "naptanCode": "wsxajpap",
+      "name": "Ifield Parade",
+      "lat": 51.1219159,
+      "lon": -0.2128719
+    },
+    {
+      "atcoCode": "4400CY0061",
+      "naptanCode": "wsxajpam",
+      "name": "Shipley Road",
+      "lat": 51.1192227,
+      "lon": -0.2161194
+    },
+    {
+      "atcoCode": "4400CY0059",
+      "naptanCode": "wsxajpag",
+      "name": "Ifield Station",
+      "lat": 51.1171617,
+      "lon": -0.2154272
+    },
+    {
+      "atcoCode": "4400CY0060",
+      "naptanCode": "wsxajpaj",
+      "name": "Tangmere Road",
+      "lat": 51.1168829,
+      "lon": -0.2171954
+    },
+    {
+      "atcoCode": "4400CY0014",
+      "naptanCode": "wsxajmdg",
+      "name": "Ifield Mill",
+      "lat": 51.1151093,
+      "lon": -0.2223786
+    },
+    {
+      "atcoCode": "4400CY0013",
+      "naptanCode": "wsxajmda",
+      "name": "Capsey Road",
+      "lat": 51.1133349,
+      "lon": -0.225747
+    },
+    {
+      "atcoCode": "4400CY0009",
+      "naptanCode": "wsxajmam",
+      "name": "Hanbury Road",
+      "lat": 51.111271,
+      "lon": -0.228383
+    },
+    {
+      "atcoCode": "4400CY0574",
+      "naptanCode": "wsxgpdmg",
+      "name": "Northgate Avenue South",
+      "lat": 51.1175028,
+      "lon": -0.1803789
+    },
+    {
+      "atcoCode": "4400CY0572",
+      "naptanCode": "wsxgpdmd",
+      "name": "Northgate Avenue Central",
+      "lat": 51.1189252,
+      "lon": -0.1781654
+    },
+    {
+      "atcoCode": "4400CY0576",
+      "naptanCode": "wsxgpdjw",
+      "name": "Northgate Avenue North",
+      "lat": 51.1234154,
+      "lon": -0.1725728
+    },
+    {
+      "atcoCode": "4400CY0207",
+      "naptanCode": "wsxajwta",
+      "name": "Hazelwick School",
+      "lat": 51.1253611,
+      "lon": -0.1681802
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-2.geojson"
+  },
+  "updatedAt": "2026-07-01T13:40:51.492Z"
+}

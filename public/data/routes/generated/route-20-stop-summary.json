@@ -1,0 +1,22 @@
+{
+  "route": "20",
+  "generatedAt": "2026-07-01T19:22:09.241Z",
+  "routeId": "40270",
+  "directions": [
+    {
+      "id": "20-0-guildford-bus-stn",
+      "name": "Guildford Bus Stn",
+      "stopCount": 45,
+      "firstStop": "Wellington Centre",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "20-1-aldershot-wellington-centre",
+      "name": "Aldershot (Wellington Centre)",
+      "stopCount": 45,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Wellington Centre"
+    }
+  ],
+  "uniqueStopCount": 89
+}

@@ -1,0 +1,2012 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 20 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.76467,
+            51.24853
+          ],
+          [
+            -0.76017,
+            51.24823
+          ],
+          [
+            -0.75553,
+            51.24707
+          ],
+          [
+            -0.75294,
+            51.24421
+          ],
+          [
+            -0.74961,
+            51.24258
+          ],
+          [
+            -0.74749,
+            51.24232
+          ],
+          [
+            -0.74375,
+            51.24203
+          ],
+          [
+            -0.74016,
+            51.2418
+          ],
+          [
+            -0.7346409,
+            51.2407621
+          ],
+          [
+            -0.7336113,
+            51.2391323
+          ],
+          [
+            -0.7312333,
+            51.2365258
+          ],
+          [
+            -0.7305328,
+            51.2380379
+          ],
+          [
+            -0.729605,
+            51.243117
+          ],
+          [
+            -0.7283702,
+            51.2447767
+          ],
+          [
+            -0.7246969,
+            51.2460136
+          ],
+          [
+            -0.7201577,
+            51.2469532
+          ],
+          [
+            -0.7180814,
+            51.2489718
+          ],
+          [
+            -0.711896,
+            51.248244
+          ],
+          [
+            -0.7101787,
+            51.2502032
+          ],
+          [
+            -0.710561,
+            51.251461
+          ],
+          [
+            -0.7056327,
+            51.2524497
+          ],
+          [
+            -0.701439,
+            51.253284
+          ],
+          [
+            -0.6977877,
+            51.2537026
+          ],
+          [
+            -0.6835457,
+            51.255144
+          ],
+          [
+            -0.6729019,
+            51.2560129
+          ],
+          [
+            -0.6680814,
+            51.2566956
+          ],
+          [
+            -0.664284,
+            51.2571829
+          ],
+          [
+            -0.6578243,
+            51.2575496
+          ],
+          [
+            -0.6479711,
+            51.2636769
+          ],
+          [
+            -0.6435104,
+            51.265244
+          ],
+          [
+            -0.6384174,
+            51.2649151
+          ],
+          [
+            -0.6357053,
+            51.2650184
+          ],
+          [
+            -0.626065,
+            51.2648157
+          ],
+          [
+            -0.6166428,
+            51.2635538
+          ],
+          [
+            -0.6145766,
+            51.2607687
+          ],
+          [
+            -0.6113918,
+            51.2580152
+          ],
+          [
+            -0.6064116,
+            51.2554112
+          ],
+          [
+            -0.600787,
+            51.251864
+          ],
+          [
+            -0.5952271,
+            51.2504576
+          ],
+          [
+            -0.5902427,
+            51.2499211
+          ],
+          [
+            -0.5832629,
+            51.2481103
+          ],
+          [
+            -0.5779739,
+            51.2463106
+          ],
+          [
+            -0.576103,
+            51.241926
+          ],
+          [
+            -0.5758037,
+            51.2400344
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Wellington Centre",
+        "atcoCode": "1900HAA92196",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.76467,
+          51.24853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Arthur Street",
+        "atcoCode": "1900HAA13546",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.76017,
+          51.24823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Redan Road",
+        "atcoCode": "1900HA090247",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75553,
+          51.24707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Manor Park",
+        "atcoCode": "1900HA090249",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75294,
+          51.24421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Brighton Road",
+        "atcoCode": "1900HA090250",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74961,
+          51.24258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Coleman Road",
+        "atcoCode": "1900HA090252",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74749,
+          51.24232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Herrett Street",
+        "atcoCode": "1900HA090254",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74375,
+          51.24203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "North Lane",
+        "atcoCode": "1900HA090256",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74016,
+          51.2418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Oxenden Court",
+        "atcoCode": "40004407063D",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7346409,
+          51.2407621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Phillips Close",
+        "atcoCode": "40004407064A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7336113,
+          51.2391323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Manor Road",
+        "atcoCode": "40004407074B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7312333,
+          51.2365258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Elm Lane",
+        "atcoCode": "40004407075B",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7305328,
+          51.2380379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Ash Lodge Drive",
+        "atcoCode": "40004407062B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.729605,
+          51.243117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Walsh Junior School",
+        "atcoCode": "40004407062D",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7283702,
+          51.2447767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407076B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7246969,
+          51.2460136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Tumber Close",
+        "atcoCode": "40004407077B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7201577,
+          51.2469532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "St Peters Church",
+        "atcoCode": "40004407078B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7180814,
+          51.2489718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Ash Railway Station",
+        "atcoCode": "40004407079B",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.711896,
+          51.248244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Stonehill Road",
+        "atcoCode": "40004412081A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7101787,
+          51.2502032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Ash Hill Road",
+        "atcoCode": "40004407080C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.710561,
+          51.251461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004407081A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7056327,
+          51.2524497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Wyke Lane",
+        "atcoCode": "40004407082A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.701439,
+          51.253284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Elm Hill",
+        "atcoCode": "40004407083A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6977877,
+          51.2537026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407084A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6835457,
+          51.255144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Glaziers Lane",
+        "atcoCode": "40004407085A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6729019,
+          51.2560129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Pond",
+        "atcoCode": "40004407086A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6680814,
+          51.2566956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Anchor Close",
+        "atcoCode": "40004407087A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.664284,
+          51.2571829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Bailes Lane",
+        "atcoCode": "40004407088B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6578243,
+          51.2575496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Whipley Farm",
+        "atcoCode": "40004407089B",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6479711,
+          51.2636769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Cobbett Hill",
+        "atcoCode": "40004407090A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6435104,
+          51.265244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Clasford Bridge",
+        "atcoCode": "40004407091A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6384174,
+          51.2649151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Fairoaks Park",
+        "atcoCode": "40004407092B",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6357053,
+          51.2650184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Littlefield Common",
+        "atcoCode": "40004407093B",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626065,
+          51.2648157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Fairlands Estate",
+        "atcoCode": "40004407095B",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6166428,
+          51.2635538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Bungalows",
+        "atcoCode": "40004407096B",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6145766,
+          51.2607687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Gravetts Lane",
+        "atcoCode": "40004407097B",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6113918,
+          51.2580152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Liddington Hall Drive",
+        "atcoCode": "40004407098B",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6064116,
+          51.2554112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "The Clockhouse",
+        "atcoCode": "40004407143B",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.600787,
+          51.251864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Southway Shops",
+        "atcoCode": "40004407144B",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5952271,
+          51.2504576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Woodbridge Hill",
+        "atcoCode": "40004407188B",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5902427,
+          51.2499211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Woodbridge Meadows",
+        "atcoCode": "40004407189A",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5832629,
+          51.2481103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Woodbridge Retail Park",
+        "atcoCode": "40004407190A",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5779739,
+          51.2463106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Cricket Ground",
+        "atcoCode": "40004407192A",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.576103,
+          51.241926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Police Station",
+        "atcoCode": "40004407193A",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758037,
+          51.2400344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Guildford Bus Stn",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.576021,
+            51.237654
+          ],
+          [
+            -0.57624,
+            51.240768
+          ],
+          [
+            -0.5772454,
+            51.2453126
+          ],
+          [
+            -0.5792245,
+            51.2471081
+          ],
+          [
+            -0.5833717,
+            51.2478328
+          ],
+          [
+            -0.589223,
+            51.2495311
+          ],
+          [
+            -0.5923717,
+            51.2501175
+          ],
+          [
+            -0.5976624,
+            51.2504778
+          ],
+          [
+            -0.6023367,
+            51.2522692
+          ],
+          [
+            -0.6071913,
+            51.2556902
+          ],
+          [
+            -0.6124979,
+            51.258406
+          ],
+          [
+            -0.6150542,
+            51.261089
+          ],
+          [
+            -0.6177604,
+            51.2640436
+          ],
+          [
+            -0.62594,
+            51.2646794
+          ],
+          [
+            -0.6357093,
+            51.2648836
+          ],
+          [
+            -0.6397311,
+            51.2645976
+          ],
+          [
+            -0.6444351,
+            51.2649939
+          ],
+          [
+            -0.6476267,
+            51.2636909
+          ],
+          [
+            -0.6572271,
+            51.2573899
+          ],
+          [
+            -0.6638563,
+            51.257106
+          ],
+          [
+            -0.6676826,
+            51.2566101
+          ],
+          [
+            -0.6734522,
+            51.2558124
+          ],
+          [
+            -0.6808243,
+            51.2550953
+          ],
+          [
+            -0.6975749,
+            51.2536283
+          ],
+          [
+            -0.7009246,
+            51.2532429
+          ],
+          [
+            -0.70555,
+            51.2523319
+          ],
+          [
+            -0.71024,
+            51.25133
+          ],
+          [
+            -0.7100907,
+            51.2502741
+          ],
+          [
+            -0.712993,
+            51.248966
+          ],
+          [
+            -0.7157802,
+            51.2487667
+          ],
+          [
+            -0.720176,
+            51.2468096
+          ],
+          [
+            -0.7248,
+            51.2458
+          ],
+          [
+            -0.7293667,
+            51.2429261
+          ],
+          [
+            -0.7301681,
+            51.2382767
+          ],
+          [
+            -0.7312319,
+            51.2360582
+          ],
+          [
+            -0.7326582,
+            51.236802
+          ],
+          [
+            -0.7341458,
+            51.2394888
+          ],
+          [
+            -0.7350141,
+            51.2412607
+          ],
+          [
+            -0.74376,
+            51.24197
+          ],
+          [
+            -0.74637,
+            51.24211
+          ],
+          [
+            -0.75088,
+            51.24265
+          ],
+          [
+            -0.75382,
+            51.24466
+          ],
+          [
+            -0.75657,
+            51.24842
+          ],
+          [
+            -0.76232,
+            51.24986
+          ],
+          [
+            -0.76467,
+            51.24853
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985J",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.576021,
+          51.237654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Cricket Ground",
+        "atcoCode": "40004407192B",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.57624,
+          51.240768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Recreation Road",
+        "atcoCode": "40004407191B",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5772454,
+          51.2453126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Woodbridge Retail Park",
+        "atcoCode": "40004407190B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5792245,
+          51.2471081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Woodbridge Meadows",
+        "atcoCode": "40004407189B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5833717,
+          51.2478328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Woodbridge Hill",
+        "atcoCode": "40004407188A",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.589223,
+          51.2495311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "The Crescent",
+        "atcoCode": "40004407145B",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5923717,
+          51.2501175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Southway Shops",
+        "atcoCode": "40004407144A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5976624,
+          51.2504778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "The Clockhouse",
+        "atcoCode": "40004407143A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6023367,
+          51.2522692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Liddington Hall Drive",
+        "atcoCode": "40004407098A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6071913,
+          51.2556902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Gravetts Lane",
+        "atcoCode": "40004407097A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6124979,
+          51.258406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Bungalows",
+        "atcoCode": "40004407096A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6150542,
+          51.261089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Fairlands Estate",
+        "atcoCode": "40004407095A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6177604,
+          51.2640436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Littlefield Common",
+        "atcoCode": "40004407093C",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.62594,
+          51.2646794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Fairoaks Park",
+        "atcoCode": "40004407092A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6357093,
+          51.2648836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Clasford Bridge",
+        "atcoCode": "40004407091B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6397311,
+          51.2645976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Cobbett Hill",
+        "atcoCode": "40004407090B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6444351,
+          51.2649939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Whipley Farm",
+        "atcoCode": "40004407089A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6476267,
+          51.2636909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Bailes Lane",
+        "atcoCode": "40004407088A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6572271,
+          51.2573899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Anchor Close",
+        "atcoCode": "40004407087B",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6638563,
+          51.257106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Pond",
+        "atcoCode": "40004407086B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6676826,
+          51.2566101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Glaziers Lane",
+        "atcoCode": "40004407085B",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6734522,
+          51.2558124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Church",
+        "atcoCode": "40004407084B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6808243,
+          51.2550953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Elm Hill",
+        "atcoCode": "40004407083B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6975749,
+          51.2536283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Wyke Lane",
+        "atcoCode": "40004407082B",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7009246,
+          51.2532429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Nightingale Road",
+        "atcoCode": "40004407081B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.70555,
+          51.2523319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Ash Hill Road",
+        "atcoCode": "40004407080A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.71024,
+          51.25133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Stonehill Road",
+        "atcoCode": "40004412081B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7100907,
+          51.2502741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Ash Railway Station",
+        "atcoCode": "40004407079A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.712993,
+          51.248966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "St Peters Church",
+        "atcoCode": "40004407078A",
+        "sequence": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7157802,
+          51.2487667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Tumber Close",
+        "atcoCode": "40004407077A",
+        "sequence": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.720176,
+          51.2468096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "40004407076A",
+        "sequence": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7248,
+          51.2458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Ash Lodge Drive",
+        "atcoCode": "40004407062A",
+        "sequence": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7293667,
+          51.2429261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Elm Lane",
+        "atcoCode": "40004407075A",
+        "sequence": 33
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7301681,
+          51.2382767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Manor Road",
+        "atcoCode": "40004407074A",
+        "sequence": 34
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7312319,
+          51.2360582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "The Moors",
+        "atcoCode": "40004407065A",
+        "sequence": 35
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7326582,
+          51.236802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Phillips Close",
+        "atcoCode": "40004407064B",
+        "sequence": 36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7341458,
+          51.2394888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Oxenden Court",
+        "atcoCode": "40004407063A",
+        "sequence": 37
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7350141,
+          51.2412607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Herrett Street",
+        "atcoCode": "1900HA090257",
+        "sequence": 38
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74376,
+          51.24197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Coleman Road",
+        "atcoCode": "1900HA090253",
+        "sequence": 39
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.74637,
+          51.24211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Brighton Road",
+        "atcoCode": "1900HA090251",
+        "sequence": 40
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75088,
+          51.24265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Manor Park",
+        "atcoCode": "1900HA090248",
+        "sequence": 41
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75382,
+          51.24466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Football Stadium",
+        "atcoCode": "1900HA090314",
+        "sequence": 42
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.75657,
+          51.24842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Library",
+        "atcoCode": "1900HAA92193",
+        "sequence": 43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.76232,
+          51.24986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20",
+        "direction": "Aldershot (Wellington Centre)",
+        "kind": "stop",
+        "name": "Wellington Centre",
+        "atcoCode": "1900HAA92196",
+        "sequence": 44
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.76467,
+          51.24853
+        ]
+      }
+    }
+  ]
+}

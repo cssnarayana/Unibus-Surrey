@@ -1,0 +1,36 @@
+﻿{
+    "route":  "2",
+    "generatedAt":  "2026-07-01T13:42:39.3852436Z",
+    "routeId":  "4148",
+    "directions":  [
+                       {
+                           "id":  "2-1-k2-leisure-centre",
+                           "name":  "K2 Leisure Centre",
+                           "stopCount":  30,
+                           "firstStop":  "Yewlands Walk",
+                           "lastStop":  "K2 Leisure Centre"
+                       },
+                       {
+                           "id":  "2-0-ifield-west-yewlands-walk",
+                           "name":  "Ifield West, Yewlands Walk",
+                           "stopCount":  30,
+                           "firstStop":  "K2 Leisure Centre",
+                           "lastStop":  "Yewlands Walk"
+                       },
+                       {
+                           "id":  "2-1-tilgate-thomas-bennett-sch",
+                           "name":  "Tilgate, Thomas Bennett Sch",
+                           "stopCount":  29,
+                           "firstStop":  "Yewlands Walk",
+                           "lastStop":  "Thomas Bennett School"
+                       },
+                       {
+                           "id":  "2-1-hazelwick-school",
+                           "name":  "Hazelwick School",
+                           "stopCount":  23,
+                           "firstStop":  "Yewlands Walk",
+                           "lastStop":  "Hazelwick School"
+                       }
+                   ],
+    "uniqueStopCount":  62
+}

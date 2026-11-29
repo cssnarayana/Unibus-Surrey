@@ -1,0 +1,29 @@
+{
+  "route": "53",
+  "generatedAt": "2026-07-01T14:42:41.797Z",
+  "routeId": "132924",
+  "directions": [
+    {
+      "id": "53-0-ewhurst-the-glebe",
+      "name": "Ewhurst (The Glebe)",
+      "stopCount": 36,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "The Glebe"
+    },
+    {
+      "id": "53-1-guildford-bus-station",
+      "name": "Guildford Bus Station",
+      "stopCount": 35,
+      "firstStop": "The Glebe",
+      "lastStop": "Friary Bus Station"
+    },
+    {
+      "id": "53-0-cranleigh-sherrydon",
+      "name": "Cranleigh Sherrydon",
+      "stopCount": 29,
+      "firstStop": "Friary Bus Station",
+      "lastStop": "Sherrydon"
+    }
+  ],
+  "uniqueStopCount": 70
+}

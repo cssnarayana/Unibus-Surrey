@@ -1,0 +1,1573 @@
+{
+  "schemaVersion": 1,
+  "route": "20",
+  "nightRoute": null,
+  "operator": "Stagecoach South",
+  "area": "Guildford / Aldershot",
+  "status": "planned",
+  "dataStatus": "gtfs-stop-extracted",
+  "priority": 6,
+  "notes": "Discovered in the live Stagecoach feed. Regional Surrey expansion candidate.",
+  "sources": {
+    "timetable": "BODS GTFS South East timetable feed",
+    "liveVehicles": "BODS live vehicle feed discovered",
+    "stops": "GTFS stops.txt / stop_times.txt",
+    "mapLine": "/data/routes/generated/route-20.geojson"
+  },
+  "gtfs": {
+    "routeId": "40270",
+    "candidateRouteCount": 11,
+    "selectedTripCount": 460,
+    "extractedDirectionCount": 2
+  },
+  "directions": [
+    {
+      "id": "20-0-guildford-bus-stn",
+      "directionId": "0",
+      "name": "Guildford Bus Stn",
+      "representativeTripId": "VJ015490d52ab0725e9ab3694e6f24277a02ec7871",
+      "stopCount": 45,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "1900HAA92196",
+          "naptanCode": "hampamag",
+          "name": "Wellington Centre",
+          "lat": 51.24853,
+          "lon": -0.76467,
+          "arrivalTime": "11:00:00",
+          "departureTime": "11:00:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "1900HAA13546",
+          "naptanCode": "hamgwtmg",
+          "name": "Arthur Street",
+          "lat": 51.24823,
+          "lon": -0.76017,
+          "arrivalTime": "11:01:00",
+          "departureTime": "11:01:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "1900HA090247",
+          "naptanCode": "hamjadgt",
+          "name": "Redan Road",
+          "lat": 51.24707,
+          "lon": -0.75553,
+          "arrivalTime": "11:03:00",
+          "departureTime": "11:03:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "1900HA090249",
+          "naptanCode": "hamjadwg",
+          "name": "Manor Park",
+          "lat": 51.24421,
+          "lon": -0.75294,
+          "arrivalTime": "11:04:00",
+          "departureTime": "11:04:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "1900HA090250",
+          "naptanCode": "hamjagpa",
+          "name": "Brighton Road",
+          "lat": 51.24258,
+          "lon": -0.74961,
+          "arrivalTime": "11:06:00",
+          "departureTime": "11:06:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "1900HA090252",
+          "naptanCode": "hamjagtp",
+          "name": "Coleman Road",
+          "lat": 51.24232,
+          "lon": -0.74749,
+          "arrivalTime": "11:06:00",
+          "departureTime": "11:06:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "1900HA090254",
+          "naptanCode": "hamjajpd",
+          "name": "Herrett Street",
+          "lat": 51.24203,
+          "lon": -0.74375,
+          "arrivalTime": "11:07:00",
+          "departureTime": "11:07:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "1900HA090256",
+          "naptanCode": "hamjamgd",
+          "name": "North Lane",
+          "lat": 51.2418,
+          "lon": -0.74016,
+          "arrivalTime": "11:08:00",
+          "departureTime": "11:08:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407063D",
+          "naptanCode": "surampwp",
+          "name": "Oxenden Court",
+          "lat": 51.2407621,
+          "lon": -0.7346409,
+          "arrivalTime": "11:10:00",
+          "departureTime": "11:10:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407064A",
+          "naptanCode": "surampwt",
+          "name": "Phillips Close",
+          "lat": 51.2391323,
+          "lon": -0.7336113,
+          "arrivalTime": "11:10:00",
+          "departureTime": "11:10:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407074B",
+          "naptanCode": "suramtgd",
+          "name": "Manor Road",
+          "lat": 51.2365258,
+          "lon": -0.7312333,
+          "arrivalTime": "11:12:00",
+          "departureTime": "11:12:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407075B",
+          "naptanCode": "suramtgm",
+          "name": "Elm Lane",
+          "lat": 51.2380379,
+          "lon": -0.7305328,
+          "arrivalTime": "11:12:00",
+          "departureTime": "11:12:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407062B",
+          "naptanCode": "suramptp",
+          "name": "Ash Lodge Drive",
+          "lat": 51.243117,
+          "lon": -0.729605,
+          "arrivalTime": "11:14:00",
+          "departureTime": "11:14:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004407062D",
+          "naptanCode": "surampwa",
+          "name": "Walsh Junior School",
+          "lat": 51.2447767,
+          "lon": -0.7283702,
+          "arrivalTime": "11:15:00",
+          "departureTime": "11:15:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004407076B",
+          "naptanCode": "suramtgt",
+          "name": "Library",
+          "lat": 51.2460136,
+          "lon": -0.7246969,
+          "arrivalTime": "11:15:00",
+          "departureTime": "11:15:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004407077B",
+          "naptanCode": "suramtja",
+          "name": "Tumber Close",
+          "lat": 51.2469532,
+          "lon": -0.7201577,
+          "arrivalTime": "11:16:00",
+          "departureTime": "11:16:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004407078B",
+          "naptanCode": "suramtjg",
+          "name": "St Peters Church",
+          "lat": 51.2489718,
+          "lon": -0.7180814,
+          "arrivalTime": "11:17:00",
+          "departureTime": "11:17:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004407079B",
+          "naptanCode": "suramtjp",
+          "name": "Ash Railway Station",
+          "lat": 51.248244,
+          "lon": -0.711896,
+          "arrivalTime": "11:18:00",
+          "departureTime": "11:18:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004412081A",
+          "naptanCode": "surgwgap",
+          "name": "Stonehill Road",
+          "lat": 51.2502032,
+          "lon": -0.7101787,
+          "arrivalTime": "11:20:00",
+          "departureTime": "11:20:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407080C",
+          "naptanCode": "suramtma",
+          "name": "Ash Hill Road",
+          "lat": 51.251461,
+          "lon": -0.710561,
+          "arrivalTime": "11:20:00",
+          "departureTime": "11:20:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004407081A",
+          "naptanCode": "suramtmg",
+          "name": "Nightingale Road",
+          "lat": 51.2524497,
+          "lon": -0.7056327,
+          "arrivalTime": "11:21:00",
+          "departureTime": "11:21:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004407082A",
+          "naptanCode": "suramtmp",
+          "name": "Wyke Lane",
+          "lat": 51.253284,
+          "lon": -0.701439,
+          "arrivalTime": "11:21:00",
+          "departureTime": "11:21:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004407083A",
+          "naptanCode": "suramtmw",
+          "name": "Elm Hill",
+          "lat": 51.2537026,
+          "lon": -0.6977877,
+          "arrivalTime": "11:22:00",
+          "departureTime": "11:22:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004407084A",
+          "naptanCode": "suramtpd",
+          "name": "Church",
+          "lat": 51.255144,
+          "lon": -0.6835457,
+          "arrivalTime": "11:24:00",
+          "departureTime": "11:24:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004407085A",
+          "naptanCode": "suramtpj",
+          "name": "Glaziers Lane",
+          "lat": 51.2560129,
+          "lon": -0.6729019,
+          "arrivalTime": "11:25:00",
+          "departureTime": "11:25:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004407086A",
+          "naptanCode": "suramtpt",
+          "name": "Pond",
+          "lat": 51.2566956,
+          "lon": -0.6680814,
+          "arrivalTime": "11:26:00",
+          "departureTime": "11:26:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004407087A",
+          "naptanCode": "suramtwa",
+          "name": "Anchor Close",
+          "lat": 51.2571829,
+          "lon": -0.664284,
+          "arrivalTime": "11:26:00",
+          "departureTime": "11:26:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004407088B",
+          "naptanCode": "suramtwj",
+          "name": "Bailes Lane",
+          "lat": 51.2575496,
+          "lon": -0.6578243,
+          "arrivalTime": "11:27:00",
+          "departureTime": "11:27:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004407089B",
+          "naptanCode": "suramwad",
+          "name": "Whipley Farm",
+          "lat": 51.2636769,
+          "lon": -0.6479711,
+          "arrivalTime": "11:29:00",
+          "departureTime": "11:29:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004407090A",
+          "naptanCode": "suramwag",
+          "name": "Cobbett Hill",
+          "lat": 51.265244,
+          "lon": -0.6435104,
+          "arrivalTime": "11:29:00",
+          "departureTime": "11:29:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004407091A",
+          "naptanCode": "suramwam",
+          "name": "Clasford Bridge",
+          "lat": 51.2649151,
+          "lon": -0.6384174,
+          "arrivalTime": "11:30:00",
+          "departureTime": "11:30:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004407092B",
+          "naptanCode": "suramwdm",
+          "name": "Fairoaks Park",
+          "lat": 51.2650184,
+          "lon": -0.6357053,
+          "arrivalTime": "11:30:00",
+          "departureTime": "11:30:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407093B",
+          "naptanCode": "suramwdp",
+          "name": "Littlefield Common",
+          "lat": 51.2648157,
+          "lon": -0.626065,
+          "arrivalTime": "11:32:00",
+          "departureTime": "11:32:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004407095B",
+          "naptanCode": "suramwgd",
+          "name": "Fairlands Estate",
+          "lat": 51.2635538,
+          "lon": -0.6166428,
+          "arrivalTime": "11:33:00",
+          "departureTime": "11:33:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004407096B",
+          "naptanCode": "suramwgm",
+          "name": "Bungalows",
+          "lat": 51.2607687,
+          "lon": -0.6145766,
+          "arrivalTime": "11:34:00",
+          "departureTime": "11:34:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004407097B",
+          "naptanCode": "suramwgt",
+          "name": "Gravetts Lane",
+          "lat": 51.2580152,
+          "lon": -0.6113918,
+          "arrivalTime": "11:35:00",
+          "departureTime": "11:35:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004407098B",
+          "naptanCode": "suramwja",
+          "name": "Liddington Hall Drive",
+          "lat": 51.2554112,
+          "lon": -0.6064116,
+          "arrivalTime": "11:36:00",
+          "departureTime": "11:36:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004407143B",
+          "naptanCode": "surapawa",
+          "name": "The Clockhouse",
+          "lat": 51.251864,
+          "lon": -0.600787,
+          "arrivalTime": "11:38:00",
+          "departureTime": "11:38:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "40004407144B",
+          "naptanCode": "surapawm",
+          "name": "Southway Shops",
+          "lat": 51.2504576,
+          "lon": -0.5952271,
+          "arrivalTime": "11:39:00",
+          "departureTime": "11:39:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "40004407188B",
+          "naptanCode": "surapgpt",
+          "name": "Woodbridge Hill",
+          "lat": 51.2499211,
+          "lon": -0.5902427,
+          "arrivalTime": "11:40:00",
+          "departureTime": "11:40:00"
+        },
+        {
+          "sequence": 40,
+          "atcoCode": "40004407189A",
+          "naptanCode": "surapgtd",
+          "name": "Woodbridge Meadows",
+          "lat": 51.2481103,
+          "lon": -0.5832629,
+          "arrivalTime": "11:43:00",
+          "departureTime": "11:43:00"
+        },
+        {
+          "sequence": 41,
+          "atcoCode": "40004407190A",
+          "naptanCode": "surapgtj",
+          "name": "Woodbridge Retail Park",
+          "lat": 51.2463106,
+          "lon": -0.5779739,
+          "arrivalTime": "11:44:00",
+          "departureTime": "11:44:00"
+        },
+        {
+          "sequence": 42,
+          "atcoCode": "40004407192A",
+          "naptanCode": "surapgtw",
+          "name": "Cricket Ground",
+          "lat": 51.241926,
+          "lon": -0.576103,
+          "arrivalTime": "11:46:00",
+          "departureTime": "11:46:00"
+        },
+        {
+          "sequence": 43,
+          "atcoCode": "40004407193A",
+          "naptanCode": "surapgwg",
+          "name": "Police Station",
+          "lat": 51.2400344,
+          "lon": -0.5758037,
+          "arrivalTime": "11:46:00",
+          "departureTime": "11:46:00"
+        },
+        {
+          "sequence": 44,
+          "atcoCode": "40004407400B",
+          "naptanCode": "surgmwjm",
+          "name": "Friary Bus Station",
+          "lat": 51.236789,
+          "lon": -0.5758753,
+          "arrivalTime": "11:48:00",
+          "departureTime": "11:48:00"
+        }
+      ]
+    },
+    {
+      "id": "20-1-aldershot-wellington-centre",
+      "directionId": "1",
+      "name": "Aldershot (Wellington Centre)",
+      "representativeTripId": "VJ0193afbf532201178b20612c9565686007692a61",
+      "stopCount": 45,
+      "stops": [
+        {
+          "sequence": 0,
+          "atcoCode": "40004407985J",
+          "naptanCode": "surawjmj",
+          "name": "Friary Bus Station",
+          "lat": 51.237654,
+          "lon": -0.576021,
+          "arrivalTime": "17:00:00",
+          "departureTime": "17:00:00"
+        },
+        {
+          "sequence": 1,
+          "atcoCode": "40004407192B",
+          "naptanCode": "surapgwa",
+          "name": "Cricket Ground",
+          "lat": 51.240768,
+          "lon": -0.57624,
+          "arrivalTime": "17:01:00",
+          "departureTime": "17:01:00"
+        },
+        {
+          "sequence": 2,
+          "atcoCode": "40004407191B",
+          "naptanCode": "surapgtp",
+          "name": "Recreation Road",
+          "lat": 51.2453126,
+          "lon": -0.5772454,
+          "arrivalTime": "17:02:00",
+          "departureTime": "17:02:00"
+        },
+        {
+          "sequence": 3,
+          "atcoCode": "40004407190B",
+          "naptanCode": "surapgtm",
+          "name": "Woodbridge Retail Park",
+          "lat": 51.2471081,
+          "lon": -0.5792245,
+          "arrivalTime": "17:03:00",
+          "departureTime": "17:03:00"
+        },
+        {
+          "sequence": 4,
+          "atcoCode": "40004407189B",
+          "naptanCode": "surapgtg",
+          "name": "Woodbridge Meadows",
+          "lat": 51.2478328,
+          "lon": -0.5833717,
+          "arrivalTime": "17:04:00",
+          "departureTime": "17:04:00"
+        },
+        {
+          "sequence": 5,
+          "atcoCode": "40004407188A",
+          "naptanCode": "surapgpm",
+          "name": "Woodbridge Hill",
+          "lat": 51.2495311,
+          "lon": -0.589223,
+          "arrivalTime": "17:06:00",
+          "departureTime": "17:06:00"
+        },
+        {
+          "sequence": 6,
+          "atcoCode": "40004407145B",
+          "naptanCode": "surapawp",
+          "name": "The Crescent",
+          "lat": 51.2501175,
+          "lon": -0.5923717,
+          "arrivalTime": "17:06:00",
+          "departureTime": "17:06:00"
+        },
+        {
+          "sequence": 7,
+          "atcoCode": "40004407144A",
+          "naptanCode": "surapawj",
+          "name": "Southway Shops",
+          "lat": 51.2504778,
+          "lon": -0.5976624,
+          "arrivalTime": "17:08:00",
+          "departureTime": "17:08:00"
+        },
+        {
+          "sequence": 8,
+          "atcoCode": "40004407143A",
+          "naptanCode": "surapatw",
+          "name": "The Clockhouse",
+          "lat": 51.2522692,
+          "lon": -0.6023367,
+          "arrivalTime": "17:08:00",
+          "departureTime": "17:08:00"
+        },
+        {
+          "sequence": 9,
+          "atcoCode": "40004407098A",
+          "naptanCode": "suramwgw",
+          "name": "Liddington Hall Drive",
+          "lat": 51.2556902,
+          "lon": -0.6071913,
+          "arrivalTime": "17:10:00",
+          "departureTime": "17:10:00"
+        },
+        {
+          "sequence": 10,
+          "atcoCode": "40004407097A",
+          "naptanCode": "suramwgp",
+          "name": "Gravetts Lane",
+          "lat": 51.258406,
+          "lon": -0.6124979,
+          "arrivalTime": "17:11:00",
+          "departureTime": "17:11:00"
+        },
+        {
+          "sequence": 11,
+          "atcoCode": "40004407096A",
+          "naptanCode": "suramwgj",
+          "name": "Bungalows",
+          "lat": 51.261089,
+          "lon": -0.6150542,
+          "arrivalTime": "17:12:00",
+          "departureTime": "17:12:00"
+        },
+        {
+          "sequence": 12,
+          "atcoCode": "40004407095A",
+          "naptanCode": "suramwga",
+          "name": "Fairlands Estate",
+          "lat": 51.2640436,
+          "lon": -0.6177604,
+          "arrivalTime": "17:13:00",
+          "departureTime": "17:13:00"
+        },
+        {
+          "sequence": 13,
+          "atcoCode": "40004407093C",
+          "naptanCode": "suramwdt",
+          "name": "Littlefield Common",
+          "lat": 51.2646794,
+          "lon": -0.62594,
+          "arrivalTime": "17:14:00",
+          "departureTime": "17:14:00"
+        },
+        {
+          "sequence": 14,
+          "atcoCode": "40004407092A",
+          "naptanCode": "suramwdj",
+          "name": "Fairoaks Park",
+          "lat": 51.2648836,
+          "lon": -0.6357093,
+          "arrivalTime": "17:15:00",
+          "departureTime": "17:15:00"
+        },
+        {
+          "sequence": 15,
+          "atcoCode": "40004407091B",
+          "naptanCode": "suramwap",
+          "name": "Clasford Bridge",
+          "lat": 51.2645976,
+          "lon": -0.6397311,
+          "arrivalTime": "17:16:00",
+          "departureTime": "17:16:00"
+        },
+        {
+          "sequence": 16,
+          "atcoCode": "40004407090B",
+          "naptanCode": "suramwaj",
+          "name": "Cobbett Hill",
+          "lat": 51.2649939,
+          "lon": -0.6444351,
+          "arrivalTime": "17:16:00",
+          "departureTime": "17:16:00"
+        },
+        {
+          "sequence": 17,
+          "atcoCode": "40004407089A",
+          "naptanCode": "suramtwm",
+          "name": "Whipley Farm",
+          "lat": 51.2636909,
+          "lon": -0.6476267,
+          "arrivalTime": "17:17:00",
+          "departureTime": "17:17:00"
+        },
+        {
+          "sequence": 18,
+          "atcoCode": "40004407088A",
+          "naptanCode": "suramtwg",
+          "name": "Bailes Lane",
+          "lat": 51.2573899,
+          "lon": -0.6572271,
+          "arrivalTime": "17:18:00",
+          "departureTime": "17:18:00"
+        },
+        {
+          "sequence": 19,
+          "atcoCode": "40004407087B",
+          "naptanCode": "suramtwd",
+          "name": "Anchor Close",
+          "lat": 51.257106,
+          "lon": -0.6638563,
+          "arrivalTime": "17:19:00",
+          "departureTime": "17:19:00"
+        },
+        {
+          "sequence": 20,
+          "atcoCode": "40004407086B",
+          "naptanCode": "suramtpw",
+          "name": "Pond",
+          "lat": 51.2566101,
+          "lon": -0.6676826,
+          "arrivalTime": "17:19:00",
+          "departureTime": "17:19:00"
+        },
+        {
+          "sequence": 21,
+          "atcoCode": "40004407085B",
+          "naptanCode": "suramtpm",
+          "name": "Glaziers Lane",
+          "lat": 51.2558124,
+          "lon": -0.6734522,
+          "arrivalTime": "17:20:00",
+          "departureTime": "17:20:00"
+        },
+        {
+          "sequence": 22,
+          "atcoCode": "40004407084B",
+          "naptanCode": "suramtpg",
+          "name": "Church",
+          "lat": 51.2550953,
+          "lon": -0.6808243,
+          "arrivalTime": "17:21:00",
+          "departureTime": "17:21:00"
+        },
+        {
+          "sequence": 23,
+          "atcoCode": "40004407083B",
+          "naptanCode": "suramtpa",
+          "name": "Elm Hill",
+          "lat": 51.2536283,
+          "lon": -0.6975749,
+          "arrivalTime": "17:23:00",
+          "departureTime": "17:23:00"
+        },
+        {
+          "sequence": 24,
+          "atcoCode": "40004407082B",
+          "naptanCode": "suramtmt",
+          "name": "Wyke Lane",
+          "lat": 51.2532429,
+          "lon": -0.7009246,
+          "arrivalTime": "17:24:00",
+          "departureTime": "17:24:00"
+        },
+        {
+          "sequence": 25,
+          "atcoCode": "40004407081B",
+          "naptanCode": "suramtmj",
+          "name": "Nightingale Road",
+          "lat": 51.2523319,
+          "lon": -0.70555,
+          "arrivalTime": "17:24:00",
+          "departureTime": "17:24:00"
+        },
+        {
+          "sequence": 26,
+          "atcoCode": "40004407080A",
+          "naptanCode": "suramtjt",
+          "name": "Ash Hill Road",
+          "lat": 51.25133,
+          "lon": -0.71024,
+          "arrivalTime": "17:25:00",
+          "departureTime": "17:25:00"
+        },
+        {
+          "sequence": 27,
+          "atcoCode": "40004412081B",
+          "naptanCode": "surgwgat",
+          "name": "Stonehill Road",
+          "lat": 51.2502741,
+          "lon": -0.7100907,
+          "arrivalTime": "17:25:00",
+          "departureTime": "17:25:00"
+        },
+        {
+          "sequence": 28,
+          "atcoCode": "40004407079A",
+          "naptanCode": "suramtjm",
+          "name": "Ash Railway Station",
+          "lat": 51.248966,
+          "lon": -0.712993,
+          "arrivalTime": "17:27:00",
+          "departureTime": "17:27:00"
+        },
+        {
+          "sequence": 29,
+          "atcoCode": "40004407078A",
+          "naptanCode": "suramtjd",
+          "name": "St Peters Church",
+          "lat": 51.2487667,
+          "lon": -0.7157802,
+          "arrivalTime": "17:28:00",
+          "departureTime": "17:28:00"
+        },
+        {
+          "sequence": 30,
+          "atcoCode": "40004407077A",
+          "naptanCode": "suramtgw",
+          "name": "Tumber Close",
+          "lat": 51.2468096,
+          "lon": -0.720176,
+          "arrivalTime": "17:29:00",
+          "departureTime": "17:29:00"
+        },
+        {
+          "sequence": 31,
+          "atcoCode": "40004407076A",
+          "naptanCode": "suramtgp",
+          "name": "Library",
+          "lat": 51.2458,
+          "lon": -0.7248,
+          "arrivalTime": "17:30:00",
+          "departureTime": "17:30:00"
+        },
+        {
+          "sequence": 32,
+          "atcoCode": "40004407062A",
+          "naptanCode": "suramptm",
+          "name": "Ash Lodge Drive",
+          "lat": 51.2429261,
+          "lon": -0.7293667,
+          "arrivalTime": "17:31:00",
+          "departureTime": "17:31:00"
+        },
+        {
+          "sequence": 33,
+          "atcoCode": "40004407075A",
+          "naptanCode": "suramtgj",
+          "name": "Elm Lane",
+          "lat": 51.2382767,
+          "lon": -0.7301681,
+          "arrivalTime": "17:32:00",
+          "departureTime": "17:32:00"
+        },
+        {
+          "sequence": 34,
+          "atcoCode": "40004407074A",
+          "naptanCode": "suramtga",
+          "name": "Manor Road",
+          "lat": 51.2360582,
+          "lon": -0.7312319,
+          "arrivalTime": "17:33:00",
+          "departureTime": "17:33:00"
+        },
+        {
+          "sequence": 35,
+          "atcoCode": "40004407065A",
+          "naptanCode": "suramtag",
+          "name": "The Moors",
+          "lat": 51.236802,
+          "lon": -0.7326582,
+          "arrivalTime": "17:34:00",
+          "departureTime": "17:34:00"
+        },
+        {
+          "sequence": 36,
+          "atcoCode": "40004407064B",
+          "naptanCode": "suramtad",
+          "name": "Phillips Close",
+          "lat": 51.2394888,
+          "lon": -0.7341458,
+          "arrivalTime": "17:35:00",
+          "departureTime": "17:35:00"
+        },
+        {
+          "sequence": 37,
+          "atcoCode": "40004407063A",
+          "naptanCode": "surampwg",
+          "name": "Oxenden Court",
+          "lat": 51.2412607,
+          "lon": -0.7350141,
+          "arrivalTime": "17:36:00",
+          "departureTime": "17:36:00"
+        },
+        {
+          "sequence": 38,
+          "atcoCode": "1900HA090257",
+          "naptanCode": "hamjajwm",
+          "name": "Herrett Street",
+          "lat": 51.24197,
+          "lon": -0.74376,
+          "arrivalTime": "17:38:00",
+          "departureTime": "17:38:00"
+        },
+        {
+          "sequence": 39,
+          "atcoCode": "1900HA090253",
+          "naptanCode": "hamjagwt",
+          "name": "Coleman Road",
+          "lat": 51.24211,
+          "lon": -0.74637,
+          "arrivalTime": "17:39:00",
+          "departureTime": "17:39:00"
+        },
+        {
+          "sequence": 40,
+          "atcoCode": "1900HA090251",
+          "naptanCode": "hamjagmw",
+          "name": "Brighton Road",
+          "lat": 51.24265,
+          "lon": -0.75088,
+          "arrivalTime": "17:40:00",
+          "departureTime": "17:40:00"
+        },
+        {
+          "sequence": 41,
+          "atcoCode": "1900HA090248",
+          "naptanCode": "hamjadtg",
+          "name": "Manor Park",
+          "lat": 51.24466,
+          "lon": -0.75382,
+          "arrivalTime": "17:42:00",
+          "departureTime": "17:42:00"
+        },
+        {
+          "sequence": 42,
+          "atcoCode": "1900HA090314",
+          "naptanCode": "hamjadaj",
+          "name": "Football Stadium",
+          "lat": 51.24842,
+          "lon": -0.75657,
+          "arrivalTime": "17:43:00",
+          "departureTime": "17:43:00"
+        },
+        {
+          "sequence": 43,
+          "atcoCode": "1900HAA92193",
+          "naptanCode": "hampajwp",
+          "name": "Library",
+          "lat": 51.24986,
+          "lon": -0.76232,
+          "arrivalTime": "17:45:00",
+          "departureTime": "17:45:00"
+        },
+        {
+          "sequence": 44,
+          "atcoCode": "1900HAA92196",
+          "naptanCode": "hampamag",
+          "name": "Wellington Centre",
+          "lat": 51.24853,
+          "lon": -0.76467,
+          "arrivalTime": "17:48:00",
+          "departureTime": "17:48:00"
+        }
+      ]
+    }
+  ],
+  "stops": [
+    {
+      "atcoCode": "1900HAA92196",
+      "naptanCode": "hampamag",
+      "name": "Wellington Centre",
+      "lat": 51.24853,
+      "lon": -0.76467
+    },
+    {
+      "atcoCode": "1900HAA13546",
+      "naptanCode": "hamgwtmg",
+      "name": "Arthur Street",
+      "lat": 51.24823,
+      "lon": -0.76017
+    },
+    {
+      "atcoCode": "1900HA090247",
+      "naptanCode": "hamjadgt",
+      "name": "Redan Road",
+      "lat": 51.24707,
+      "lon": -0.75553
+    },
+    {
+      "atcoCode": "1900HA090249",
+      "naptanCode": "hamjadwg",
+      "name": "Manor Park",
+      "lat": 51.24421,
+      "lon": -0.75294
+    },
+    {
+      "atcoCode": "1900HA090250",
+      "naptanCode": "hamjagpa",
+      "name": "Brighton Road",
+      "lat": 51.24258,
+      "lon": -0.74961
+    },
+    {
+      "atcoCode": "1900HA090252",
+      "naptanCode": "hamjagtp",
+      "name": "Coleman Road",
+      "lat": 51.24232,
+      "lon": -0.74749
+    },
+    {
+      "atcoCode": "1900HA090254",
+      "naptanCode": "hamjajpd",
+      "name": "Herrett Street",
+      "lat": 51.24203,
+      "lon": -0.74375
+    },
+    {
+      "atcoCode": "1900HA090256",
+      "naptanCode": "hamjamgd",
+      "name": "North Lane",
+      "lat": 51.2418,
+      "lon": -0.74016
+    },
+    {
+      "atcoCode": "40004407063D",
+      "naptanCode": "surampwp",
+      "name": "Oxenden Court",
+      "lat": 51.2407621,
+      "lon": -0.7346409
+    },
+    {
+      "atcoCode": "40004407064A",
+      "naptanCode": "surampwt",
+      "name": "Phillips Close",
+      "lat": 51.2391323,
+      "lon": -0.7336113
+    },
+    {
+      "atcoCode": "40004407074B",
+      "naptanCode": "suramtgd",
+      "name": "Manor Road",
+      "lat": 51.2365258,
+      "lon": -0.7312333
+    },
+    {
+      "atcoCode": "40004407075B",
+      "naptanCode": "suramtgm",
+      "name": "Elm Lane",
+      "lat": 51.2380379,
+      "lon": -0.7305328
+    },
+    {
+      "atcoCode": "40004407062B",
+      "naptanCode": "suramptp",
+      "name": "Ash Lodge Drive",
+      "lat": 51.243117,
+      "lon": -0.729605
+    },
+    {
+      "atcoCode": "40004407062D",
+      "naptanCode": "surampwa",
+      "name": "Walsh Junior School",
+      "lat": 51.2447767,
+      "lon": -0.7283702
+    },
+    {
+      "atcoCode": "40004407076B",
+      "naptanCode": "suramtgt",
+      "name": "Library",
+      "lat": 51.2460136,
+      "lon": -0.7246969
+    },
+    {
+      "atcoCode": "40004407077B",
+      "naptanCode": "suramtja",
+      "name": "Tumber Close",
+      "lat": 51.2469532,
+      "lon": -0.7201577
+    },
+    {
+      "atcoCode": "40004407078B",
+      "naptanCode": "suramtjg",
+      "name": "St Peters Church",
+      "lat": 51.2489718,
+      "lon": -0.7180814
+    },
+    {
+      "atcoCode": "40004407079B",
+      "naptanCode": "suramtjp",
+      "name": "Ash Railway Station",
+      "lat": 51.248244,
+      "lon": -0.711896
+    },
+    {
+      "atcoCode": "40004412081A",
+      "naptanCode": "surgwgap",
+      "name": "Stonehill Road",
+      "lat": 51.2502032,
+      "lon": -0.7101787
+    },
+    {
+      "atcoCode": "40004407080C",
+      "naptanCode": "suramtma",
+      "name": "Ash Hill Road",
+      "lat": 51.251461,
+      "lon": -0.710561
+    },
+    {
+      "atcoCode": "40004407081A",
+      "naptanCode": "suramtmg",
+      "name": "Nightingale Road",
+      "lat": 51.2524497,
+      "lon": -0.7056327
+    },
+    {
+      "atcoCode": "40004407082A",
+      "naptanCode": "suramtmp",
+      "name": "Wyke Lane",
+      "lat": 51.253284,
+      "lon": -0.701439
+    },
+    {
+      "atcoCode": "40004407083A",
+      "naptanCode": "suramtmw",
+      "name": "Elm Hill",
+      "lat": 51.2537026,
+      "lon": -0.6977877
+    },
+    {
+      "atcoCode": "40004407084A",
+      "naptanCode": "suramtpd",
+      "name": "Church",
+      "lat": 51.255144,
+      "lon": -0.6835457
+    },
+    {
+      "atcoCode": "40004407085A",
+      "naptanCode": "suramtpj",
+      "name": "Glaziers Lane",
+      "lat": 51.2560129,
+      "lon": -0.6729019
+    },
+    {
+      "atcoCode": "40004407086A",
+      "naptanCode": "suramtpt",
+      "name": "Pond",
+      "lat": 51.2566956,
+      "lon": -0.6680814
+    },
+    {
+      "atcoCode": "40004407087A",
+      "naptanCode": "suramtwa",
+      "name": "Anchor Close",
+      "lat": 51.2571829,
+      "lon": -0.664284
+    },
+    {
+      "atcoCode": "40004407088B",
+      "naptanCode": "suramtwj",
+      "name": "Bailes Lane",
+      "lat": 51.2575496,
+      "lon": -0.6578243
+    },
+    {
+      "atcoCode": "40004407089B",
+      "naptanCode": "suramwad",
+      "name": "Whipley Farm",
+      "lat": 51.2636769,
+      "lon": -0.6479711
+    },
+    {
+      "atcoCode": "40004407090A",
+      "naptanCode": "suramwag",
+      "name": "Cobbett Hill",
+      "lat": 51.265244,
+      "lon": -0.6435104
+    },
+    {
+      "atcoCode": "40004407091A",
+      "naptanCode": "suramwam",
+      "name": "Clasford Bridge",
+      "lat": 51.2649151,
+      "lon": -0.6384174
+    },
+    {
+      "atcoCode": "40004407092B",
+      "naptanCode": "suramwdm",
+      "name": "Fairoaks Park",
+      "lat": 51.2650184,
+      "lon": -0.6357053
+    },
+    {
+      "atcoCode": "40004407093B",
+      "naptanCode": "suramwdp",
+      "name": "Littlefield Common",
+      "lat": 51.2648157,
+      "lon": -0.626065
+    },
+    {
+      "atcoCode": "40004407095B",
+      "naptanCode": "suramwgd",
+      "name": "Fairlands Estate",
+      "lat": 51.2635538,
+      "lon": -0.6166428
+    },
+    {
+      "atcoCode": "40004407096B",
+      "naptanCode": "suramwgm",
+      "name": "Bungalows",
+      "lat": 51.2607687,
+      "lon": -0.6145766
+    },
+    {
+      "atcoCode": "40004407097B",
+      "naptanCode": "suramwgt",
+      "name": "Gravetts Lane",
+      "lat": 51.2580152,
+      "lon": -0.6113918
+    },
+    {
+      "atcoCode": "40004407098B",
+      "naptanCode": "suramwja",
+      "name": "Liddington Hall Drive",
+      "lat": 51.2554112,
+      "lon": -0.6064116
+    },
+    {
+      "atcoCode": "40004407143B",
+      "naptanCode": "surapawa",
+      "name": "The Clockhouse",
+      "lat": 51.251864,
+      "lon": -0.600787
+    },
+    {
+      "atcoCode": "40004407144B",
+      "naptanCode": "surapawm",
+      "name": "Southway Shops",
+      "lat": 51.2504576,
+      "lon": -0.5952271
+    },
+    {
+      "atcoCode": "40004407188B",
+      "naptanCode": "surapgpt",
+      "name": "Woodbridge Hill",
+      "lat": 51.2499211,
+      "lon": -0.5902427
+    },
+    {
+      "atcoCode": "40004407189A",
+      "naptanCode": "surapgtd",
+      "name": "Woodbridge Meadows",
+      "lat": 51.2481103,
+      "lon": -0.5832629
+    },
+    {
+      "atcoCode": "40004407190A",
+      "naptanCode": "surapgtj",
+      "name": "Woodbridge Retail Park",
+      "lat": 51.2463106,
+      "lon": -0.5779739
+    },
+    {
+      "atcoCode": "40004407192A",
+      "naptanCode": "surapgtw",
+      "name": "Cricket Ground",
+      "lat": 51.241926,
+      "lon": -0.576103
+    },
+    {
+      "atcoCode": "40004407193A",
+      "naptanCode": "surapgwg",
+      "name": "Police Station",
+      "lat": 51.2400344,
+      "lon": -0.5758037
+    },
+    {
+      "atcoCode": "40004407400B",
+      "naptanCode": "surgmwjm",
+      "name": "Friary Bus Station",
+      "lat": 51.236789,
+      "lon": -0.5758753
+    },
+    {
+      "atcoCode": "40004407985J",
+      "naptanCode": "surawjmj",
+      "name": "Friary Bus Station",
+      "lat": 51.237654,
+      "lon": -0.576021
+    },
+    {
+      "atcoCode": "40004407192B",
+      "naptanCode": "surapgwa",
+      "name": "Cricket Ground",
+      "lat": 51.240768,
+      "lon": -0.57624
+    },
+    {
+      "atcoCode": "40004407191B",
+      "naptanCode": "surapgtp",
+      "name": "Recreation Road",
+      "lat": 51.2453126,
+      "lon": -0.5772454
+    },
+    {
+      "atcoCode": "40004407190B",
+      "naptanCode": "surapgtm",
+      "name": "Woodbridge Retail Park",
+      "lat": 51.2471081,
+      "lon": -0.5792245
+    },
+    {
+      "atcoCode": "40004407189B",
+      "naptanCode": "surapgtg",
+      "name": "Woodbridge Meadows",
+      "lat": 51.2478328,
+      "lon": -0.5833717
+    },
+    {
+      "atcoCode": "40004407188A",
+      "naptanCode": "surapgpm",
+      "name": "Woodbridge Hill",
+      "lat": 51.2495311,
+      "lon": -0.589223
+    },
+    {
+      "atcoCode": "40004407145B",
+      "naptanCode": "surapawp",
+      "name": "The Crescent",
+      "lat": 51.2501175,
+      "lon": -0.5923717
+    },
+    {
+      "atcoCode": "40004407144A",
+      "naptanCode": "surapawj",
+      "name": "Southway Shops",
+      "lat": 51.2504778,
+      "lon": -0.5976624
+    },
+    {
+      "atcoCode": "40004407143A",
+      "naptanCode": "surapatw",
+      "name": "The Clockhouse",
+      "lat": 51.2522692,
+      "lon": -0.6023367
+    },
+    {
+      "atcoCode": "40004407098A",
+      "naptanCode": "suramwgw",
+      "name": "Liddington Hall Drive",
+      "lat": 51.2556902,
+      "lon": -0.6071913
+    },
+    {
+      "atcoCode": "40004407097A",
+      "naptanCode": "suramwgp",
+      "name": "Gravetts Lane",
+      "lat": 51.258406,
+      "lon": -0.6124979
+    },
+    {
+      "atcoCode": "40004407096A",
+      "naptanCode": "suramwgj",
+      "name": "Bungalows",
+      "lat": 51.261089,
+      "lon": -0.6150542
+    },
+    {
+      "atcoCode": "40004407095A",
+      "naptanCode": "suramwga",
+      "name": "Fairlands Estate",
+      "lat": 51.2640436,
+      "lon": -0.6177604
+    },
+    {
+      "atcoCode": "40004407093C",
+      "naptanCode": "suramwdt",
+      "name": "Littlefield Common",
+      "lat": 51.2646794,
+      "lon": -0.62594
+    },
+    {
+      "atcoCode": "40004407092A",
+      "naptanCode": "suramwdj",
+      "name": "Fairoaks Park",
+      "lat": 51.2648836,
+      "lon": -0.6357093
+    },
+    {
+      "atcoCode": "40004407091B",
+      "naptanCode": "suramwap",
+      "name": "Clasford Bridge",
+      "lat": 51.2645976,
+      "lon": -0.6397311
+    },
+    {
+      "atcoCode": "40004407090B",
+      "naptanCode": "suramwaj",
+      "name": "Cobbett Hill",
+      "lat": 51.2649939,
+      "lon": -0.6444351
+    },
+    {
+      "atcoCode": "40004407089A",
+      "naptanCode": "suramtwm",
+      "name": "Whipley Farm",
+      "lat": 51.2636909,
+      "lon": -0.6476267
+    },
+    {
+      "atcoCode": "40004407088A",
+      "naptanCode": "suramtwg",
+      "name": "Bailes Lane",
+      "lat": 51.2573899,
+      "lon": -0.6572271
+    },
+    {
+      "atcoCode": "40004407087B",
+      "naptanCode": "suramtwd",
+      "name": "Anchor Close",
+      "lat": 51.257106,
+      "lon": -0.6638563
+    },
+    {
+      "atcoCode": "40004407086B",
+      "naptanCode": "suramtpw",
+      "name": "Pond",
+      "lat": 51.2566101,
+      "lon": -0.6676826
+    },
+    {
+      "atcoCode": "40004407085B",
+      "naptanCode": "suramtpm",
+      "name": "Glaziers Lane",
+      "lat": 51.2558124,
+      "lon": -0.6734522
+    },
+    {
+      "atcoCode": "40004407084B",
+      "naptanCode": "suramtpg",
+      "name": "Church",
+      "lat": 51.2550953,
+      "lon": -0.6808243
+    },
+    {
+      "atcoCode": "40004407083B",
+      "naptanCode": "suramtpa",
+      "name": "Elm Hill",
+      "lat": 51.2536283,
+      "lon": -0.6975749
+    },
+    {
+      "atcoCode": "40004407082B",
+      "naptanCode": "suramtmt",
+      "name": "Wyke Lane",
+      "lat": 51.2532429,
+      "lon": -0.7009246
+    },
+    {
+      "atcoCode": "40004407081B",
+      "naptanCode": "suramtmj",
+      "name": "Nightingale Road",
+      "lat": 51.2523319,
+      "lon": -0.70555
+    },
+    {
+      "atcoCode": "40004407080A",
+      "naptanCode": "suramtjt",
+      "name": "Ash Hill Road",
+      "lat": 51.25133,
+      "lon": -0.71024
+    },
+    {
+      "atcoCode": "40004412081B",
+      "naptanCode": "surgwgat",
+      "name": "Stonehill Road",
+      "lat": 51.2502741,
+      "lon": -0.7100907
+    },
+    {
+      "atcoCode": "40004407079A",
+      "naptanCode": "suramtjm",
+      "name": "Ash Railway Station",
+      "lat": 51.248966,
+      "lon": -0.712993
+    },
+    {
+      "atcoCode": "40004407078A",
+      "naptanCode": "suramtjd",
+      "name": "St Peters Church",
+      "lat": 51.2487667,
+      "lon": -0.7157802
+    },
+    {
+      "atcoCode": "40004407077A",
+      "naptanCode": "suramtgw",
+      "name": "Tumber Close",
+      "lat": 51.2468096,
+      "lon": -0.720176
+    },
+    {
+      "atcoCode": "40004407076A",
+      "naptanCode": "suramtgp",
+      "name": "Library",
+      "lat": 51.2458,
+      "lon": -0.7248
+    },
+    {
+      "atcoCode": "40004407062A",
+      "naptanCode": "suramptm",
+      "name": "Ash Lodge Drive",
+      "lat": 51.2429261,
+      "lon": -0.7293667
+    },
+    {
+      "atcoCode": "40004407075A",
+      "naptanCode": "suramtgj",
+      "name": "Elm Lane",
+      "lat": 51.2382767,
+      "lon": -0.7301681
+    },
+    {
+      "atcoCode": "40004407074A",
+      "naptanCode": "suramtga",
+      "name": "Manor Road",
+      "lat": 51.2360582,
+      "lon": -0.7312319
+    },
+    {
+      "atcoCode": "40004407065A",
+      "naptanCode": "suramtag",
+      "name": "The Moors",
+      "lat": 51.236802,
+      "lon": -0.7326582
+    },
+    {
+      "atcoCode": "40004407064B",
+      "naptanCode": "suramtad",
+      "name": "Phillips Close",
+      "lat": 51.2394888,
+      "lon": -0.7341458
+    },
+    {
+      "atcoCode": "40004407063A",
+      "naptanCode": "surampwg",
+      "name": "Oxenden Court",
+      "lat": 51.2412607,
+      "lon": -0.7350141
+    },
+    {
+      "atcoCode": "1900HA090257",
+      "naptanCode": "hamjajwm",
+      "name": "Herrett Street",
+      "lat": 51.24197,
+      "lon": -0.74376
+    },
+    {
+      "atcoCode": "1900HA090253",
+      "naptanCode": "hamjagwt",
+      "name": "Coleman Road",
+      "lat": 51.24211,
+      "lon": -0.74637
+    },
+    {
+      "atcoCode": "1900HA090251",
+      "naptanCode": "hamjagmw",
+      "name": "Brighton Road",
+      "lat": 51.24265,
+      "lon": -0.75088
+    },
+    {
+      "atcoCode": "1900HA090248",
+      "naptanCode": "hamjadtg",
+      "name": "Manor Park",
+      "lat": 51.24466,
+      "lon": -0.75382
+    },
+    {
+      "atcoCode": "1900HA090314",
+      "naptanCode": "hamjadaj",
+      "name": "Football Stadium",
+      "lat": 51.24842,
+      "lon": -0.75657
+    },
+    {
+      "atcoCode": "1900HAA92193",
+      "naptanCode": "hampajwp",
+      "name": "Library",
+      "lat": 51.24986,
+      "lon": -0.76232
+    }
+  ],
+  "map": {
+    "type": "generated-from-gtfs-stop-sequence",
+    "geoJsonPath": "/data/routes/generated/route-20.geojson"
+  },
+  "updatedAt": "2026-07-01T19:22:09.240Z"
+}

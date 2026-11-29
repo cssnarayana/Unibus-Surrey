@@ -1,0 +1,317 @@
+'use client';
+
+import { useEffect, useState, useCallback, useRef } from 'react';
+
+interface BusETA {
+  vehicleRef: string;
+  etaMins: number;
+  etaLabel: string;
+  locationLabel: string;
+  busSegmentFromName: string;
+  segmentProgress: number;
+  distFromRouteM: number;
+  bearing?: number;
+}
+
+interface ETAResponse {
+  stop: string;
+  stopName: string;
+  updatedAt: string;
+  displayMode: 'live' | 'scheduled';
+  live: {
+    available: boolean;
+    busCount: number;
+    siriError: string | null;
+    buses: BusETA[];
+    nextBus: (BusETA & { displayString: string }) | null;
+    followingBus: BusETA | null;
+  };
+  scheduled: {
+    departures: {
+      time: string;
+      minsUntil: number;
+      label: string;
+      timeBandLabel: string;
+    }[];
+  };
+  display: {
+    primary: string;
+    secondary: string;
+    source: 'live GPS' | 'timetable';
+    confidence: 'high' | 'medium' | 'low' | 'scheduled';
+  };
+}
+
+interface Props {
+  stopAtco: string;
+  stopName: string;
+  refreshIntervalMs?: number;
+}
+
+export default function LiveETA({ stopAtco, stopName, refreshIntervalMs = 15000 }: Props) {
+  const [data, setData] = useState<ETAResponse | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [secondsAgo, setSecondsAgo] = useState(0);
+  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const tickRef = useRef<NodeJS.Timeout | null>(null);
+
+  const fetchETA = useCallback(async () => {
+    try {
+      const res = await fetch(`/api/eta?stop=${stopAtco}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json: ETAResponse = await res.json();
+      setData(json);
+      setSecondsAgo(0);
+      setError(null);
+    } catch (err) {
+      setError('Could not load live data');
+    } finally {
+      setLoading(false);
+    }
+  }, [stopAtco]);
+
+  useEffect(() => {
+    fetchETA();
+    intervalRef.current = setInterval(fetchETA, refreshIntervalMs);
+    return () => { if (intervalRef.current) clearInterval(intervalRef.current); };
+  }, [fetchETA, refreshIntervalMs]);
+
+  useEffect(() => {
+    tickRef.current = setInterval(() => setSecondsAgo(s => s + 1), 1000);
+    return () => { if (tickRef.current) clearInterval(tickRef.current); };
+  }, []);
+
+  if (loading) {
+    return (
+      <div style={{ backgroundColor: '#0f172a', borderRadius: '8px', padding: '12px' }}>
+        <p style={{ fontSize: '13px', color: '#94a3b8', margin: '0' }}>⏳ Loading live bus data...</p>
+      </div>
+    );
+  }
+
+  if (error && !data) {
+    return (
+      <div style={{ backgroundColor: '#0f172a', borderRadius: '8px', padding: '12px' }}>
+        <p style={{ fontSize: '13px', color: '#ef4444', margin: '0' }}>⚠️ {error}</p>
+        <button onClick={fetchETA} style={{ fontSize: '11px', color: '#94a3b8', background: 'none', border: 'none', cursor: 'pointer', padding: '4px 0' }}>Retry</button>
+      </div>
+    );
+  }
+
+  if (!data) return null;
+
+  const { live, scheduled, display } = data;
+  const isLive = live.available;
+  const nextBus = live.nextBus;
+  const followingBus = live.followingBus;
+  const nextScheduled = scheduled.departures[0];
+  const followingScheduled = scheduled.departures[1];
+
+  const dotColor = isLive
+    ? display.confidence === 'high' ? '#22c55e'
+    : display.confidence === 'medium' ? '#f59e0b' : '#f97316'
+    : '#3b82f6';
+
+  return (
+    <div style={{ backgroundColor: '#0f172a', borderRadius: '8px', padding: '12px' }}>
+
+      {/* Header */}
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+          <span style={{
+            width: '8px', height: '8px', borderRadius: '50%',
+            backgroundColor: dotColor, display: 'inline-block',
+          }} />
+          <span style={{ fontSize: '12px', color: '#94a3b8' }}>
+            {isLive ? `Live GPS · ${secondsAgo}s ago` : 'Scheduled times'}
+          </span>
+        </div>
+        <button
+          onClick={fetchETA}
+          style={{ background: 'none', border: 'none', color: '#475569', cursor: 'pointer', fontSize: '12px', padding: '0' }}
+        >
+          ↻
+        </button>
+      </div>
+
+      {/* Main ETA display */}
+      {isLive && nextBus ? (
+        <div>
+          {/* Next bus - live */}
+          <div style={{
+            backgroundColor: '#1a3c8f',
+            borderRadius: '8px',
+            padding: '12px',
+            marginBottom: '8px',
+            border: '1px solid #2563eb',
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <div>
+                <p style={{ margin: '0 0 2px 0', fontSize: '11px', color: '#93c5fd' }}>Next bus — LIVE GPS</p>
+                <p style={{ margin: '0', fontSize: '28px', fontWeight: 'bold', color: 'white' }}>
+                  {nextBus.etaLabel}
+                </p>
+                <p style={{ margin: '4px 0 0 0', fontSize: '12px', color: '#93c5fd' }}>
+                  {nextBus.locationLabel}
+                </p>
+              </div>
+              <div style={{
+                backgroundColor: '#f59e0b',
+                color: 'black',
+                fontWeight: 'bold',
+                padding: '8px 14px',
+                borderRadius: '8px',
+                fontSize: '18px',
+              }}>
+                1
+              </div>
+            </div>
+            {/* Progress bar */}
+            <div style={{ marginTop: '10px', height: '4px', backgroundColor: '#1e3a8a', borderRadius: '2px', overflow: 'hidden' }}>
+              <div style={{
+                height: '100%',
+                backgroundColor: '#3b82f6',
+                borderRadius: '2px',
+                width: `${Math.min(100, Math.max(5, 100 - nextBus.etaMins * 5))}%`,
+                transition: 'width 1s ease',
+              }} />
+            </div>
+          </div>
+
+          {/* Following bus */}
+          {followingBus && (
+            <div style={{
+              backgroundColor: '#1e293b',
+              borderRadius: '8px',
+              padding: '10px 12px',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+              marginBottom: '8px',
+              border: '1px solid #334155',
+            }}>
+              <span style={{ fontSize: '12px', color: '#64748b' }}>Following bus</span>
+              <span style={{ fontSize: '14px', fontWeight: 'bold', color: '#94a3b8' }}>{followingBus.etaLabel}</span>
+            </div>
+          )}
+
+          {/* Upcoming scheduled */}
+          {scheduled.departures.length > 0 && (
+            <div style={{ marginTop: '4px' }}>
+              <p style={{ fontSize: '11px', color: '#475569', margin: '0 0 6px 0' }}>Upcoming scheduled</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                {scheduled.departures.slice(0, 5).map((dep) => (
+                  <span key={dep.time} style={{
+                    fontSize: '12px',
+                    backgroundColor: '#1e293b',
+                    color: '#94a3b8',
+                    padding: '4px 8px',
+                    borderRadius: '6px',
+                    border: '1px solid #334155',
+                    fontFamily: 'monospace',
+                  }}>
+                    {dep.time}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      ) : (
+        <div>
+          {/* Next bus - scheduled */}
+          {nextScheduled ? (
+            <div>
+              <div style={{
+                backgroundColor: '#1e293b',
+                borderRadius: '8px',
+                padding: '12px',
+                marginBottom: '8px',
+                border: '1px solid #334155',
+              }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div>
+                    <p style={{ margin: '0 0 2px 0', fontSize: '11px', color: '#64748b' }}>Next bus — scheduled</p>
+                    <p style={{ margin: '0', fontSize: '28px', fontWeight: 'bold', color: 'white' }}>
+                      {nextScheduled.time}
+                    </p>
+                    <p style={{ margin: '4px 0 0 0', fontSize: '12px', color: '#94a3b8' }}>
+                      {nextScheduled.label} · {nextScheduled.timeBandLabel}
+                    </p>
+                  </div>
+                  <div style={{
+                    backgroundColor: '#f59e0b',
+                    color: 'black',
+                    fontWeight: 'bold',
+                    padding: '8px 14px',
+                    borderRadius: '8px',
+                    fontSize: '18px',
+                  }}>
+                    1
+                  </div>
+                </div>
+              </div>
+
+              {/* Following scheduled */}
+              {followingScheduled && (
+                <div style={{
+                  backgroundColor: '#1e293b',
+                  borderRadius: '8px',
+                  padding: '10px 12px',
+                  display: 'flex',
+                  justifyContent: 'space-between',
+                  alignItems: 'center',
+                  marginBottom: '8px',
+                  border: '1px solid #334155',
+                }}>
+                  <span style={{ fontSize: '12px', color: '#64748b' }}>Following bus</span>
+                  <span style={{ fontSize: '14px', fontWeight: 'bold', color: '#94a3b8' }}>{followingScheduled.time} · {followingScheduled.label}</span>
+                </div>
+              )}
+
+              {/* More times */}
+              {scheduled.departures.length > 2 && (
+                <div style={{ marginTop: '4px' }}>
+                  <p style={{ fontSize: '11px', color: '#475569', margin: '0 0 6px 0' }}>More today</p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }}>
+                    {scheduled.departures.slice(2, 7).map((dep) => (
+                      <span key={dep.time} style={{
+                        fontSize: '12px',
+                        backgroundColor: '#1e293b',
+                        color: '#94a3b8',
+                        padding: '4px 8px',
+                        borderRadius: '6px',
+                        border: '1px solid #334155',
+                        fontFamily: 'monospace',
+                      }}>
+                        {dep.time}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          ) : (
+            <div style={{ textAlign: 'center', padding: '12px 0' }}>
+              <p style={{ fontSize: '13px', color: '#94a3b8', margin: '0' }}>🌙 No more buses today</p>
+              <p style={{ fontSize: '11px', color: '#475569', margin: '4px 0 0 0' }}>Route 1 runs 5:45am — 11:45pm</p>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* SIRI error */}
+      {live.siriError && (
+        <p style={{ fontSize: '11px', color: '#f59e0b', margin: '8px 0 0 0' }}>
+          ⚠️ Live GPS unavailable — showing scheduled times
+        </p>
+      )}
+
+      {/* Footer */}
+      <p style={{ fontSize: '10px', color: '#334155', margin: '8px 0 0 0', textAlign: 'right' as const }}>
+        {isLive ? `${live.busCount} bus${live.busCount !== 1 ? 'es' : ''} tracked` : 'Timetable data'} · Updates every {refreshIntervalMs / 1000}s
+      </p>
+    </div>
+  );
+}

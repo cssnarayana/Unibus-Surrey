@@ -1,0 +1,60 @@
+import './unibus-test-loader.mjs';
+import assert from 'node:assert/strict';
+const {loadStopPlaces,loadTimetable}=await import('../lib/unibus/runtime.ts');
+const {serviceRunsOnDate}=await import('../lib/unibus/serviceCalendar.ts');
+const base=process.env.UNIBUS_TEST_BASE_URL ?? 'http://127.0.0.1:3210';
+const checks=[];
+assert.equal((await fetch(base+'/api/vehicles?boundingBox=-180,-90,180,90')).status,400,'public clients cannot expand provider scope');
+async function request(path,body,headers={}) {
+ const response=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{...body!==undefined?{'content-type':'application/json'}:{},...headers},body:body===undefined?undefined:JSON.stringify(body),signal:AbortSignal.timeout(20000)});
+ return {response,body:await response.json()};
+}
+for(const path of ['/api/eta?departureAt=2026-02-30T10:00:00Z','/api/journey-planner?departureAt=2026-09-02T10:00','/api/stops?lat=91&lng=0','/api/route-line?startLat=51junk&startLng=0&endLat=51&endLng=0','/api/route-line?startLat=91&startLng=0&endLat=51&endLng=0','/api/eta?limit=0'])assert.equal((await request(path)).response.status,400,path);
+for(const body of [null,[],{message:12},{message:'hi',history:'bad'}])assert.equal((await request('/api/chat',body)).response.status,400);
+assert.equal((await request('/api/catchability',{journey:{vehicleKey:'none'},user:{lat:51,lng:0}})).response.status,400);
+const selected=await request('/api/chat',{message:'Can I catch this bus?'});
+assert.equal(selected.response.status,200);assert.match(selected.body.reply,/Select a bus on the map/);
+checks.push('Malformed inputs reject with 400; selected-bus intent bypasses stop parsing');
+const places=await loadStopPlaces(),timetable=await loadTimetable();
+const counts=new Map();for(const p of places.places)counts.set(p.name,(counts.get(p.name)??0)+1);
+const ambiguous=places.places.find(p=>counts.get(p.name)>1 && !/ to /i.test(p.name));
+const clarify=await request('/api/chat',{message:ambiguous.name});
+assert.ok(clarify.body.context?.pendingPlaceChoice);assert.match(clarify.body.reply,/1\./);
+const pending=clarify.body.context;
+pending.pendingPlaceChoice.candidates=[{placeId:'forged',label:'forged'}];
+const choice=await request('/api/chat',{message:'1',context:{conversation:pending}});
+assert.equal(choice.response.status,200);assert.ok(choice.body.context.to?.placeId);assert.notEqual(choice.body.context.to.placeId,'forged');assert.equal(choice.body.context.pendingPlaceChoice,null);
+checks.push('Ambiguous names expose distinguishable numbered choices; choices re-resolve on server');
+const serviceDate='20260902';
+let fixture;
+for(const pattern of Object.values(timetable.patterns)){
+ for(const trip of pattern.trips){
+  if(!serviceRunsOnDate(timetable,trip.serviceId,serviceDate))continue;
+  const boardIndex=trip.stops.findIndex(s=>[0,null].includes(s.pickupType)&&places.byAtco[s.atco]);
+  let alightIndex=trip.stops.findLastIndex(s=>[0,null].includes(s.dropOffType)&&places.byAtco[s.atco]);
+  if(boardIndex<0||alightIndex<=boardIndex||!trip.stops.slice(boardIndex,alightIndex+1).every(s=>places.byAtco[s.atco]))continue;
+  fixture={patternId:pattern.patternId,tripId:trip.tripId,serviceDate,boardAtco:trip.stops[boardIndex].atco,alightAtco:trip.stops[alightIndex].atco,boardIndex:String(boardIndex),alightIndex:String(alightIndex)};break;
+ } if(fixture)break;
+}
+assert.ok(fixture);
+const alert=await request('/api/get-off-alert?'+new URLSearchParams(fixture));
+assert.equal(alert.response.status,200,JSON.stringify(alert.body));
+assert.equal(alert.body.informationStatus,'Device location reminder');
+assert.ok(alert.body.stops.every(s=>Number.isFinite(s.lat)&&Number.isFinite(s.lon)));
+assert.equal(alert.body.journey.boardIndex,Number(fixture.boardIndex));
+const reversed={...fixture,boardAtco:fixture.alightAtco,alightAtco:fixture.boardAtco,boardIndex:fixture.alightIndex,alightIndex:fixture.boardIndex};
+assert.equal((await request('/api/get-off-alert?'+new URLSearchParams(reversed))).response.status,404);
+checks.push('Get-Off exact occurrence identity, complete path, reverse leg refusal and honest device status');
+const plan=await request('/api/journey-planner?'+new URLSearchParams({fromAtco:fixture.boardAtco,toAtco:fixture.alightAtco,departureAt:'2026-09-02T00:00:00Z',accessibility:'less_walking'}));
+assert.equal(plan.response.status,200);
+assert.ok(plan.body.options.length>0);
+assert.match(plan.body.note,/least walking/);
+const a=await request('/api/weather');const cookie=a.response.headers.get('set-cookie')?.split(';')[0];
+assert.ok(cookie?.startsWith('unibus-client='));
+assert.match(a.response.headers.get('set-cookie'),/HttpOnly/i);
+for(let i=1;i<90;i++)assert.notEqual((await request('/api/weather',undefined,{cookie})).response.status,429);
+const limited=await request('/api/weather',undefined,{cookie});
+assert.equal(limited.response.status,429);assert.ok(Number(limited.response.headers.get('retry-after'))>0);
+assert.notEqual((await request('/api/weather')).response.status,429,'another anonymous client must remain available');
+checks.push('HTTP 90-request per-client allowance, 429/Retry-After, independent passenger remains available');
+console.log(JSON.stringify({status:'PASS',checks},null,2));

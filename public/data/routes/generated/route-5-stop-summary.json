@@ -1,0 +1,22 @@
+{
+  "route": "5",
+  "generatedAt": "2026-07-01T19:21:33.166Z",
+  "routeId": "6347",
+  "directions": [
+    {
+      "id": "5-1-gatwick-south-atlantic-house",
+      "name": "Gatwick South, Atlantic House",
+      "stopCount": 40,
+      "firstStop": "Pound Hill Parade",
+      "lastStop": "Atlantic House"
+    },
+    {
+      "id": "5-0-pound-hill-worth-rd-parade",
+      "name": "Pound Hill, Worth Rd Parade",
+      "stopCount": 20,
+      "firstStop": "Atlantic House",
+      "lastStop": "Pound Hill Parade"
+    }
+  ],
+  "uniqueStopCount": 58
+}

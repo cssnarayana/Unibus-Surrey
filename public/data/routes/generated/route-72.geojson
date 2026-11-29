@@ -1,0 +1,1849 @@
+{
+  "type": "FeatureCollection",
+  "name": "Route 72 generated from GTFS stop sequence",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760147,
+            51.2373752
+          ],
+          [
+            -0.5783668,
+            51.2340317
+          ],
+          [
+            -0.578954,
+            51.2317097
+          ],
+          [
+            -0.578136,
+            51.2285075
+          ],
+          [
+            -0.5795911,
+            51.2263669
+          ],
+          [
+            -0.5800033,
+            51.2204189
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5818331,
+            51.2144611
+          ],
+          [
+            -0.5838826,
+            51.2087937
+          ],
+          [
+            -0.5857062,
+            51.2058122
+          ],
+          [
+            -0.5870383,
+            51.2039129
+          ],
+          [
+            -0.588071,
+            51.2015064
+          ],
+          [
+            -0.592779,
+            51.196481
+          ],
+          [
+            -0.5958479,
+            51.1947657
+          ],
+          [
+            -0.5994396,
+            51.1928933
+          ],
+          [
+            -0.6035568,
+            51.191144
+          ],
+          [
+            -0.6066046,
+            51.1897326
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6234665,
+            51.1809306
+          ],
+          [
+            -0.6254729,
+            51.1808193
+          ],
+          [
+            -0.6314407,
+            51.1826968
+          ],
+          [
+            -0.6308826,
+            51.1807659
+          ],
+          [
+            -0.6296549,
+            51.1787462
+          ],
+          [
+            -0.6314,
+            51.1809
+          ],
+          [
+            -0.6319016,
+            51.1821087
+          ],
+          [
+            -0.62814,
+            51.184457
+          ],
+          [
+            -0.6254161,
+            51.1832107
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760147,
+          51.2373752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5783668,
+          51.2340317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578954,
+          51.2317097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578136,
+          51.2285075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795911,
+          51.2263669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5800033,
+          51.2204189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818331,
+          51.2144611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838826,
+          51.2087937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5857062,
+          51.2058122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5870383,
+          51.2039129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588071,
+          51.2015064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592779,
+          51.196481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958479,
+          51.1947657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5994396,
+          51.1928933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6035568,
+          51.191144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6066046,
+          51.1897326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Inn On The Lake",
+        "atcoCode": "40004411242B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6234665,
+          51.1809306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220D",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254729,
+          51.1808193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Franklyn Road",
+        "atcoCode": "40004411218B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6314407,
+          51.1826968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Ockford Ridge",
+        "atcoCode": "40004411217B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6308826,
+          51.1807659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Ockford Ridge Green",
+        "atcoCode": "40004411216A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6296549,
+          51.1787462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Ockford Ridge",
+        "atcoCode": "40004411217A",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6314,
+          51.1809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Franklyn Road",
+        "atcoCode": "40004411218A",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6319016,
+          51.1821087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "Bargate Rise",
+        "atcoCode": "40004411214A",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.62814,
+          51.184457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Aaron's Hill (The Horseshoe)",
+        "kind": "stop",
+        "name": "The Horseshoe",
+        "atcoCode": "40004411215A",
+        "sequence": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254161,
+          51.1832107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.6296549,
+            51.1787462
+          ],
+          [
+            -0.6314,
+            51.1809
+          ],
+          [
+            -0.6319016,
+            51.1821087
+          ],
+          [
+            -0.62814,
+            51.184457
+          ],
+          [
+            -0.6254161,
+            51.1832107
+          ],
+          [
+            -0.628477,
+            51.1842088
+          ],
+          [
+            -0.6311879,
+            51.1830176
+          ],
+          [
+            -0.626049,
+            51.180795
+          ],
+          [
+            -0.6162196,
+            51.1845231
+          ],
+          [
+            -0.610403,
+            51.185963
+          ],
+          [
+            -0.6091066,
+            51.1869567
+          ],
+          [
+            -0.6065061,
+            51.190154
+          ],
+          [
+            -0.6036386,
+            51.1912799
+          ],
+          [
+            -0.6000154,
+            51.1927833
+          ],
+          [
+            -0.5962352,
+            51.1947343
+          ],
+          [
+            -0.5922031,
+            51.196961
+          ],
+          [
+            -0.5883161,
+            51.2014464
+          ],
+          [
+            -0.5877499,
+            51.2031122
+          ],
+          [
+            -0.5859379,
+            51.2057251
+          ],
+          [
+            -0.5838749,
+            51.2090454
+          ],
+          [
+            -0.5818862,
+            51.2150642
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5798216,
+            51.2207404
+          ],
+          [
+            -0.579739,
+            51.226675
+          ],
+          [
+            -0.5784438,
+            51.2282774
+          ],
+          [
+            -0.5790997,
+            51.231163
+          ],
+          [
+            -0.5784017,
+            51.2342929
+          ],
+          [
+            -0.5758753,
+            51.236789
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Ockford Ridge Green",
+        "atcoCode": "40004411216A",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6296549,
+          51.1787462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Ockford Ridge",
+        "atcoCode": "40004411217A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6314,
+          51.1809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Franklyn Road",
+        "atcoCode": "40004411218A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6319016,
+          51.1821087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bargate Rise",
+        "atcoCode": "40004411214A",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.62814,
+          51.184457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Horseshoe",
+        "atcoCode": "40004411215A",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254161,
+          51.1832107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bargate Rise",
+        "atcoCode": "40004411214B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.628477,
+          51.1842088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eashing Green",
+        "atcoCode": "40004411219A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6311879,
+          51.1830176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220A",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626049,
+          51.180795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Flambard Way",
+        "atcoCode": "40004411414A",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6162196,
+          51.1845231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Bridge Street",
+        "atcoCode": "40004411009A",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.610403,
+          51.185963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Borough Hall",
+        "atcoCode": "40004411246A",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6091066,
+          51.1869567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6065061,
+          51.190154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248A",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6036386,
+          51.1912799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249A",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6000154,
+          51.1927833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250A",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5962352,
+          51.1947343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251A",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5922031,
+          51.196961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5883161,
+          51.2014464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006C",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5877499,
+          51.2031122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5859379,
+          51.2057251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008A",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838749,
+          51.2090454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009A",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818862,
+          51.2150642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010A",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5798216,
+          51.2207404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011A",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.579739,
+          51.226675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012C",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5784438,
+          51.2282774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013B",
+        "sequence": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5790997,
+          51.231163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600B",
+        "sequence": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5784017,
+          51.2342929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Guildford Bus Station",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407400B",
+        "sequence": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5758753,
+          51.236789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -0.5760147,
+            51.2373752
+          ],
+          [
+            -0.5783668,
+            51.2340317
+          ],
+          [
+            -0.578954,
+            51.2317097
+          ],
+          [
+            -0.578136,
+            51.2285075
+          ],
+          [
+            -0.5795911,
+            51.2263669
+          ],
+          [
+            -0.5800033,
+            51.2204189
+          ],
+          [
+            -0.5801352,
+            51.2179925
+          ],
+          [
+            -0.5818331,
+            51.2144611
+          ],
+          [
+            -0.5838826,
+            51.2087937
+          ],
+          [
+            -0.5857062,
+            51.2058122
+          ],
+          [
+            -0.5870383,
+            51.2039129
+          ],
+          [
+            -0.588071,
+            51.2015064
+          ],
+          [
+            -0.592779,
+            51.196481
+          ],
+          [
+            -0.5958479,
+            51.1947657
+          ],
+          [
+            -0.5994396,
+            51.1928933
+          ],
+          [
+            -0.6035568,
+            51.191144
+          ],
+          [
+            -0.6066046,
+            51.1897326
+          ],
+          [
+            -0.6078262,
+            51.1871842
+          ],
+          [
+            -0.6109049,
+            51.1856831
+          ],
+          [
+            -0.6157099,
+            51.1852994
+          ],
+          [
+            -0.6234665,
+            51.1809306
+          ],
+          [
+            -0.6254729,
+            51.1808193
+          ],
+          [
+            -0.6314407,
+            51.1826968
+          ],
+          [
+            -0.6308826,
+            51.1807659
+          ],
+          [
+            -0.6296549,
+            51.1787462
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Friary Bus Station",
+        "atcoCode": "40004407985D",
+        "sequence": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5760147,
+          51.2373752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "The Mount",
+        "atcoCode": "40004407600A",
+        "sequence": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5783668,
+          51.2340317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Lawn Road",
+        "atcoCode": "40004407013A",
+        "sequence": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578954,
+          51.2317097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Guildown Road",
+        "atcoCode": "40004407012B",
+        "sequence": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.578136,
+          51.2285075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Chestnut Avenue",
+        "atcoCode": "40004407011B",
+        "sequence": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5795911,
+          51.2263669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "The Ridges",
+        "atcoCode": "40004407010B",
+        "sequence": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5800033,
+          51.2204189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Artington Park-and-Ride",
+        "atcoCode": "40004407987A",
+        "sequence": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5801352,
+          51.2179925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Loseley Park",
+        "atcoCode": "40004407009B",
+        "sequence": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5818331,
+          51.2144611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "The Green",
+        "atcoCode": "40004407008B",
+        "sequence": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5838826,
+          51.2087937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Filling Station",
+        "atcoCode": "40004407007B",
+        "sequence": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5857062,
+          51.2058122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "New Pond Road",
+        "atcoCode": "40004407006B",
+        "sequence": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5870383,
+          51.2039129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Tilthams Green",
+        "atcoCode": "40004407005A",
+        "sequence": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588071,
+          51.2015064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Broadwater Park",
+        "atcoCode": "40004411251B",
+        "sequence": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.592779,
+          51.196481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Wyatt's Close",
+        "atcoCode": "40004411250B",
+        "sequence": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5958479,
+          51.1947657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "King's Road",
+        "atcoCode": "40004411249B",
+        "sequence": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5994396,
+          51.1928933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Llanaway Road",
+        "atcoCode": "40004411248B",
+        "sequence": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6035568,
+          51.191144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Chalk Road",
+        "atcoCode": "40004411247B",
+        "sequence": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6066046,
+          51.1897326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Homebase",
+        "atcoCode": "40004411245A",
+        "sequence": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6078262,
+          51.1871842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "The Square",
+        "atcoCode": "40004411244A",
+        "sequence": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6109049,
+          51.1856831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Pepperpot",
+        "atcoCode": "40004411244C",
+        "sequence": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6157099,
+          51.1852994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Inn On The Lake",
+        "atcoCode": "40004411242B",
+        "sequence": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6234665,
+          51.1809306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Eashing Lane",
+        "atcoCode": "40004411220D",
+        "sequence": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6254729,
+          51.1808193
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Franklyn Road",
+        "atcoCode": "40004411218B",
+        "sequence": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6314407,
+          51.1826968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Ockford Ridge",
+        "atcoCode": "40004411217B",
+        "sequence": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6308826,
+          51.1807659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "72",
+        "direction": "Ockford Ridge Green",
+        "kind": "stop",
+        "name": "Ockford Ridge Green",
+        "atcoCode": "40004411216A",
+        "sequence": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6296549,
+          51.1787462
+        ]
+      }
+    }
+  ]
+}
