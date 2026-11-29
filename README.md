@@ -57,6 +57,19 @@ UniBus translates empirical transport research and predictive analytics into a f
 
 Screenshots captured from the running research prototype on 29 November 2026.
 
+### Predictive ETA and Passenger Catchability
+
+UniBus combines predicted bus arrivals, passenger location,
+walking time and safety buffers to recommend when passengers
+should leave and which boarding stop they should use.
+
+<p align="center">
+  <img src="docs/screenshots/predictive-catchability.png" width="400" alt="UniBus predictive ETA and passenger catchability">
+</p>
+
+*Demonstration using a simulated passenger location in Guildford
+and live vehicle data.*
+
 ## Research Motivation
 
 Public transport passengers frequently experience discrepancies between advertised arrival times and actual vehicle arrivals.
