@@ -32,6 +32,31 @@ Developed as part of an MSc Business Analytics dissertation at the University of
 
 The research bridges the gap between empirical transport analytics and practical passenger-facing mobility systems.
 
+
+## Application Showcase
+
+UniBus translates empirical transport research and predictive analytics into a functional, mobile-first passenger decision-support application.
+
+### Welcome to UniBus
+
+<p align="center">
+  <img src="docs/screenshots/welcome.png" width="550" alt="UniBus welcome screen">
+</p>
+
+### Passenger Application
+
+<p align="center">
+  <img src="docs/screenshots/live-map.png" width="30%" alt="Multi-operator live bus tracking">
+  <img src="docs/screenshots/journey-planner.png" width="30%" alt="Journey and fare planner">
+  <img src="docs/screenshots/assistant.png" width="30%" alt="UniBus conversational assistant">
+</p>
+
+- **Live Tracking:** Real-time vehicle monitoring across multiple bus operators.
+- **Journey Planning:** Integrated route, timetable and fare information.
+- **UniBus Assistant:** Conversational passenger information interface.
+
+Screenshots captured from the running research prototype on 29 November 2026.
+
 ## Research Motivation
 
 Public transport passengers frequently experience discrepancies between advertised arrival times and actual vehicle arrivals.
